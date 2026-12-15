@@ -1,0 +1,970 @@
+{
+  "region": "Hip-dominant lower body and trunk",
+  "citations": [
+    {
+      "id": "saraceni-2020-lumbar-flexion-lifting-lbp",
+      "authors": "Saraceni N, Kent P, Ng L, Campbell A, Straker L, O'Sullivan P",
+      "year": 2020,
+      "title": "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2020.9218",
+      "pmid": "31775556",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31775556/",
+      "studyType": "meta_analysis",
+      "supports": "Low-quality evidence did not show greater lumbar flexion during lifting to be a risk factor for low back pain onset/persistence or to differentiate people with and without low back pain.",
+      "verified": true,
+      "evidenceExcerpt": "There was low-quality evidence that greater lumbar spine flexion during lifting was not a risk factor for LBP onset/persistence or a differentiator of people with and without LBP.",
+      "note": "Included studies were low quality and mostly cross-sectional, on lifting tasks generally (the abstract does not describe heavy barbell deadlifts). Absence of evidence of harm, not proof of safety under maximal loads."
+    },
+    {
+      "id": "cherni-2026-beyond-neutral-spine-deadlift",
+      "authors": "Cherni B, Marzouki H, Selmi O, Attar WA, Chamari K, Suzuki K",
+      "year": 2026,
+      "title": "Beyond the Neutral Spine: A Narrative Review and Modern Framework for Low Back Injury Prevention in Deadlifting.",
+      "journal": "Sports (Basel)",
+      "doi": "10.3390/sports14040151",
+      "pmid": "42043083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42043083/",
+      "studyType": "narrative_review",
+      "supports": "A narrative review reports that trained lifters often show some lumbar flexion in the deadlift without clear prospective evidence of increased injury risk, and that abrupt increases in training load are more consistently associated with injury than deviations from 'neutral'.",
+      "verified": true,
+      "evidenceExcerpt": "trained lifters often exhibit natural lumbar flexion without clear prospective evidence of increased injury risk... Abrupt increases in training load appear to be consistently associated with elevated injury incidence",
+      "note": "Narrative, explicitly non-systematic ('interpretative synthesis'). Use as context for hedging, not as proof that rounding is safe."
+    },
+    {
+      "id": "shoji-2025-deadlift-load-lumbar-kyphosis",
+      "authors": "Shoji K, Nakayama K, Shiouchi M, Manabe Y",
+      "year": 2025,
+      "title": "Load-dependent increase in lumbar kyphosis is associated with posterior pelvic tilt during deadlift.",
+      "journal": "Front Sports Act Living",
+      "doi": "10.3389/fspor.2025.1682991",
+      "pmid": "41195113",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41195113/",
+      "studyType": "biomechanics",
+      "supports": "In deadlifts at 60-90% 1RM, flexion displacement of the lower thoracic and upper lumbar spine increased as load increased, with greater posterior pelvic tilt.",
+      "verified": true,
+      "evidenceExcerpt": "The lower thoracic and upper lumbar regions showed increased flexion angle displacements as load weight increased. Additionally, the pelvis's posterior tilt accelerated with heavier loads.",
+      "note": "n=13, skin-marker kinematics. The authors' advice to keep lordosis is their inference about disc stress, not a measured outcome."
+    },
+    {
+      "id": "martin-fuentes-2020-deadlift-emg-review",
+      "authors": "Martín-Fuentes I, Oliva-Lozano JM, Muyor JM",
+      "year": 2020,
+      "title": "Electromyographic activity in deadlift exercise and its variants. A systematic review.",
+      "journal": "PLoS One",
+      "doi": "10.1371/journal.pone.0229507",
+      "pmid": "32107499",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32107499/",
+      "studyType": "systematic_review",
+      "supports": "Across deadlift variants, EMG amplitude was generally higher in erector spinae and quadriceps than in gluteus maximus and biceps femoris; in the Romanian deadlift, erector spinae activation was lower than biceps femoris and semitendinosus.",
+      "verified": true,
+      "evidenceExcerpt": "Erector spinae and quadriceps muscles reported greater activation than gluteus maximus and biceps femoris... Romanian Deadlift is associated with lower activation for erector spinae than for biceps femoris and semitendinosus.",
+      "note": "Surface EMG only; the review stresses inconsistent methods between studies. EMG amplitude is not a hypertrophy or strength outcome."
+    },
+    {
+      "id": "lee-2018-conventional-vs-romanian-deadlift",
+      "authors": "Lee S, Schultz J, Timgren J, Staelgraeve K, Miller M, Liu Y",
+      "year": 2018,
+      "title": "An electromyographic and kinetic comparison of conventional and Romanian deadlifts.",
+      "journal": "J Exerc Sci Fit",
+      "doi": "10.1016/j.jesf.2018.08.001",
+      "pmid": "30662500",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30662500/",
+      "studyType": "emg",
+      "supports": "At the same absolute load, the conventional deadlift produced higher rectus femoris and gluteus maximus EMG and greater knee and ankle net joint torques than the Romanian deadlift.",
+      "verified": true,
+      "evidenceExcerpt": "Significantly greater normalized EMG values were found from the rectus femoris and gluteus maximus... The conventional deadlift indicated significantly greater knee and ankle NJTs",
+      "note": "21 males; both lifts at 70% of Romanian-deadlift 1RM (so the conventional deadlift was relatively lighter). Glute difference was small (51.5 vs 46.9 %peak). No hamstring difference is reported in the abstract."
+    },
+    {
+      "id": "escamilla-2000-sumo-conventional-deadlift-3d",
+      "authors": "Escamilla RF, Francisco AC, Fleisig GS, Barrentine SW, Welch CM, Kayes AV, et al.",
+      "year": 2000,
+      "title": "A three-dimensional biomechanical analysis of sumo and conventional style deadlifts.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-200007000-00013",
+      "pmid": "10912892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/",
+      "studyType": "biomechanics",
+      "supports": "Sumo deadlifters used a wider stance, more toe-out, a narrower grip and a 5-10 degree more upright trunk; bar travel and mechanical work were about 25-40% greater in the conventional style, while hip moments did not differ significantly.",
+      "verified": true,
+      "evidenceExcerpt": "The sumo group had 5-10 degrees greater vertical trunk and thigh positions... Vertical bar distance, mechanical work, and predicted energy expenditure were approximately 25-40% greater in the conventional group.",
+      "note": "Competition lifts of 12 sumo and 12 conventional powerlifters (different people per style). Knee and ankle moments differed; hip moments and moment arms did not. Abstract gives no lumbar-load comparison."
+    },
+    {
+      "id": "escamilla-2002-sumo-conventional-deadlift-emg",
+      "authors": "Escamilla RF, Francisco AC, Kayes AV, Speer KP, Moorman CT 3rd",
+      "year": 2002,
+      "title": "An electromyographic analysis of sumo and conventional style deadlifts.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-200204000-00019",
+      "pmid": "11932579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+      "studyType": "emg",
+      "supports": "Vastus medialis, vastus lateralis and tibialis anterior EMG were higher in the sumo deadlift and medial gastrocnemius EMG higher in the conventional deadlift; wearing a belt raised rectus abdominis and lowered external oblique EMG.",
+      "verified": true,
+      "evidenceExcerpt": "Overall EMG activity from the vastus medialis, vastus lateralis, and tibialis anterior were significantly greater in the sumo deadlift... the belt condition produced significantly greater rectus abdominis activity",
+      "note": "13 collegiate football players at 12RM. Authors conclude either style may be chosen depending on training priorities."
+    },
+    {
+      "id": "swinton-2011-hex-bar-vs-straight-bar-deadlift",
+      "authors": "Swinton PA, Stewart A, Agouris I, Keogh JW, Lloyd R",
+      "year": 2011,
+      "title": "A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181e73f87",
+      "pmid": "21659894",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21659894/",
+      "studyType": "biomechanics",
+      "supports": "Compared with a straight bar, the hexagonal (trap) bar deadlift produced lower peak moments at the lumbar spine, hip and ankle and a higher peak moment at the knee, and lifters achieved a higher 1RM.",
+      "verified": true,
+      "evidenceExcerpt": "resulting in lower peak moments at the lumbar spine, hip, and ankle (p < 0.05) and an increased peak moment at the knee (p < 0.05).",
+      "note": "19 male powerlifters, submaximal loads (10-80% 1RM) lifted at maximum speed. Joint moments, not injury outcomes."
+    },
+    {
+      "id": "schipplein-1995-horizontal-load-distance-lumbar-moment",
+      "authors": "Schipplein OD, Reinsel TE, Andersson GB, Lavender SA",
+      "year": 1995,
+      "title": "The influence of initial horizontal weight placement on the loads at the lumbar spine while lifting.",
+      "journal": "Spine (Phila Pa 1976)",
+      "doi": "10.1097/00007632-199509000-00010",
+      "pmid": "8560338",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8560338/",
+      "studyType": "biomechanics",
+      "supports": "When lifting a load from the floor, the peak L5-S1 moment increased as the load's starting horizontal distance from the body increased.",
+      "verified": true,
+      "evidenceExcerpt": "As the horizontal distance at the start of a lift increased, the peak moment acting on the lumbar spine also increased, but the increase was nonlinear.",
+      "note": "Box lifts of 0-300 N at 20-60 cm in 12 men, not barbell deadlifts. Supports the general mechanics behind 'keep the bar close', not a deadlift-specific finding."
+    },
+    {
+      "id": "van-dieen-1999-stoop-or-squat-lifting",
+      "authors": "van Dieën JH, Hoozemans MJ, Toussaint HM",
+      "year": 1999,
+      "title": "Stoop or squat: a review of biomechanical studies on lifting technique.",
+      "journal": "Clin Biomech (Bristol)",
+      "doi": "10.1016/s0268-0033(99)00031-5",
+      "pmid": "10545622",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10545622/",
+      "studyType": "systematic_review",
+      "supports": "A systematic review of biomechanical studies found net moments and spinal compression were equal or somewhat higher in squat than stoop lifting, and concluded the literature does not support advocating squat lifting to prevent low back pain.",
+      "verified": true,
+      "evidenceExcerpt": "Net moments and compression forces based on model estimates were found to be equal or somewhat higher in squat than in stoop lifting.",
+      "note": "Occupational lifting studies. Shear force and bending moments were lower in squat lifting but below injury threshold in both techniques."
+    },
+    {
+      "id": "mcallister-2014-hamstring-exercise-emg",
+      "authors": "McAllister MJ, Hammond KG, Schilling BK, Ferreria LC, Reed JP, Weiss LW",
+      "year": 2014,
+      "title": "Muscle activation during various hamstring exercises.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000000302",
+      "pmid": "24149748",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+      "studyType": "emg",
+      "supports": "Comparing leg curl, good morning, glute-ham raise and Romanian deadlift at 85% 1RM, hamstring EMG was highest in the Romanian deadlift and glute-ham raise, and semitendinosus was more active than biceps femoris in all four.",
+      "verified": true,
+      "evidenceExcerpt": "the ST is substantially more active than the BF among all exercises, and hamstring activity was maximized in the RDL and glute-ham raise.",
+      "note": "12 weight-trained men, single repetitions at 85% 1RM. EMG amplitude only."
+    },
+    {
+      "id": "vigotsky-2015-good-morning-load-kinematics",
+      "authors": "Vigotsky AD, Harper EN, Ryan DR, Contreras B",
+      "year": 2015,
+      "title": "Effects of load on good morning kinematics and EMG activity.",
+      "journal": "PeerJ",
+      "doi": "10.7717/peerj.708",
+      "pmid": "25653899",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25653899/",
+      "studyType": "emg",
+      "supports": "In the good morning from 50-90% 1RM, hamstring and spinal erector EMG tended to rise with load, knee flexion increased with load and estimated hamstring length decreased, while lumbar and hip flexion did not change notably.",
+      "verified": true,
+      "evidenceExcerpt": "IEMG activity of hamstrings and spinal erectors tended to increase with load. Knee flexion increased with load on all trials. Estimated hamstring length decreased with load.",
+      "note": "15 trained men. Suggests lifters bend the knees more as the good morning gets heavier, which reduces hamstring stretch."
+    },
+    {
+      "id": "contreras-2015-hip-thrust-vs-squat-emg",
+      "authors": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, Cronin J",
+      "year": 2015,
+      "title": "A Comparison of Gluteus Maximus, Biceps Femoris, and Vastus Lateralis Electromyographic Activity in the Back Squat and Barbell Hip Thrust Exercises.",
+      "journal": "J Appl Biomech",
+      "doi": "10.1123/jab.2014-0301",
+      "pmid": "26214739",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26214739/",
+      "studyType": "emg",
+      "supports": "At estimated 10RM loads, the barbell hip thrust produced higher mean and peak gluteus maximus and biceps femoris EMG than the back squat, with no significant difference in vastus lateralis EMG.",
+      "verified": true,
+      "evidenceExcerpt": "The barbell hip thrust activates the gluteus maximus and biceps femoris to a greater degree than the back squat when using estimated 10RM loads.",
+      "note": "13 trained women. The authors themselves note longitudinal studies are needed; see Plotkin 2023, where higher EMG did not translate into more glute growth."
+    },
+    {
+      "id": "plotkin-2023-hip-thrust-vs-squat-hypertrophy",
+      "authors": "Plotkin DL, Rodas MA, Vigotsky AD, McIntosh MC, Breeze E, Ubrik R, et al.",
+      "year": 2023,
+      "title": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift.",
+      "journal": "Front Physiol",
+      "doi": "10.3389/fphys.2023.1279170",
+      "pmid": "37877099",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37877099/",
+      "studyType": "rct",
+      "supports": "Nine weeks of volume-equated hip thrust or back squat training produced similar MRI-measured gluteus growth; the squat produced more quadriceps and adductor growth, and higher glute EMG in the hip thrust did not consistently predict hypertrophy.",
+      "verified": true,
+      "evidenceExcerpt": "Squat and hip thrust training elicited similar gluteal hypertrophy, greater thigh hypertrophy in SQ, strength increases that favored exercise allocation",
+      "note": "Untrained college-aged participants (HT n=18, SQ n=16), 9 weeks. A correction was published in 2026 (PMID 43017308; PubMed record only says it corrects the article). Two authors disclosed selling exercise-related products."
+    },
+    {
+      "id": "neto-2019-barbell-hip-thrust-review",
+      "authors": "Neto WK, Vieira TL, Gama EF",
+      "year": 2019,
+      "title": "Barbell Hip Thrust, Muscular Activation and Performance: A Systematic Review.",
+      "journal": "J Sports Sci Med",
+      "pmid": "31191088",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31191088/",
+      "studyType": "systematic_review",
+      "supports": "A systematic review of 12 studies found gluteus maximus and biceps femoris EMG higher in the barbell hip thrust than the squat, and reported that the muscle excitation sequence was led by gluteus maximus regardless of hip thrust variation.",
+      "verified": true,
+      "evidenceExcerpt": "hip extensor muscles (gluteus maximus and biceps femoris) demonstrated greater activation in the BHT compared to the squat.",
+      "note": "EMG and sprint-transfer outcomes only; no DOI shown on PubMed (PMCID PMC6544005). Evidence for chronic sprint transfer was mixed."
+    },
+    {
+      "id": "collazo-garcia-2020-hip-thrust-variations-emg",
+      "authors": "Collazo García CL, Rueda J, Suárez Luginick B, Navarro E",
+      "year": 2020,
+      "title": "Differences in the Electromyographic Activity of Lower-Body Muscles in Hip Thrust Variations.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000002859",
+      "pmid": "30335717",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30335717/",
+      "studyType": "emg",
+      "supports": "Changing foot distance and the intended direction of force (external rotation, knee flexion) in the barbell hip thrust changed EMG in quadriceps, gluteus maximus and hamstrings, but not gluteus medius.",
+      "verified": true,
+      "evidenceExcerpt": "significant differences in EMG in all muscles except for the gluteus medius... hip thrust variations have different motor patterns",
+      "note": "Only 7 participants at 40% 1RM. The abstract does not state the direction of each effect, so no specific foot-position rule can be cited from it."
+    },
+    {
+      "id": "brazil-2021-hip-thrust-biomechanics",
+      "authors": "Brazil A, Needham L, Palmer JL, Bezodis IN",
+      "year": 2021,
+      "title": "A comprehensive biomechanical analysis of the barbell hip thrust.",
+      "journal": "PLoS One",
+      "doi": "10.1371/journal.pone.0249307",
+      "pmid": "33780488",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33780488/",
+      "studyType": "biomechanics",
+      "supports": "In the barbell hip thrust at 70% 1RM, extensor demand was significantly greater at the hip than at the knee or pelvis-trunk joint, and the hip extensor moment diminished through the lifting phase rather than staying constant.",
+      "verified": true,
+      "evidenceExcerpt": "hip extensor moments were not found to be consistent throughout the repetition and instead diminished throughout the lifting phase.",
+      "note": "19 resistance-trained men. Contradicts the popular claim that hip-extensor loading is constant or peaks at lockout."
+    },
+    {
+      "id": "maeo-2021-seated-vs-prone-leg-curl-hypertrophy",
+      "authors": "Maeo S, Huang M, Wu Y, Sakurai H, Kusagawa Y, Sugiyama T, et al.",
+      "year": 2021,
+      "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1249/MSS.0000000000002523",
+      "pmid": "33009197",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33009197/",
+      "studyType": "rct",
+      "supports": "After 12 weeks, seated leg curl training increased whole-hamstring muscle volume more than prone leg curl training (+14% vs +9%), with the difference in the biarticular hamstrings.",
+      "verified": true,
+      "evidenceExcerpt": "Training-induced increases in muscle volume were greater in Seated-Leg versus Prone-Leg for the whole hamstrings (+14% vs +9%)",
+      "note": "Within-subject design: 20 healthy adults trained one leg seated and the other prone (70% 1RM, 5x10, 2/wk). Abstract does not describe limb allocation as randomized; 'rct' is the closest enum value. A direct hypertrophy (MRI) outcome."
+    },
+    {
+      "id": "bourne-2017-exercise-selection-hamstring-activation",
+      "authors": "Bourne MN, Williams MD, Opar DA, Al Najjar A, Kerr GK, Shield AJ",
+      "year": 2017,
+      "title": "Impact of exercise selection on hamstring muscle activation.",
+      "journal": "Br J Sports Med",
+      "doi": "10.1136/bjsports-2015-095739",
+      "pmid": "27467123",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27467123/",
+      "studyType": "emg",
+      "supports": "Across 10 exercises, the 45-degree hip extension gave the highest biceps femoris-to-medial hamstring EMG ratio, while leg curl, bent-knee bridge and Nordic exercises favoured the medial hamstrings; fMRI confirmed hip extension loads the long hamstrings.",
+      "verified": true,
+      "evidenceExcerpt": "Hip-extension exercise selectively activates the long hamstrings, and the Nordic exercise preferentially recruits the semitendinosus.",
+      "note": "24 recreationally active men; EMG plus functional MRI (T2 shift). Activation patterns, not training outcomes."
+    },
+    {
+      "id": "andersen-2021-rdl-roman-chair-back-extension-emg",
+      "authors": "Andersen V, Pedersen H, Fimland MS, Shaw M, Solstad TEJ, Stien N, et al.",
+      "year": 2021,
+      "title": "Comparison of Muscle Activity in Three Single-Joint, Hip Extension Exercises in Resistance-Trained Women.",
+      "journal": "J Sports Sci Med",
+      "doi": "10.52082/jssm.2021.181",
+      "pmid": "33948095",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33948095/",
+      "studyType": "emg",
+      "supports": "At 6RM loads, the 45-degree Roman chair back extension and the Romanian deadlift produced higher gluteus maximus EMG than a seated back extension machine, the Roman chair produced the highest biceps femoris EMG, and erector spinae EMG did not differ.",
+      "verified": true,
+      "evidenceExcerpt": "The Roman chair was superior in activating the biceps femoris compared to the two other exercises. All three exercises are appropriate selections for activating the lower back muscles.",
+      "note": "15 resistance-trained women. The Roman chair showed higher glute and biceps femoris EMG specifically in the upper part of the movement."
+    },
+    {
+      "id": "dicus-2023-rdl-reverse-hyper-cable-pull-through-emg",
+      "authors": "Dicus JR, Ellestad SH, Sheaffer JE, Weber CA, Novak NC, Holmstrup ME",
+      "year": 2023,
+      "title": "A Comparison of Muscle Recruitment Across Three Straight-Legged, Hinge-Pattern Resistance Training Exercises.",
+      "journal": "Int J Exerc Sci",
+      "doi": "10.70252/ZAOJ6139",
+      "pmid": "37113509",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37113509/",
+      "studyType": "emg",
+      "supports": "At 50% of estimated 1RM, the cable pull-through produced lower longissimus, multifidus, biceps femoris and semitendinosus EMG than the Romanian deadlift.",
+      "verified": true,
+      "evidenceExcerpt": "Shifting from a gravity-(RDL) to a redirected-resistance (CP) SLH significantly decreased activation in the longissimus (-11.0%), multifidus (-14.1%), biceps femoris (-13.1%), and semitendinosus (-6.8%).",
+      "note": "Light load (50% est. 1RM, 5 reps); sample size not given in abstract. No significant gluteus maximus difference between RDL and pull-through is reported in the abstract."
+    },
+    {
+      "id": "mcgill-2012-kettlebell-swing-spine-loads",
+      "authors": "McGill SM, Marshall LW",
+      "year": 2012,
+      "title": "Kettlebell swing, snatch, and bottoms-up carry: back and hip muscle activation, motion, and low back loads.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e31823a4063",
+      "pmid": "21997449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21997449/",
+      "studyType": "biomechanics",
+      "supports": "A 16-kg kettlebell swing was a hip-hinge pattern with rapid activation-relaxation cycles reaching about 50% MVC in low back extensors and 80% MVC in the gluteals, with about 3,200 N of low back compression and posterior shear of L4 on L5.",
+      "verified": true,
+      "evidenceExcerpt": "rapid muscle activation-relaxation cycles of substantial magnitudes (∼50% of a maximal voluntary contraction [MVC] for the low back extensors and 80% MVC for the gluteal muscles",
+      "note": "Only 7 men plus one expert case study, one kettlebell mass. Loads are modelled estimates, reported as magnitudes, not as a safety threshold. Authors note a few people find swings irritating."
+    },
+    {
+      "id": "del-monte-2020-kettlebell-swing-styles-hamstring-emg",
+      "authors": "Del Monte MJ, Opar DA, Timmins RG, Ross JA, Keogh JWL, Lorenzen C",
+      "year": 2020,
+      "title": "Hamstring Myoelectrical Activity During Three Different Kettlebell Swing Exercises.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000002254",
+      "pmid": "28930870",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28930870/",
+      "studyType": "emg",
+      "supports": "The hip-hinge style kettlebell swing produced greater medial hamstring and biceps femoris EMG than the squat-style and double-knee-extension swings.",
+      "verified": true,
+      "evidenceExcerpt": "The hip hinge kettlebell swing produced the greatest amount of hamstring sEMG for the 3 styles of kettlebell swings assessed.",
+      "note": "n=14; hamstring surface EMG only (glutes and quadriceps not measured). Mean differences were small in absolute terms."
+    },
+    {
+      "id": "schoenfeld-2014-long-lever-posterior-tilt-plank",
+      "authors": "Schoenfeld BJ, Contreras B, Tiryaki-Sonmez G, Willardson JM, Fontana F",
+      "year": 2014,
+      "title": "An electromyographic comparison of a modified version of the plank with a long lever and posterior tilt versus the traditional plank exercise.",
+      "journal": "Sports Biomech",
+      "doi": "10.1080/14763141.2014.942355",
+      "pmid": "25325773",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25325773/",
+      "studyType": "emg",
+      "supports": "A plank with a longer lever and posterior pelvic tilt produced higher upper rectus abdominis, lower abdominal and external oblique EMG than the traditional plank, with the long-lever component contributing more than the pelvic tilt.",
+      "verified": true,
+      "evidenceExcerpt": "the long-lever posterior-tilt plank significantly increases muscle activation compared to the traditional prone plank. The long-lever component tends to contribute more",
+      "note": "19 participants, 30-second holds. Posterior tilt alone only raised external oblique EMG."
+    },
+    {
+      "id": "ekstrom-2007-core-hip-rehab-exercises-emg",
+      "authors": "Ekstrom RA, Donatelli RA, Carp KC",
+      "year": 2007,
+      "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2007.2471",
+      "pmid": "18560185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/",
+      "studyType": "emg",
+      "supports": "Among nine bodyweight exercises, the side-bridge produced EMG high enough (over 45% MVIC) to suggest a strengthening stimulus for gluteus medius and external oblique, whereas the prone bridge (plank) and bridge stayed below 45% MVIC.",
+      "verified": true,
+      "evidenceExcerpt": "The side-bridge exercise could be used for strengthening the gluteus medius and the external oblique abdominis muscles",
+      "note": "30 healthy subjects. The 45% MVIC 'strength' threshold is the authors' interpretive convention, not a measured training outcome."
+    },
+    {
+      "id": "escamilla-2006-abdominal-exercises-emg",
+      "authors": "Escamilla RF, Babb E, DeWitt R, Jew P, Kelleher P, Burnham T, et al.",
+      "year": 2006,
+      "title": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training.",
+      "journal": "Phys Ther",
+      "pmid": "16649890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/",
+      "studyType": "emg",
+      "supports": "Rectus abdominis and internal oblique EMG were highest in ab-wheel type (Power Wheel) roll-out, pike and knee-up, hanging knee-up with straps and the 30-degree incline reverse crunch, compared with the crunch and bent-knee sit-up; the bent-knee sit-up showed high rectus femoris EMG.",
+      "verified": true,
+      "evidenceExcerpt": "internal oblique, and latissimus dorsi muscle EMG activity were highest for the Power Wheel (pike, knee-up, and roll-out), hanging knee-up with straps, and reverse crunch inclined 30 degrees.",
+      "note": "21 healthy adults. No DOI shown on PubMed. Authors' remark that high hip-flexor activity 'may be problematic' for some people with low back problems is speculative. Power Wheel roll-out is a wheeled device close to, but not identical to, a hand-held ab wheel."
+    },
+    {
+      "id": "mcgill-2015-hanging-leg-raise-body-saw",
+      "authors": "McGill S, Andersen J, Cannon J",
+      "year": 2015,
+      "title": "Muscle activity and spine load during anterior chain whole body linkage exercises: the body saw, hanging leg raise and walkout from a push-up.",
+      "journal": "J Sports Sci",
+      "doi": "10.1080/02640414.2014.946437",
+      "pmid": "25111163",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25111163/",
+      "studyType": "biomechanics",
+      "supports": "The hanging straight leg raise produced the highest abdominal activation of the exercises tested (over 130% MVC rectus abdominis, 88% MVC external oblique) with about 3,000 N of modelled spine compression.",
+      "verified": true,
+      "evidenceExcerpt": "The hanging straight leg raise created the highest challenge to the abdominal wall (>130% MVC in rectus abdominis, 88% MVC in external oblique).",
+      "note": "14 males; spine loads are model estimates. Shows the hanging leg raise is an advanced, high-demand exercise; the abstract does not label the load as harmful."
+    },
+    {
+      "id": "axler-1997-abdominal-exercises-low-back-loads",
+      "authors": "Axler CT, McGill SM",
+      "year": 1997,
+      "title": "Low back loads over a variety of abdominal exercises: searching for the safest abdominal challenge.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-199706000-00011",
+      "pmid": "9219209",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9219209/",
+      "studyType": "biomechanics",
+      "supports": "Across 12 abdominal exercises, partial curl-ups generally gave the highest abdominal EMG per unit of estimated lumbar compression, and no single exercise optimally trained all abdominal muscles with minimal spine load.",
+      "verified": true,
+      "evidenceExcerpt": "In general, the partial curl-ups generated the highest muscle challenge-to-spine cost indices.",
+      "note": "Only 9 volunteers; compression is a model estimate. Supports using a variety of abdominal exercises."
+    },
+    {
+      "id": "contreras-2011-to-crunch-or-not",
+      "authors": "Contreras B, Schoenfeld B",
+      "year": 2011,
+      "title": "To Crunch or Not to Crunch: An Evidence-Based Examination of Spinal Flexion Exercises, Their Potential Risks, and Their Applicability to Program Design",
+      "journal": "Strength and Conditioning Journal",
+      "doi": "10.1519/SSC.0b013e3182259d05",
+      "url": "https://doi.org/10.1519/SSC.0b013e3182259d05",
+      "studyType": "narrative_review",
+      "supports": "A narrative review concluded that dynamic spinal flexion exercises such as crunches appear to have a favourable risk-to-reward ratio for people without existing spinal injury or flexion intolerance, noting that the disc-damage concern rests largely on in vitro animal-spine studies.",
+      "verified": true,
+      "evidenceExcerpt": "dynamic spinal flexion exercises provide a favorable risk to reward ratio provided that trainees have no existing spinal injuries or associated contraindications",
+      "note": "Not found by PubMed search; verified on the publisher DOI landing page (free full text), excerpt from the Practical Applications section. Narrative opinion-level review, not a systematic review."
+    },
+    {
+      "id": "hackett-2013-valsalva-intra-abdominal-pressure",
+      "authors": "Hackett DA, Chow CM",
+      "year": 2013,
+      "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e31827de07d",
+      "pmid": "23222073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+      "studyType": "narrative_review",
+      "supports": "A brief Valsalva maneuver is unavoidable with loads above about 80% of maximum or sets to failure; it raises intra-abdominal pressure, which may assist trunk rigidity, and it raises blood pressure, while health risks during resistance exercise remain unconfirmed.",
+      "verified": true,
+      "evidenceExcerpt": "the VM effectively increases IAP, which may assist with spine stability and trunk rigidity during resistance exercise. The health risks associated with the VM during resistance exercise remain unconfirmed.",
+      "note": "Literature review. 'Unconfirmed' risk is not 'no risk': people with cardiovascular or blood-pressure conditions should follow medical advice."
+    },
+    {
+      "id": "mcgill-2009-strongman-carries-trunk",
+      "authors": "McGill SM, McDermott A, Fenwick CM",
+      "year": 2009,
+      "title": "Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e318198f8f7",
+      "pmid": "19528856",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19528856/",
+      "studyType": "biomechanics",
+      "supports": "In strongman events including the farmer's walk and suitcase carry, carrying tasks challenged torso stiffening and hip/trunk muscles differently from lifting tasks, leading the authors to suggest loaded carries complement lifting-based programs.",
+      "verified": true,
+      "evidenceExcerpt": "The carrying events challenged different abilities than the lifting events, suggesting that loaded carrying would enhance traditional lifting-based strength programs.",
+      "note": "Sample size not given in the abstract; modelled spine loads. The abstract gives no farmer's-walk-specific technique result. 'Protective neutral spine' in the abstract is the authors' framing, not a measured outcome."
+    },
+    {
+      "id": "juan-recio-2025-pallof-press-progressions",
+      "authors": "Juan-Recio C, Prat-Luri A, Rondón-Espinosa H, Barbado D, Vera-Garcia FJ",
+      "year": 2025,
+      "title": "Effect of Body Position and Support Surface on the Postural Control Challenge During the Pallof Press Exercise: A Smartphone Accelerometer-Based Study.",
+      "journal": "Medicina (Kaunas)",
+      "doi": "10.3390/medicina61020312",
+      "pmid": "40005429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40005429/",
+      "studyType": "biomechanics",
+      "supports": "Isometric Pallof press variations were harder to hold steady (greater lumbopelvic acceleration) in standing tandem stance than kneeling, and hardest on an unstable hemisphere ball.",
+      "verified": true,
+      "evidenceExcerpt": "The Pallof press performance in standing rather than kneeling... and on a hemisphere ball increased the exercise difficulty compared to more stable surfaces.",
+      "note": "12 physically active participants, elastic-band resistance; pelvis accelerometry as a proxy for postural-control demand, no EMG. The abstract reports no significant difference statement for feet-together standing on the floor versus kneeling; only tandem stance is stated as harder than kneeling."
+    },
+    {
+      "id": "oliva-lozano-2020-core-muscle-activity-review",
+      "authors": "Oliva-Lozano JM, Muyor JM",
+      "year": 2020,
+      "title": "Core Muscle Activity During Physical Fitness Exercises: A Systematic Review.",
+      "journal": "Int J Environ Res Public Health",
+      "doi": "10.3390/ijerph17124306",
+      "pmid": "32560185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32560185/",
+      "studyType": "systematic_review",
+      "supports": "A systematic review found the greatest rectus abdominis, external oblique and erector spinae EMG in free-weight exercises and the greatest internal oblique EMG in core stability exercises, with inconsistent EMG methods across studies.",
+      "verified": true,
+      "evidenceExcerpt": "the greatest activity of the RA, EO, and ES muscles was found in free-weight exercises. The greatest IO activity was observed in core stability exercises",
+      "note": "Studies from 2012-2020 in healthy adults. EMG amplitude comparisons across studies are limited by differing normalization methods."
+    },
+    {
+      "id": "acsm-2009-progression-models",
+      "authors": "American College of Sports Medicine",
+      "year": 2009,
+      "title": "American College of Sports Medicine position stand. Progression models in resistance training for healthy adults.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1249/MSS.0b013e3181915670",
+      "pmid": "19204579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+      "studyType": "position_stand",
+      "supports": "ACSM recommended novices train with 8-12RM loads, sequence multi-joint before single-joint exercises, and increase load 2-10% once they can do one to two repetitions over the target.",
+      "verified": true,
+      "evidenceExcerpt": "it is recommended that 2-10% increase in load be applied when the individual can perform the current workload for one to two repetitions over the desired number.",
+      "note": "Corporate author. Superseded by the 2026 ACSM position stand (Currier et al.), which found fewer prescription variables matter than the 2009 stand implied."
+    },
+    {
+      "id": "currier-2026-acsm-resistance-training-prescription",
+      "authors": "Currier BS, D'Souza AC, Singh MAF, Lowisz CV, Rawson ES, Schoenfeld BJ, et al.",
+      "year": 2026,
+      "title": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1249/MSS.0000000000003897",
+      "pmid": "41843416",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+      "studyType": "position_stand",
+      "supports": "The updated ACSM position stand (overview of 137 systematic reviews) found strength was enhanced by training through a complete range of motion with heavier loads, while equipment type, exercise complexity and time under tension did not consistently affect outcomes.",
+      "verified": true,
+      "evidenceExcerpt": "voluntary strength was enhanced by lifting heavier loads (≥80% one-repetition maximum), through a complete range of motion, for 2-3 sets",
+      "note": "Healthy adults, RT of 6-52 weeks. Updates the 2009 stand. General prescription guidance, not exercise-specific technique."
+    }
+  ],
+  "claims": [
+    {
+      "exercises": [
+        "conventional deadlift"
+      ],
+      "kind": "cue",
+      "statement": "Aim to keep your back position steady rather than letting it round progressively as the bar gets heavy: spinal flexion tends to increase with load in the deadlift. This is a coaching target, not a proven injury threshold.",
+      "citationIds": [
+        "shoji-2025-deadlift-load-lumbar-kyphosis",
+        "cherni-2026-beyond-neutral-spine-deadlift"
+      ]
+    },
+    {
+      "exercises": [
+        "conventional deadlift",
+        "sumo deadlift",
+        "trap-bar deadlift",
+        "Romanian deadlift"
+      ],
+      "kind": "mistake",
+      "statement": "Jumping the weight up quickly is a better-documented concern than small deviations from a perfectly 'neutral' back; a narrative review found abrupt load increases more consistently linked with injury than posture alone.",
+      "citationIds": [
+        "cherni-2026-beyond-neutral-spine-deadlift",
+        "saraceni-2020-lumbar-flexion-lifting-lbp"
+      ]
+    },
+    {
+      "exercises": [
+        "conventional deadlift",
+        "sumo deadlift",
+        "Romanian deadlift"
+      ],
+      "kind": "cue",
+      "statement": "Keep the bar close to your body: in lifting studies, the further the load starts from the body, the larger the bending moment at the lower back.",
+      "citationIds": [
+        "schipplein-1995-horizontal-load-distance-lumbar-moment"
+      ]
+    },
+    {
+      "exercises": [
+        "conventional deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "The conventional deadlift works the spinal erectors and quadriceps strongly as well as the glutes and hamstrings (EMG studies).",
+      "citationIds": [
+        "martin-fuentes-2020-deadlift-emg-review"
+      ]
+    },
+    {
+      "exercises": [
+        "Romanian deadlift",
+        "conventional deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "Compared with the conventional deadlift at the same weight, the Romanian deadlift showed much lower quadriceps (rectus femoris) EMG and lower knee-joint torque; glute EMG was also slightly lower.",
+      "citationIds": [
+        "lee-2018-conventional-vs-romanian-deadlift"
+      ]
+    },
+    {
+      "exercises": [
+        "Romanian deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "The Romanian deadlift is among the exercises with the highest hamstring EMG, with hamstring activity exceeding lower-back erector activity.",
+      "citationIds": [
+        "mcallister-2014-hamstring-exercise-emg",
+        "martin-fuentes-2020-deadlift-emg-review"
+      ]
+    },
+    {
+      "exercises": [
+        "sumo deadlift",
+        "conventional deadlift"
+      ],
+      "kind": "setup",
+      "statement": "Sumo uses a wider stance with toes turned out more, a narrower grip and a more upright torso, and the bar travels a shorter distance; conventional involves roughly 25-40% more bar travel and mechanical work.",
+      "citationIds": [
+        "escamilla-2000-sumo-conventional-deadlift-3d"
+      ]
+    },
+    {
+      "exercises": [
+        "sumo deadlift",
+        "conventional deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "Sumo deadlifts show higher quadriceps (vastus) EMG and conventional deadlifts higher calf (gastrocnemius) EMG; either style is a reasonable choice depending on your goals and build.",
+      "citationIds": [
+        "escamilla-2002-sumo-conventional-deadlift-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "trap-bar deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "Standing inside a trap (hex) bar shifts demand toward the knees: peak moments at the lower back, hip and ankle are lower and the knee moment is higher than with a straight bar.",
+      "citationIds": [
+        "swinton-2011-hex-bar-vs-straight-bar-deadlift"
+      ]
+    },
+    {
+      "exercises": [
+        "good morning"
+      ],
+      "kind": "mistake",
+      "statement": "As the good morning gets heavier, lifters tend to bend their knees more, which shortens the hamstrings; keep the knee bend consistent if the goal is hamstring loading at length.",
+      "citationIds": [
+        "vigotsky-2015-good-morning-load-kinematics"
+      ]
+    },
+    {
+      "exercises": [
+        "good morning"
+      ],
+      "kind": "muscles",
+      "statement": "The good morning works the hamstrings and spinal erectors, with EMG in both tending to rise as load increases.",
+      "citationIds": [
+        "vigotsky-2015-good-morning-load-kinematics"
+      ]
+    },
+    {
+      "exercises": [
+        "hip thrust",
+        "glute bridge"
+      ],
+      "kind": "muscles",
+      "statement": "The hip thrust is a hip-dominant exercise: the hip extensors do far more work than the knee or trunk, and glute EMG is higher than in the back squat.",
+      "citationIds": [
+        "brazil-2021-hip-thrust-biomechanics",
+        "contreras-2015-hip-thrust-vs-squat-emg",
+        "neto-2019-barbell-hip-thrust-review"
+      ]
+    },
+    {
+      "exercises": [
+        "hip thrust",
+        "glute bridge"
+      ],
+      "kind": "setup",
+      "statement": "Where you place your feet and how you direct your push (for example pushing the knees outward) changes how much the quadriceps, glutes and hamstrings contribute; the study does not establish one best foot position.",
+      "citationIds": [
+        "collazo-garcia-2020-hip-thrust-variations-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "hip thrust",
+        "glute bridge"
+      ],
+      "kind": "muscles",
+      "statement": "For glute growth the hip thrust and back squat performed similarly over nine weeks in beginners; the squat added more quadriceps and adductor growth.",
+      "citationIds": [
+        "plotkin-2023-hip-thrust-vs-squat-hypertrophy"
+      ]
+    },
+    {
+      "exercises": [
+        "seated leg curl",
+        "lying leg curl"
+      ],
+      "kind": "setup",
+      "statement": "If both machines are available, the seated leg curl (hips flexed, hamstrings lengthened) produced more hamstring growth than the lying version over 12 weeks.",
+      "citationIds": [
+        "maeo-2021-seated-vs-prone-leg-curl-hypertrophy"
+      ]
+    },
+    {
+      "exercises": [
+        "seated leg curl",
+        "lying leg curl",
+        "Romanian deadlift",
+        "back extension"
+      ],
+      "kind": "muscles",
+      "statement": "Knee-flexion exercises such as the leg curl shift activity toward the medial (inner) hamstrings, while hip-extension exercises such as the 45° back extension selectively activate the long hamstrings including biceps femoris long head, so including both types covers the whole muscle group.",
+      "citationIds": [
+        "bourne-2017-exercise-selection-hamstring-activation"
+      ]
+    },
+    {
+      "exercises": [
+        "back extension (45° hyperextension)"
+      ],
+      "kind": "muscles",
+      "statement": "The 45° back extension is a hip-extension exercise as much as a back exercise: in one comparison it produced higher biceps femoris EMG than the Romanian deadlift, higher glute EMG than a seated back-extension machine, and similar lower-back (erector spinae) EMG.",
+      "citationIds": [
+        "andersen-2021-rdl-roman-chair-back-extension-emg",
+        "bourne-2017-exercise-selection-hamstring-activation"
+      ]
+    },
+    {
+      "exercises": [
+        "cable pull-through",
+        "Romanian deadlift"
+      ],
+      "kind": "muscles",
+      "statement": "The cable pull-through is a hinge with lower spinal-erector and hamstring EMG than the Romanian deadlift at light loads.",
+      "citationIds": [
+        "dicus-2023-rdl-reverse-hyper-cable-pull-through-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "kettlebell swing"
+      ],
+      "kind": "cue",
+      "statement": "Swing with a hip hinge rather than a squat: the hinge style produced the highest hamstring EMG of three swing styles.",
+      "citationIds": [
+        "del-monte-2020-kettlebell-swing-styles-hamstring-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "kettlebell swing"
+      ],
+      "kind": "muscles",
+      "statement": "The swing is driven by fast, pulsed contraction of the glutes (about 80% of maximum with 16 kg) and lower-back extensors (about 50%), followed by relaxation.",
+      "citationIds": [
+        "mcgill-2012-kettlebell-swing-spine-loads"
+      ]
+    },
+    {
+      "exercises": [
+        "plank"
+      ],
+      "kind": "cue",
+      "statement": "To make a plank harder without adding time, lengthen the lever and tuck the pelvis (posterior tilt): this raised rectus abdominis and external oblique EMG, mostly because of the longer lever.",
+      "citationIds": [
+        "schoenfeld-2014-long-lever-posterior-tilt-plank"
+      ]
+    },
+    {
+      "exercises": [
+        "side plank"
+      ],
+      "kind": "muscles",
+      "statement": "The side plank works the external obliques and the gluteus medius to a relatively high level (over 45% of maximum voluntary contraction).",
+      "citationIds": [
+        "ekstrom-2007-core-hip-rehab-exercises-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "plank"
+      ],
+      "kind": "muscles",
+      "statement": "A standard front plank produces low-to-moderate trunk muscle activity (under about 45% of maximum), making it more of an endurance/stability exercise than a strength one.",
+      "citationIds": [
+        "ekstrom-2007-core-hip-rehab-exercises-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "crunch",
+        "cable crunch"
+      ],
+      "kind": "cue",
+      "statement": "A partial curl-up (lifting only the shoulder blades) gives a high abdominal challenge relative to the estimated load on the lower back.",
+      "citationIds": [
+        "axler-1997-abdominal-exercises-low-back-loads"
+      ]
+    },
+    {
+      "exercises": [
+        "crunch",
+        "cable crunch"
+      ],
+      "kind": "muscles",
+      "statement": "Crunches train the rectus abdominis and obliques through spinal flexion; for people without existing back injury or flexion intolerance, a review judged the risk-to-reward ratio favourable.",
+      "citationIds": [
+        "contreras-2011-to-crunch-or-not"
+      ]
+    },
+    {
+      "exercises": [
+        "crunch",
+        "ab wheel rollout"
+      ],
+      "kind": "muscles",
+      "statement": "Bent-knee sit-ups, pikes/knee-ups and incline reverse crunches showed high hip-flexor (rectus femoris) EMG; the crunch and the roll-out were not among the highest.",
+      "citationIds": [
+        "escamilla-2006-abdominal-exercises-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "ab wheel rollout",
+        "hanging leg raise"
+      ],
+      "kind": "muscles",
+      "statement": "Wheel roll-outs and hanging knee/leg raises produced abdominal EMG among the highest of the exercises tested, so treat them as demanding progressions.",
+      "citationIds": [
+        "escamilla-2006-abdominal-exercises-emg",
+        "mcgill-2015-hanging-leg-raise-body-saw"
+      ]
+    },
+    {
+      "exercises": [
+        "Pallof press"
+      ],
+      "kind": "setup",
+      "statement": "Progress the Pallof press by narrowing your base: kneeling is the most stable, a standing tandem (split, in-line) stance is harder to hold steady.",
+      "citationIds": [
+        "juan-recio-2025-pallof-press-progressions"
+      ]
+    },
+    {
+      "exercises": [
+        "farmer's carry"
+      ],
+      "kind": "muscles",
+      "statement": "Loaded carries challenge trunk stiffness and the hip muscles in a different way from lifts, so they complement rather than duplicate deadlift-type training.",
+      "citationIds": [
+        "mcgill-2009-strongman-carries-trunk"
+      ]
+    },
+    {
+      "exercises": [
+        "conventional deadlift",
+        "sumo deadlift",
+        "trap-bar deadlift",
+        "Romanian deadlift",
+        "good morning",
+        "hip thrust",
+        "farmer's carry"
+      ],
+      "kind": "cue",
+      "statement": "On heavy efforts a brief breath-hold (Valsalva) happens naturally and raises intra-abdominal pressure, which may help keep the trunk rigid; it also raises blood pressure, so people with cardiovascular or blood-pressure conditions should follow medical advice.",
+      "citationIds": [
+        "hackett-2013-valsalva-intra-abdominal-pressure"
+      ]
+    },
+    {
+      "exercises": [
+        "conventional deadlift",
+        "sumo deadlift"
+      ],
+      "kind": "setup",
+      "statement": "A lifting belt changes abdominal muscle activity (higher rectus abdominis, lower external oblique EMG) in the deadlift; the study did not measure injury or performance outcomes, so treat a belt as optional.",
+      "citationIds": [
+        "escamilla-2002-sumo-conventional-deadlift-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "all hip-dominant and trunk exercises"
+      ],
+      "kind": "setup",
+      "statement": "Use a full range of motion and add load gradually (about 2-10% once you can exceed your target reps by one or two).",
+      "citationIds": [
+        "currier-2026-acsm-resistance-training-prescription",
+        "acsm-2009-progression-models"
+      ]
+    }
+  ],
+  "unsupportedClaims": [
+    {
+      "claim": "Any rounding of the lower back when lifting causes back injury.",
+      "whatEvidenceSays": "Low-quality evidence from a meta-analysis found no association between greater lumbar flexion during lifting and low back pain; a narrative review notes trained lifters commonly flex somewhat without clear prospective evidence of harm. Evidence is from mostly non-barbell tasks, so heavy-load safety is unproven either way; 'keep the back steady' is best presented as a convention cue.",
+      "citationIds": [
+        "saraceni-2020-lumbar-flexion-lifting-lbp",
+        "cherni-2026-beyond-neutral-spine-deadlift",
+        "shoji-2025-deadlift-load-lumbar-kyphosis"
+      ]
+    },
+    {
+      "claim": "Always lift with your legs, not your back (squat-lifting protects the spine).",
+      "whatEvidenceSays": "A systematic review of biomechanical studies found spinal compression and net moments equal or somewhat higher in squat versus stoop lifting and no support for advocating squat lifting to prevent low back pain.",
+      "citationIds": [
+        "van-dieen-1999-stoop-or-squat-lifting"
+      ]
+    },
+    {
+      "claim": "Hip thrusts build bigger glutes than squats because glute EMG is higher.",
+      "whatEvidenceSays": "Glute EMG is higher in the hip thrust, but a 9-week training study found similar gluteal hypertrophy from hip thrusts and squats, and EMG did not consistently predict growth.",
+      "citationIds": [
+        "contreras-2015-hip-thrust-vs-squat-emg",
+        "plotkin-2023-hip-thrust-vs-squat-hypertrophy"
+      ]
+    },
+    {
+      "claim": "The hip thrust loads the glutes hardest at the top (lockout).",
+      "whatEvidenceSays": "Inverse-dynamics analysis found the hip extensor moment diminished through the lifting phase rather than being constant or peaking at lockout.",
+      "citationIds": [
+        "brazil-2021-hip-thrust-biomechanics"
+      ]
+    },
+    {
+      "claim": "Crunches are dangerous and will damage your discs.",
+      "whatEvidenceSays": "The disc-damage argument rests largely on in vitro animal-spine models; a narrative review judged spinal flexion exercise to have a favourable risk-to-reward ratio in people without existing spinal injury or flexion intolerance. No trial evidence either way.",
+      "citationIds": [
+        "contreras-2011-to-crunch-or-not",
+        "axler-1997-abdominal-exercises-low-back-loads"
+      ]
+    },
+    {
+      "claim": "Never hold your breath when lifting.",
+      "whatEvidenceSays": "A review found a brief Valsalva is unavoidable above about 80% of maximum or near failure, raises intra-abdominal pressure, and that health risks during resistance exercise remain unconfirmed (blood pressure does rise).",
+      "citationIds": [
+        "hackett-2013-valsalva-intra-abdominal-pressure"
+      ]
+    },
+    {
+      "claim": "The sumo deadlift is safer for the lower back than conventional.",
+      "whatEvidenceSays": "The fetched studies show a 5-10 degree more upright trunk in sumo but no significant difference in hip moments, and report no lumbar-load or injury comparison. Only the trap bar has verified evidence here of a lower peak lumbar moment.",
+      "citationIds": [
+        "escamilla-2000-sumo-conventional-deadlift-3d",
+        "swinton-2011-hex-bar-vs-straight-bar-deadlift"
+      ]
+    },
+    {
+      "claim": "Planks are the best exercise for strengthening the abs.",
+      "whatEvidenceSays": "Standard plank EMG is below about 45% MVIC; roll-outs, hanging leg raises and free-weight exercises show higher abdominal EMG (EMG amplitude, not a training outcome).",
+      "citationIds": [
+        "ekstrom-2007-core-hip-rehab-exercises-emg",
+        "escamilla-2006-abdominal-exercises-emg",
+        "oliva-lozano-2020-core-muscle-activity-review"
+      ]
+    }
+  ],
+  "conventionCues": [
+    "Deadlift: set the bar over the mid-foot, shins close to the bar, shoulders slightly in front of the bar, 'take the slack out' before pulling.",
+    "Deadlift/RDL: 'chest up', 'lats tight / squeeze oranges in your armpits', 'push the floor away'.",
+    "Deadlift/RDL/good morning: hold a 'neutral spine' (shown as a cue; the evidence does not establish an injury threshold for small amounts of flexion).",
+    "Romanian deadlift: soft knees, push the hips back, lower the bar to about mid-shin or until the hamstrings limit the hinge.",
+    "Sumo deadlift: push the knees out over the toes; shins vertical at the start.",
+    "Hip thrust: upper back on the bench at about the bottom of the shoulder blades, shins roughly vertical at the top, chin tucked, ribs down, pause and squeeze at lockout without over-arching the lower back.",
+    "Back extension: set the pad just below the hip crease; round the upper back slightly and tuck the chin to bias the glutes, or keep the spine straight to bias the erectors (no direct evidence fetched for these pad/posture effects).",
+    "Leg curl: keep the hips pressed into the pad, align the knee with the machine pivot, control the lowering phase.",
+    "Cable pull-through: step far enough forward to keep tension, hinge back, finish by squeezing the glutes rather than leaning back.",
+    "Kettlebell swing: 'hike' the bell back, snap the hips, let the arms act as ropes, bell floats to about chest height.",
+    "Plank: to lengthen the lever, walk the elbows further forward of the shoulders (how the lever is lengthened is not described in the fetched abstract).",
+    "Hip thrust: adjust foot distance until you feel the glutes, not the quads or hamstrings, doing most of the work.",
+    "Plank / side plank: straight line from head to heels, squeeze glutes, do not let the hips sag or pike.",
+    "Crunch / cable crunch: curl the ribcage toward the pelvis rather than pulling with the hips or arms; do not yank the neck.",
+    "Hanging leg raise: avoid swinging; curl the pelvis up at the top rather than only lifting the legs.",
+    "Ab wheel rollout: keep ribs down and pelvis tucked; only roll out as far as you can without the lower back sagging.",
+    "Pallof press: stand side-on to the cable, press straight out from the sternum and resist rotation; hips and shoulders stay square.",
+    "Farmer's carry: stand tall, shoulders down and back, short quick steps, do not lean or let the weights swing.",
+    "General bracing: 'breathe into the belly and brace 360 degrees' before each heavy rep; a belt is something to brace against."
+  ]
+}

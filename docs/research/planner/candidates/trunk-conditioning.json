@@ -1,0 +1,1699 @@
+{
+ "citations": [
+  {
+   "id": "oliva-lozano-2020-core-emg-review",
+   "pmid": "32560185",
+   "doi": "10.3390/ijerph17124306",
+   "authors": "Oliva-Lozano JM, Muyor JM",
+   "year": 2020,
+   "title": "Core Muscle Activity During Physical Fitness Exercises: A Systematic Review.",
+   "journal": "Int J Environ Res Public Health",
+   "studyType": "systematic_review",
+   "supports": "A systematic review of EMG studies in healthy adults found the highest rectus abdominis, external oblique and erector spinae activity in free-weight exercises, while noting inconsistent EMG methods between studies.",
+   "quote": "The main findings indicate that the greatest activity of the RA, EO, and ES muscles was found in free-weight exercises."
+  },
+  {
+   "id": "martuscello-2013-core-emg-review",
+   "pmid": "23542879",
+   "doi": "10.1519/JSC.0b013e318291b8da",
+   "authors": "Martuscello JM, Nuzzo JL, Ashley CD, Campbell BI, Orriola JJ, Mayer JM",
+   "year": 2013,
+   "title": "Systematic review of core muscle activity during physical fitness exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "systematic_review",
+   "supports": "A systematic review of EMG studies found lumbar multifidus activity higher in free-weight exercises than in ball/device exercises; it covered only multifidus, transverse abdominis and quadratus lumborum, not rectus abdominis or the obliques.",
+   "quote": "lumbar multifidus EMG activity is greater during free weight exercises compared with ball/device exercises and is similar during core stability and ball/device exercises"
+  },
+  {
+   "id": "escamilla-2006-abdominal-emg",
+   "pmid": "16649890",
+   "authors": "Escamilla RF, Babb E, DeWitt R, et al.",
+   "year": 2006,
+   "title": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training.",
+   "journal": "Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: among traditional and device abdominal exercises, a wheel roll-out, a hanging knee-up with straps and a reverse crunch on a 30-degree incline gave the highest rectus abdominis and internal oblique activity, above the crunch.",
+   "quote": "Upper and lower rectus abdominis, internal oblique, and latissimus dorsi muscle EMG activity were highest for the Power Wheel (pike, knee-up, and roll-out), hanging knee-up with straps, and reverse crunch inclined 30 degrees."
+  },
+  {
+   "id": "escamilla-2010-swiss-ball-emg",
+   "pmid": "20436242",
+   "doi": "10.2519/jospt.2010.3073",
+   "authors": "Escamilla RF, Lewis C, Bell D, et al.",
+   "year": 2010,
+   "title": "Core muscle activation during Swiss ball and traditional abdominal exercises.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: a roll-out (performed on a Swiss ball) activated rectus abdominis, the obliques and latissimus dorsi more than most compared exercises including the crunch, with low rectus femoris and lumbar paraspinal activity.",
+   "quote": "The roll-out and pike were the most effective exercises in activating upper and lower rectus abdominis, external and internal obliques, and latissimus dorsi muscles, while minimizing lumbar paraspinals and rectus femoris activity."
+  },
+  {
+   "id": "sternlicht-2007-stability-ball-crunch",
+   "pmid": "17530978",
+   "doi": "10.1519/R-20436.1",
+   "authors": "Sternlicht E, Rugg S, Fujii LL, Tomomitsu KF, Seki MM",
+   "year": 2007,
+   "title": "Electromyographic comparison of a stability ball crunch with a traditional crunch.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: a stability ball crunch produced more rectus abdominis and external oblique activity than a floor crunch when the ball was under the lower back, and less when the ball was under the shoulder blades.",
+   "quote": "Muscle activity for the upper and lower portions of the rectus abdominis and external oblique for a traditional crunch was significantly lower than for the crunch performed in the SB-low position but significantly greater than the SB-high position."
+  },
+  {
+   "id": "sternlicht-2003-abdominal-devices",
+   "pmid": "12930170",
+   "doi": "10.1519/1533-4287(2003)017<0463:eaoama>2.0.co;2",
+   "authors": "Sternlicht E, Rugg S",
+   "year": 2003,
+   "title": "Electromyographic analysis of abdominal muscle activity using portable abdominal exercise devices and a traditional crunch.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: abdominal devices matched or exceeded a floor crunch only when they kept crunch mechanics and added external resistance, which is the basis for treating loaded crunch variants (cable, machine) as crunches with added load.",
+   "quote": "The results suggest that portable abdominal devices are most effective if they not only mimic the mechanics of a traditional crunch, but also provide external resistance to increase the involvement of the abdominal musculature."
+  },
+  {
+   "id": "monfort-panego-2009-abdominal-emg-synthesis",
+   "pmid": "19362234",
+   "doi": "10.1016/j.jmpt.2009.02.007",
+   "authors": "Monfort-Pañego M, Vera-García FJ, Sánchez-Zuriaga D, Sarti-Martínez MA",
+   "year": 2009,
+   "title": "Electromyographic studies in abdominal exercises: a literature synthesis.",
+   "journal": "J Manipulative Physiol Ther",
+   "studyType": "narrative_review",
+   "supports": "A literature synthesis of 87 abdominal EMG studies concluded that spine flexion and rotation without hip flexion, and added load or incline, are the main factors when choosing abdominal strengthening exercises; the studies were too inconsistent to pool.",
+   "quote": "The most important factors for the selection of abdominal strengthening exercises are (a) spine flexion and rotation without hip flexion, (b) arm support, (c) lower body segments involvement controlling the correct performance, (d) inclined planes or additional loads to increase the contraction intensity significantly"
+  },
+  {
+   "id": "konrad-2001-trunk-training-emg",
+   "pmid": "12937449",
+   "authors": "Konrad P, Schmitz K, Denner A",
+   "year": 2001,
+   "title": "Neuromuscular Evaluation of Trunk-Training Exercises.",
+   "journal": "J Athl Train",
+   "studyType": "emg",
+   "supports": "EMG: pure spine-flexion exercises such as the curl-up strongly activate the abdominal muscles (rectus abdominis and external oblique were recorded).",
+   "quote": "Pure spine-flexion exercises, such as a curl-up, produced sufficient and isolated activation (greater than 50% MVC) of the abdominal muscles."
+  },
+  {
+   "id": "andersson-1997-abdominal-hip-flexor",
+   "pmid": "9118976",
+   "doi": "10.1007/s004210050135",
+   "authors": "Andersson EA, Nilsson J, Ma Z, Thorstensson A",
+   "year": 1997,
+   "title": "Abdominal and hip flexor muscle activation during various training exercises.",
+   "journal": "Eur J Appl Physiol Occup Physiol",
+   "studyType": "emg",
+   "supports": "EMG (including fine-wire iliacus): hip flexors are highly active only in exercises that involve hip flexion such as leg lifts, and bilateral leg lifts also require abdominal activation.",
+   "quote": "The hip flexors were highly activated only in exercises involving hip flexion, either lifting the whole upper body or the legs."
+  },
+  {
+   "id": "mcgill-2015-hanging-leg-raise",
+   "pmid": "25111163",
+   "doi": "10.1080/02640414.2014.946437",
+   "authors": "McGill S, Andersen J, Cannon J",
+   "year": 2015,
+   "title": "Muscle activity and spine load during anterior chain whole body linkage exercises: the body saw, hanging leg raise and walkout from a push-up.",
+   "journal": "J Sports Sci",
+   "studyType": "emg",
+   "supports": "EMG and spine-load modelling: the hanging straight leg raise produced very high rectus abdominis and external oblique activity.",
+   "quote": "The hanging straight leg raise created the highest challenge to the abdominal wall (>130% MVC in rectus abdominis, 88% MVC in external oblique)."
+  },
+  {
+   "id": "youdas-2008-ab-slide-emg",
+   "pmid": "18978615",
+   "doi": "10.1519/JSC.0b013e31818745bf",
+   "authors": "Youdas JW, Guck BR, Hebrink RC, Rugotzke JD, Madson TJ, Hollman JH",
+   "year": 2008,
+   "title": "An electromyographic analysis of the Ab-Slide exercise, abdominal crunch, supine double leg thrust, and side bridge in healthy young adults: implications for rehabilitation professionals.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: a roll-out style device (Ab-Slide) produced more abdominal muscle activity and less rectus femoris activity than the crunch, supine double leg thrust and side bridge.",
+   "quote": "The Ab-Slide elicited the greatest EMG activity for the abdominal muscles and the least for the rectus femoris."
+  },
+  {
+   "id": "ekstrom-2007-core-rehab-emg",
+   "pmid": "18560185",
+   "doi": "10.2519/jospt.2007.2471",
+   "authors": "Ekstrom RA, Donatelli RA, Carp KC",
+   "year": 2007,
+   "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: the side bridge loads the external oblique and gluteus medius enough to be considered strengthening, and the quadruped arm/leg lift may strengthen gluteus maximus.",
+   "quote": "The side-bridge exercise could be used for strengthening the gluteus medius and the external oblique abdominis muscles, and the quadruped arm/lower extremity lift exercise may help strengthen the gluteus maximus muscle."
+  },
+  {
+   "id": "calatayud-2017-plank-progression",
+   "pmid": "28157133",
+   "doi": "10.1097/PHM.0000000000000713",
+   "authors": "Calatayud J, Casaña J, Martín F, Jakobsen MD, Colado JC, Andersen LL",
+   "year": 2017,
+   "title": "Progression of Core Stability Exercises Based on the Extent of Muscle Activity.",
+   "journal": "Am J Phys Med Rehabil",
+   "studyType": "emg",
+   "supports": "EMG: plank variations can be ordered by muscle activity; the suspended roll-out and suspended prone planks load the abdominals most, and lateral planks load the lumbar erector spinae most.",
+   "quote": "Although suspended prone plank and the suspended roll-out plank were most efficient for the abdominal muscles, suspended and stable lateral planks were most efficient for the lumbar muscles."
+  },
+  {
+   "id": "garcia-vaquero-2012-bridge-emg",
+   "pmid": "22436839",
+   "doi": "10.1016/j.jelekin.2012.02.017",
+   "authors": "García-Vaquero MP, Moreside JM, Brontons-Gil E, Peco-González N, Vera-Garcia FJ",
+   "year": 2012,
+   "title": "Trunk muscle activation during stabilization exercises with single and double leg support.",
+   "journal": "J Electromyogr Kinesiol",
+   "studyType": "emg",
+   "supports": "EMG: the front bridge (plank) mainly activates rectus abdominis and the side bridge mainly the obliques; the same study recorded the bird dog.",
+   "quote": "Back, front and side bridges primarily activated the ES (approximately 17% MVC), RA (approximately 30% MVC) and muscles required to support the lateral moment (mostly obliques), respectively."
+  },
+  {
+   "id": "stevens-2007-four-point-kneeling",
+   "pmid": "16896840",
+   "doi": "10.1007/s00586-006-0181-1",
+   "authors": "Stevens VK, Vleeming A, Bouche KG, Mahieu NN, Vanderstraeten GG, Danneels LA",
+   "year": 2007,
+   "title": "Electromyographic activity of trunk and hip muscles during stabilization exercises in four-point kneeling in healthy volunteers.",
+   "journal": "Eur Spine J",
+   "studyType": "emg",
+   "supports": "EMG: in four-point kneeling leg and arm-leg extension exercises (bird dog family) the lumbar multifidus and gluteus maximus are the most active muscles and rectus abdominis activity is low.",
+   "quote": "were consistently found in the ipsilateral lumbar multifidus and gluteus maximus. During both the single leg extension (exercise 1) and the leg and arm extension exercise (exercise 2) the contralateral internal oblique and ipsilateral external oblique reached high levels"
+  },
+  {
+   "id": "lawrence-2026-multifidus-exercises",
+   "pmid": "42320454",
+   "doi": "10.1016/j.jelekin.2026.103179",
+   "authors": "Lawrence MA, Swanson BT, Silfies SP, Winchester JB",
+   "year": 2026,
+   "title": "Activation of the deep lumbar multifidus during common rehabilitation and resistance exercises.",
+   "journal": "J Electromyogr Kinesiol",
+   "studyType": "emg",
+   "supports": "Fine-wire EMG: trunk extension exercises activate the deep lumbar multifidus more than the bird dog, but the bird dog activates it with the least accompanying erector spinae activity.",
+   "quote": "The greatest activation of the DLM occurs during large trunk extension-based exercises, but the bird-dog best activates the DLM with minimal synergistic activation (superficial multifidus and erector spinae)."
+  },
+  {
+   "id": "ng-2001-axial-rotation-emg",
+   "pmid": "11398861",
+   "doi": "10.1016/S0736-0266(00)90027-5",
+   "authors": "Ng JK, Parnianpour M, Richardson CA, Kippers V",
+   "year": 2001,
+   "title": "Functional roles of abdominal and back muscles during isometric axial rotation of the trunk.",
+   "journal": "J Orthop Res",
+   "studyType": "emg",
+   "supports": "EMG: during isometric trunk axial rotation the external oblique, internal oblique, latissimus dorsi and iliocostalis change activity with rotation direction, while rectus abdominis and multifidus do not, identifying the obliques as the direction-specific rotators.",
+   "quote": "Significant differences in activity between the right and left axial rotation exertions were demonstrated in external oblique, internal oblique, latissimus dorsi and iliocostalis lumborum while no difference was shown in rectus abdominis and multifidus."
+  },
+  {
+   "id": "kumar-2002-axial-rotation-emg",
+   "pmid": "12121688",
+   "doi": "10.1016/s1050-6411(01)00018-9",
+   "authors": "Kumar S, Narayan Y, Garand D",
+   "year": 2002,
+   "title": "Electromyography of trunk muscles in isometric graded axial rotation.",
+   "journal": "J Electromyogr Kinesiol",
+   "studyType": "emg",
+   "supports": "EMG: in seated, stabilised isometric axial rotation the external obliques and latissimus dorsi increase with effort while the erector spinae behave as stabilisers rather than rotators.",
+   "quote": "With the increasing grades of contraction the latissimus dorsi and the external obliques increased their magnitude significantly whereas that of the erectores spinae underwent a decrease in proportionate terms (but not in absolute magnitude) suggesting their role as stabilizers but not as rotators."
+  },
+  {
+   "id": "santana-2007-standing-cable-press",
+   "pmid": "18076235",
+   "doi": "10.1519/R-20476.1",
+   "authors": "Santana JC, Vera-Garcia FJ, McGill SM",
+   "year": 2007,
+   "title": "A kinetic and electromyographic comparison of the standing cable press and bench press.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG and modelling: pressing a cable with one arm from standing is limited by torso muscle activation and whole-body stability (contralateral abdominal and latissimus activity was high), the mechanism behind cable anti-rotation presses.",
+   "quote": "Our EMG findings show that SCP performance is limited by the activation and neuromuscular coordination of torso muscles, not maximal muscle activation of the chest and shoulder muscles."
+  },
+  {
+   "id": "juan-recio-2025-pallof-press",
+   "pmid": "40005429",
+   "doi": "10.3390/medicina61020312",
+   "authors": "Juan-Recio C, Prat-Luri A, Rondón-Espinosa H, Barbado D, Vera-Garcia FJ",
+   "year": 2025,
+   "title": "Effect of Body Position and Support Surface on the Postural Control Challenge During the Pallof Press Exercise: A Smartphone Accelerometer-Based Study.",
+   "journal": "Medicina (Kaunas)",
+   "studyType": "biomechanics",
+   "supports": "An accelerometer study of Pallof press variations states that their intensity has not been quantified; it ranked variations by postural-control demand, not muscle activity.",
+   "quote": "Although different variations of the Pallof press exercise are commonly performed in sports and fitness settings to increase core stability, the intensity/difficulty of these variations is unknown and therefore it is difficult to control the training load and establish exercise progressions."
+  },
+  {
+   "id": "ellestad-2024-loaded-carry-emg",
+   "pmid": "38665162",
+   "doi": "10.70252/NWUE9985",
+   "authors": "Ellestad SH, Holcomb TP, Swiergol AM, Holmstrup ME, Dicus JR",
+   "year": 2024,
+   "title": "The Quantification of Muscle Activation During the Loaded Carry Movement Pattern.",
+   "journal": "Int J Exerc Sci",
+   "studyType": "emg",
+   "supports": "EMG: farmer's and suitcase carries raise rectus abdominis, external oblique, longissimus and multifidus activity, and the suitcase carry adds activity on the loaded side.",
+   "quote": "The FC and SC were characterized by increased core muscle activation bilaterally, with the SC exhibiting unique additions to ipsilateral muscle activation."
+  },
+  {
+   "id": "stastny-2015-farmers-walk-gluteus",
+   "pmid": "25964819",
+   "doi": "10.1515/hukin-2015-0016",
+   "authors": "Stastny P, Lehnert M, Zaatar A, Svoboda Z, Xaverova Z, Pietraszewski P",
+   "year": 2015,
+   "title": "The Gluteus Medius Vs. Thigh Muscles Strength Ratio and Their Relation to Electromyography Amplitude During a Farmer's Walk Exercise.",
+   "journal": "J Hum Kinet",
+   "studyType": "emg",
+   "supports": "EMG: the farmer's walk activates the gluteus medius, more so in people whose hip abductors are weak relative to their thigh muscles.",
+   "quote": "The Farmer's walk is recommended as an exercise which can strengthen the gluteus medius, especially for individuals with a HAB/H ratio < 1 and HAB/Q < 0.5."
+  },
+  {
+   "id": "mcgill-2009-strongman-events",
+   "pmid": "19528856",
+   "doi": "10.1519/JSC.0b013e318198f8f7",
+   "authors": "McGill SM, McDermott A, Fenwick CM",
+   "year": 2009,
+   "title": "Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness.",
+   "journal": "J Strength Cond Res",
+   "studyType": "biomechanics",
+   "supports": "EMG-driven spine modelling of strongman events (including farmer's walk and suitcase carry) found that carrying challenges different abilities than lifting, so lifts are not a like-for-like replacement for carries.",
+   "quote": "The carrying events challenged different abilities than the lifting events, suggesting that loaded carrying would enhance traditional lifting-based strength programs."
+  },
+  {
+   "id": "pratt-2020-deadlift-grip-emg",
+   "pmid": "32446132",
+   "doi": "10.1016/j.jelekin.2020.102428",
+   "authors": "Pratt J, Hoffman A, Grainger A, Ditroilo M",
+   "year": 2020,
+   "title": "Forearm electromyographic activity during the deadlift exercise is affected by grip type and sex.",
+   "journal": "J Electromyogr Kinesiol",
+   "studyType": "emg",
+   "supports": "EMG: holding a deadlift with a double overhand or hook grip produces more forearm muscle activity than a mixed grip (deadlift data, used here only as an analogue for grip demand when holding a heavy load).",
+   "quote": "Athletes aiming to maximise muscle activation and potentially develop their grip strength should utilise a DOH grip or HG."
+  },
+  {
+   "id": "harris-2016-strongman-physiological",
+   "pmid": "26439778",
+   "doi": "10.1519/JSC.0000000000001217",
+   "authors": "Harris NK, Woulfe CJ, Wood MR, Dulson DK, Gluchowski AK, Keogh JB",
+   "year": 2016,
+   "title": "Acute Physiological Responses to Strongman Training Compared to Traditional Strength Training.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "A crossover study found that a strongman session including sled drags and farmer's walks raised heart rate, lactate and energy expenditure to a similar extent as a traditional heavy lifting session.",
+   "quote": "Compared to RST, ST represents an equivalent physiological stimulus on key parameters indicative of potential training-induced adaptive responses."
+  },
+  {
+   "id": "calatayud-2015-battle-rope-emg",
+   "pmid": "25853917",
+   "doi": "10.1519/JSC.0000000000000963",
+   "authors": "Calatayud J, Martin F, Colado JC, Benítez JC, Jakobsen MD, Andersen LL",
+   "year": 2015,
+   "title": "Muscle Activity During Unilateral vs. Bilateral Battle Rope Exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: battle rope waves produce moderate to high activity in the anterior deltoid, external oblique and lumbar erector spinae, and low gluteus medius activity.",
+   "quote": "In conclusion, both wave movements can be used to provide moderate to high levels of muscle activity in the AD, OBLIQ, and LUMB."
+  },
+  {
+   "id": "ratamess-2015-battling-rope-metabolic",
+   "pmid": "24942174",
+   "doi": "10.1519/JSC.0000000000000584",
+   "authors": "Ratamess NA, Rosenberg JG, Klei S, et al.",
+   "year": 2015,
+   "title": "Comparison of the acute metabolic responses to traditional resistance, body-weight, and battling rope exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "In one acute crossover comparison of 13 single-exercise protocols, battling ropes and burpees produced the highest oxygen consumption, above squats, deadlifts and lunges, and the plank the lowest.",
+   "quote": "These data indicate performance of exercises with BRs and a body-weight burpee exercise elicit relatively higher acute metabolic demands than traditional resistance exercises performed with moderately heavy loading."
+  },
+  {
+   "id": "fountaine-2015-rope-training",
+   "pmid": "23897017",
+   "doi": "10.1519/JSC.0b013e3182a35da8",
+   "authors": "Fountaine CJ, Schmidt BJ",
+   "year": 2015,
+   "title": "Metabolic cost of rope training.",
+   "journal": "J Strength Cond Res",
+   "studyType": "cohort",
+   "supports": "A single-group acute study found that 10 minutes of interval battle rope waves is vigorous-intensity exercise with high heart rate and energy expenditure.",
+   "quote": "The results of this study suggest an acute 10-minute bout of rope training in a vigorous-intensity workout, resulting in high heart rates and energy expenditure, which meet previously established thresholds known to increase cardiorespiratory fitness."
+  },
+  {
+   "id": "maddigan-2014-sled-squat-emg",
+   "pmid": "25226330",
+   "doi": "10.1519/JSC.0000000000000697",
+   "authors": "Maddigan ME, Button DC, Behm DG",
+   "year": 2014,
+   "title": "Lower-limb and trunk muscle activation with back squats and weighted sled apparatus.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "EMG crossover: a maximal weighted sled push and a 10RM back squat gave similar quadriceps, hamstring and deep abdominal activity; the sled gave more gastrocnemius and the squat more erector spinae activity (gluteal muscles were not recorded).",
+   "quote": "In summary, the sled and squat exercises provided similar EMG activity for the quadriceps, hamstrings, and TrA/IO. The squat provided higher lower erector spinae activation, whereas the sled had superior gastrocnemius activation."
+  },
+  {
+   "id": "baumann-2024-sled-push",
+   "pmid": "38340712",
+   "doi": "10.1123/japa.2023-0071",
+   "authors": "Baumann M, Hill C, Camic C, et al.",
+   "year": 2024,
+   "title": "An Investigation of the Sled-Push Exercise Using a Resisted Sled Machine in Apparently Healthy Older Adults: An Exploratory Study.",
+   "journal": "J Aging Phys Act",
+   "studyType": "rct",
+   "supports": "In older adults randomly allocated to a sled-push or walking session, heart rate, blood pressure, lactate and perceived exertion rose with sled-push intensity more than with walking (older adults only).",
+   "quote": "Significantly higher responses were observed for all physiological variables as the intensity of the exercise increased in the SLP group compared with the WKC group"
+  },
+  {
+   "id": "quirk-1982-rope-skipping",
+   "pmid": "7070253",
+   "doi": "10.1249/00005768-198201000-00005",
+   "authors": "Quirk JE, Sinning WE",
+   "year": 1982,
+   "title": "Anaerobic and aerobic responses of males and females to rope skipping.",
+   "journal": "Med Sci Sports Exerc",
+   "studyType": "cohort",
+   "supports": "A small laboratory study found rope skipping at 120 to 160 turns per minute demands a high fraction of maximal oxygen uptake and produces high blood lactate.",
+   "quote": "Rope skipping placed high demands on both aerobic (females, 92% VO2max, males, 76-88%) and anaerobic capacities"
+  },
+  {
+   "id": "singh-2022-jump-rope-meta",
+   "pmid": "36121177",
+   "doi": "10.1080/02640414.2022.2099161",
+   "authors": "Singh U, Ramachandran AK, Ramirez-Campillo R, et al.",
+   "year": 2022,
+   "title": "Jump rope training effects on health- and sport-related physical fitness in young participants: A systematic review with meta-analysis.",
+   "journal": "J Sports Sci",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis of 21 controlled studies (mostly participants under 18) found jump rope training gives small to moderate improvements in cardiorespiratory endurance, jumping, sprinting and strength.",
+   "quote": "In conclusion, JRT, when compared to active and passive controls, provides a range of small-moderate benefits that span health- and sport-related physical fitness outcomes."
+  },
+  {
+   "id": "phongchin-2025-rope-skipping-hiie",
+   "pmid": "39994454",
+   "doi": "10.1038/s41430-025-01575-4",
+   "authors": "Phongchin W, Tingsabhat S, Trongjitpituk R, Reun-Arom T, Poon ET, Wongpipit W",
+   "year": 2025,
+   "title": "Effects of high-intensity interval rope-skipping on cardiorespiratory fitness, body composition, and enjoyment in young adults.",
+   "journal": "Eur J Clin Nutr",
+   "studyType": "rct",
+   "supports": "A randomised trial in young adults found 8 weeks of interval or continuous rope skipping improved maximal oxygen uptake compared with no exercise.",
+   "quote": "HIIE and MICE using rope skipping similarly enhanced CRF and provided comparable enjoyment in young adults."
+  },
+  {
+   "id": "lin-2022-rope-jumping-biomechanics",
+   "pmid": "35626898",
+   "doi": "10.3390/children9050721",
+   "authors": "Lin Y, Lu Z, Cen X, Thirupathi A, Sun D, Gu Y",
+   "year": 2022,
+   "title": "The Influence of Different Rope Jumping Methods on Adolescents' Lower Limb Biomechanics during the Ground-Contact Phase.",
+   "journal": "Children (Basel)",
+   "studyType": "emg",
+   "supports": "EMG and kinetics in adolescents: two-foot bounce rope jumping relies more on the calf muscles, while alternate-foot jumping shifts effort toward the thigh muscles.",
+   "quote": "In addition, in BJ rope skipping, the lower limbs are more inclined to the calf muscle group force, while AJ is more inclined to the thigh muscle group force."
+  },
+  {
+   "id": "faigenbaum-2018-medicine-ball-interval",
+   "pmid": "29997735",
+   "doi": "10.70252/WFYJ1596",
+   "authors": "Faigenbaum AD, Kang J, Ratamess NA, et al.",
+   "year": 2018,
+   "title": "Acute Cardiometabolic Responses to Medicine Ball Interval Training in Children.",
+   "journal": "Int J Exerc Sci",
+   "studyType": "cohort",
+   "supports": "A descriptive study in children found a medicine ball interval protocol ending with double-arm slams produced a moderate to vigorous heart rate and oxygen uptake response (children only; no adult slam data found).",
+   "quote": "These descriptive data indicate that MBIT can pose a moderate to vigorous cardiometabolic stimulus in children."
+  },
+  {
+   "id": "gist-2014-burpee-vs-sprint",
+   "pmid": "24832968",
+   "doi": "10.1519/JSC.0000000000000522",
+   "authors": "Gist NH, Freese EC, Cureton KJ",
+   "year": 2014,
+   "title": "Comparison of responses to two high-intensity intermittent exercise protocols.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "Repeated 30-second all-out bouts of modified burpees produced peak oxygen uptake and heart rate responses that were not significantly different from sprint interval cycling.",
+   "quote": "a high-intensity interval protocol of calisthenics elicits vigorous cardiorespiratory and perceptual responses and may confer physiological adaptations and performance improvements similar to those reported for SIC"
+  },
+  {
+   "id": "mcrae-2012-whole-body-interval",
+   "pmid": "22994393",
+   "doi": "10.1139/h2012-093",
+   "authors": "McRae G, Payne A, Zelt JG, et al.",
+   "year": 2012,
+   "title": "Extremely low volume, whole-body aerobic-resistance training improves aerobic fitness and muscular endurance in females.",
+   "journal": "Appl Physiol Nutr Metab",
+   "studyType": "rct",
+   "supports": "Four weeks of 8 x 20-second whole-body intervals using burpees, jumping jacks, mountain climbers or squat thrusts improved peak oxygen uptake as much as treadmill endurance training and also improved muscular endurance (small study in recreationally active women).",
+   "quote": "These data demonstrate that although improvements in cardiovascular fitness are induced by both endurance and extremely low volume interval-style training, whole-body aerobic-resistance training imparted addition benefit in the form of improved skeletal muscle endurance."
+  },
+  {
+   "id": "sturdy-2024-kettlebell-hift-epoc",
+   "pmid": "39153081",
+   "doi": "10.1007/s00421-024-05579-z",
+   "authors": "Sturdy RE, Astorino TA",
+   "year": 2024,
+   "title": "Post-exercise metabolic response to kettlebell complexes vs. high intensity functional training.",
+   "journal": "Eur J Appl Physiol",
+   "studyType": "crossover",
+   "supports": "A crossover study found kettlebell complexes (including swings) and a bodyweight circuit of mountain climbers, jump squats, push-ups and air squats produced similar post-exercise oxygen consumption.",
+   "quote": "KC and HIFT elicit similar EPOC and elevation in VO2 which is sustained for 30-60 min post-exercise, leading to 55 extra calories expended."
+  },
+  {
+   "id": "farrar-2010-kettlebell-swing-oxygen",
+   "pmid": "20300022",
+   "doi": "10.1519/JSC.0b013e3181d15516",
+   "authors": "Farrar RE, Mayhew JL, Koch AJ",
+   "year": 2010,
+   "title": "Oxygen cost of kettlebell swings.",
+   "journal": "J Strength Cond Res",
+   "studyType": "cohort",
+   "supports": "Twelve minutes of continuous two-handed kettlebell swings produced an oxygen uptake high enough to count as a cardiorespiratory training stimulus, with heart rate disproportionately higher than oxygen uptake.",
+   "quote": "Kettlebells provide a useful tool with which coaches may improve the cardiorespiratory fitness of their athletes."
+  },
+  {
+   "id": "markovic-2007-plyometric-jump-meta",
+   "pmid": "17347316",
+   "doi": "10.1136/bjsm.2007.035113",
+   "authors": "Markovic G",
+   "year": 2007,
+   "title": "Does plyometric training improve vertical jump height? A meta-analytical review.",
+   "journal": "Br J Sports Med",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis of 26 controlled studies found plyometric (jump) training improves vertical jump height in healthy individuals.",
+   "quote": "These results justify the application of PT for the purpose of development of vertical jump performance in healthy individuals."
+  },
+  {
+   "id": "arntz-2022-plyometric-hypertrophy",
+   "pmid": "35832484",
+   "doi": "10.3389/fphys.2022.888464",
+   "authors": "Arntz F, Mkaouer B, Markov A, et al.",
+   "year": 2022,
+   "title": "Effect of Plyometric Jump Training on Skeletal Muscle Hypertrophy in Healthy Individuals: A Systematic Review With Multilevel Meta-Analysis.",
+   "journal": "Front Physiol",
+   "studyType": "meta_analysis",
+   "supports": "A multilevel meta-analysis of 15 studies found plyometric jump training produces small to moderate muscle hypertrophy, clearest for the knee extensors.",
+   "quote": "Plyometric jump training can induce skeletal muscle hypertrophy, regardless of age and sex. There is evidence for relatively larger effects in non-athletes compared with athletes."
+  },
+  {
+   "id": "hubley-1983-vertical-jump",
+   "pmid": "6681756",
+   "doi": "10.1007/BF00422163",
+   "authors": "Hubley CL, Wells RP",
+   "year": 1983,
+   "title": "A work-energy approach to determine individual joint contributions to vertical jump performance.",
+   "journal": "Eur J Appl Physiol Occup Physiol",
+   "studyType": "biomechanics",
+   "supports": "Biomechanics: in a maximal vertical jump about half of the positive work is done by muscles acting at the knee, with the rest shared between hip and ankle muscles.",
+   "quote": "It was found that the average relative contributions of the ankle and hip muscles were approximately 23 and 28% respectively, with the remaining 49% of the work being done by the muscles acting at the knee joint."
+  },
+  {
+   "id": "dos-santos-2024-box-height",
+   "pmid": "38863787",
+   "doi": "10.70252/MTLS9089",
+   "authors": "Dos Santos ML, Shields J, Berton R, et al.",
+   "year": 2024,
+   "title": "Does Box Height Matter? A Comparative Analysis of Box Height on Box Jump Performance in Men and Women.",
+   "journal": "Int J Exerc Sci",
+   "studyType": "biomechanics",
+   "supports": "Force-plate study: box height (from 0% to 80% of maximal box jump height) had little effect on take-off performance when a maximal jump was intended; the only difference reported was higher peak force at the highest box in women.",
+   "quote": "Overall, variations in box height did not influence box jump performance in recreationally trained individuals when the intent to perform a maximal-effort jump was emphasized."
+  },
+  {
+   "id": "bordoni-2026-iliopsoas-anatomy",
+   "pmid": "30285403",
+   "authors": "Bordoni B, Varacallo MA",
+   "year": 2026,
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle.",
+   "journal": "StatPearls [Internet]",
+   "studyType": "textbook",
+   "supports": "Anatomy reference: the iliopsoas is the primary hip flexor, which is why leg-raise exercises that flex the hip load the hip flexors as well as the abdominals.",
+   "quote": "functions as the primary flexor of the thigh and contributes to external rotation and stabilization of the hip and lumbar spine"
+  },
+  {
+   "id": "nuzzo-2008-trunk-emg",
+   "pmid": "18296961",
+   "doi": "10.1519/JSC.0b013e31815ef8cd",
+   "authors": "Nuzzo JL, McCaulley GO, Cormie P, Cavill MJ, McBride JM",
+   "year": 2008,
+   "title": "Trunk muscle activity during stability ball and free weight exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: squats and deadlifts produced greater back extensor activity than stability ball exercises but no difference in rectus abdominis or external oblique activity, so heavy lifts are better supported for back extensors than for the abdominals.",
+   "quote": "No significant differences were observed in RA and EO during any of the exercises. In conclusion, activity of the trunk muscles during SQs and DLs is greater or equal to that which is produced during the stability ball exercises."
+  },
+  {
+   "id": "rutkowska-kucharska-2018-curl-up-mri",
+   "pmid": "29060921",
+   "doi": "10.3233/BMR-169780",
+   "authors": "Rutkowska-Kucharska A, Szpala A",
+   "year": 2018,
+   "title": "The use of electromyography and magnetic resonance imaging to evaluate a core strengthening exercise programme.",
+   "journal": "J Back Musculoskelet Rehabil",
+   "studyType": "cohort",
+   "supports": "A 4-week bodyweight curl-up programme increased MRI cross-sectional area of the trunk muscles studied and curl-up endurance (short, single-group study; the only longitudinal abdominal size data found).",
+   "quote": "An increase of the CSA of all tested muscles showed an increase of muscle active force."
+  }
+ ],
+ "edges": [
+  {
+   "from": "crunch",
+   "to": "stability-ball-crunch",
+   "quality": "good",
+   "rationale": "Same trunk-flexion movement; in an EMG comparison the ball crunch matched or exceeded the floor crunch only with the ball under the lower back, so ball position matters.",
+   "citationIds": [
+    "sternlicht-2007-stability-ball-crunch"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "crunch",
+   "to": "cable-crunch",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk flexion) and prime mover with added external load; rests on EMG of resisted crunch devices, not on a cable crunch study. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "crunch",
+   "to": "machine-ab-crunch",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk flexion) with machine resistance; rests on EMG of resisted crunch devices, not on this machine. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "crunch",
+   "to": "reverse-crunch",
+   "quality": "acceptable",
+   "rationale": "Flexes the trunk from the pelvis end; an inclined reverse crunch showed higher abdominal EMG than the crunch but also more hip flexor activity (the flat version was not tested).",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "reverse-crunch",
+   "to": "crunch",
+   "quality": "acceptable",
+   "rationale": "Same prime mover (rectus abdominis) through trunk flexion; the crunch showed lower abdominal EMG than an inclined reverse crunch and drops the hip flexor contribution.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "konrad-2001-trunk-training-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "reverse-crunch",
+   "to": "hanging-leg-raise",
+   "quality": "acceptable",
+   "rationale": "Same pelvis-to-ribs trunk flexion with hip flexion; hanging raises showed high abdominal EMG but are harder and add a grip demand.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "mcgill-2015-hanging-leg-raise"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "reverse-crunch",
+   "to": "captains-chair-leg-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (hip flexion with posterior pelvic tilt) against more of the leg weight; no captain's chair EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "andersson-1997-abdominal-hip-flexor",
+    "bordoni-2026-iliopsoas-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-ab-crunch",
+   "to": "cable-crunch",
+   "quality": "good",
+   "rationale": "Same joint action (loaded trunk flexion) and prime mover with adjustable load; rests on shared mechanics, as neither exercise has its own EMG study. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-ab-crunch",
+   "to": "crunch",
+   "quality": "acceptable",
+   "rationale": "Same trunk flexion with no equipment; the curl-up strongly activates the abdominals on EMG, but you lose the adjustable external load. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "konrad-2001-trunk-training-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-ab-crunch",
+   "to": "stability-ball-crunch",
+   "quality": "acceptable",
+   "rationale": "Same trunk flexion; a ball under the lower back raised abdominal EMG above a floor crunch, but load cannot be added as precisely as on the machine. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2007-stability-ball-crunch"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-ab-crunch",
+   "to": "ab-wheel-rollout",
+   "quality": "acceptable",
+   "rationale": "Trains rectus abdominis hard by resisting trunk extension rather than flexing against load; roll-outs showed higher abdominal EMG than crunches, but the movement is different and harder to scale. No head-to-head trial.",
+   "citationIds": [
+    "escamilla-2010-swiss-ball-emg",
+    "youdas-2008-ab-slide-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-crunch",
+   "to": "machine-ab-crunch",
+   "quality": "good",
+   "rationale": "Same joint action (loaded trunk flexion) and prime mover with adjustable load; rests on shared mechanics, as neither exercise has its own EMG study. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-crunch",
+   "to": "crunch",
+   "quality": "acceptable",
+   "rationale": "Same trunk flexion with no equipment; the curl-up strongly activates the abdominals on EMG, but you lose the adjustable external load. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "konrad-2001-trunk-training-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-crunch",
+   "to": "stability-ball-crunch",
+   "quality": "acceptable",
+   "rationale": "Same trunk flexion; a ball under the lower back raised abdominal EMG above a floor crunch, but load is harder to add than with a cable. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2007-stability-ball-crunch"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "stability-ball-crunch",
+   "to": "crunch",
+   "quality": "good",
+   "rationale": "Same movement on the floor; in an EMG comparison the floor crunch fell between the two ball positions, lower than with the ball under the lower back.",
+   "citationIds": [
+    "sternlicht-2007-stability-ball-crunch"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "stability-ball-crunch",
+   "to": "cable-crunch",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk flexion) and prime mover with added external load; you lose the extended starting position over the ball. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "stability-ball-crunch",
+   "to": "machine-ab-crunch",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk flexion) with machine resistance; you lose the extended starting position over the ball. No head-to-head trial.",
+   "citationIds": [
+    "sternlicht-2003-abdominal-devices",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hanging-leg-raise",
+   "to": "captains-chair-leg-raise",
+   "quality": "good",
+   "rationale": "Same joint actions (hip flexion with trunk flexion) and prime movers with the forearms supported, so the grip demand is removed; no captain's chair EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "andersson-1997-abdominal-hip-flexor",
+    "bordoni-2026-iliopsoas-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hanging-leg-raise",
+   "to": "reverse-crunch",
+   "quality": "acceptable",
+   "rationale": "Same pelvis-to-ribs trunk flexion with no equipment; an inclined reverse crunch and a hanging knee-up were both among the highest for abdominal EMG in one study, but the floor version moves less load.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "hanging-leg-raise",
+   "to": "ab-wheel-rollout",
+   "quality": "acceptable",
+   "rationale": "Wheel roll-outs and hanging knee-ups were both among the highest for abdominal EMG in one study; the roll-out involves the hip flexors much less.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "escamilla-2010-swiss-ball-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "captains-chair-leg-raise",
+   "to": "hanging-leg-raise",
+   "quality": "good",
+   "rationale": "Same joint actions (hip flexion with trunk flexion) and prime movers; hanging adds a grip and shoulder demand. No head-to-head trial.",
+   "citationIds": [
+    "mcgill-2015-hanging-leg-raise",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "captains-chair-leg-raise",
+   "to": "reverse-crunch",
+   "quality": "acceptable",
+   "rationale": "Same pelvis-to-ribs trunk flexion with hip flexion and no equipment; the floor version moves less load. No head-to-head trial.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "captains-chair-leg-raise",
+   "to": "crunch",
+   "quality": "suboptimal",
+   "rationale": "Keeps the abdominal work through trunk flexion but loses the hip flexors, which EMG shows are highly active only when the hip flexes. No head-to-head trial.",
+   "citationIds": [
+    "andersson-1997-abdominal-hip-flexor",
+    "konrad-2001-trunk-training-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-torso-rotation",
+   "to": "cable-woodchop",
+   "quality": "good",
+   "rationale": "Same joint action (resisted trunk rotation) and prime movers (obliques), done standing so the hips can contribute; no woodchop or rotation-machine EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-torso-rotation",
+   "to": "russian-twist",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques, with lighter load and added hip flexor work to hold the seated lean; no Russian twist EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-torso-rotation",
+   "to": "bicycle-crunch",
+   "quality": "acceptable",
+   "rationale": "Combines trunk rotation with flexion using no equipment; keeps the obliques working but cannot be loaded like the machine. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-torso-rotation",
+   "to": "pallof-press",
+   "quality": "acceptable",
+   "rationale": "Works the same rotators by resisting rotation instead of producing it, so there is no movement through range; no Pallof press EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "santana-2007-standing-cable-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-woodchop",
+   "to": "machine-torso-rotation",
+   "quality": "good",
+   "rationale": "Same joint action (resisted trunk rotation) and prime movers (obliques), seated with the pelvis fixed so the hips contribute less. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-woodchop",
+   "to": "russian-twist",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques with free weight instead of a cable; lighter loading and added hip flexor work. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-woodchop",
+   "to": "bicycle-crunch",
+   "quality": "acceptable",
+   "rationale": "Combines trunk rotation with flexion using no equipment; keeps the obliques working but cannot be loaded like the cable. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-woodchop",
+   "to": "pallof-press",
+   "quality": "acceptable",
+   "rationale": "Works the same rotators by resisting rotation instead of producing it; can be done with a band if the cable is taken. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "santana-2007-standing-cable-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "russian-twist",
+   "to": "bicycle-crunch",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk rotation with some flexion) and prime movers with no equipment; no EMG study of either exercise was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "russian-twist",
+   "to": "cable-woodchop",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques, standing and with adjustable cable load; drops the hip flexor hold. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "russian-twist",
+   "to": "machine-torso-rotation",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques with adjustable load and the pelvis fixed; drops the hip flexor hold. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bicycle-crunch",
+   "to": "russian-twist",
+   "quality": "acceptable",
+   "rationale": "Same joint action (trunk rotation with some flexion) and prime movers, with a weight to add load; no EMG study of either exercise was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "monfort-panego-2009-abdominal-emg-synthesis"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bicycle-crunch",
+   "to": "cable-woodchop",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques with adjustable load; loses the trunk-flexion component that works rectus abdominis. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bicycle-crunch",
+   "to": "crunch",
+   "quality": "acceptable",
+   "rationale": "Keeps the trunk flexion and abdominal work but drops the rotation, so the obliques are emphasised less. No head-to-head trial.",
+   "citationIds": [
+    "konrad-2001-trunk-training-emg",
+    "ng-2001-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bicycle-crunch",
+   "to": "machine-torso-rotation",
+   "quality": "acceptable",
+   "rationale": "Same trunk rotation driven by the obliques with adjustable load; loses the trunk-flexion component that works rectus abdominis. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plank",
+   "to": "ab-wheel-rollout",
+   "quality": "acceptable",
+   "rationale": "Same job of resisting trunk extension with a longer lever; suspended roll-out planks and roll-outs were among the highest for abdominal EMG in their studies, so treat this as a harder progression.",
+   "citationIds": [
+    "calatayud-2017-plank-progression",
+    "escamilla-2010-swiss-ball-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "plank",
+   "to": "side-plank",
+   "quality": "acceptable",
+   "rationale": "Same bracing hold turned sideways; EMG shows the load shifts from rectus abdominis to the obliques, so the emphasis changes.",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "plank",
+   "to": "bird-dog",
+   "quality": "suboptimal",
+   "rationale": "Still a trunk-stability hold, but EMG in four-point kneeling shows low rectus abdominis activity, with the work moving to the back muscles and glutes.",
+   "citationIds": [
+    "stevens-2007-four-point-kneeling",
+    "garcia-vaquero-2012-bridge-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "plank",
+   "to": "mountain-climber",
+   "quality": "acceptable",
+   "rationale": "Holds the same front-support position while the legs move, adding hip flexion and a conditioning demand; no mountain climber EMG study was found. No head-to-head trial.",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "mcrae-2012-whole-body-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-plank",
+   "to": "plank",
+   "quality": "acceptable",
+   "rationale": "Same bracing hold facing down; EMG shows the load shifts from the obliques to rectus abdominis, so the lateral emphasis is lost.",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "calatayud-2017-plank-progression"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "side-plank",
+   "to": "suitcase-carry",
+   "quality": "acceptable",
+   "rationale": "Resists side-bending under a one-sided load while walking; EMG shows added oblique activity on the loaded side, but the two were not compared directly. No head-to-head trial.",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-plank",
+   "to": "pallof-press",
+   "quality": "acceptable",
+   "rationale": "Loads the obliques by resisting rotation rather than side-bending; Pallof press intensity has not been quantified with EMG. No head-to-head trial.",
+   "citationIds": [
+    "santana-2007-standing-cable-press",
+    "juan-recio-2025-pallof-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "ab-wheel-rollout",
+   "to": "plank",
+   "quality": "acceptable",
+   "rationale": "Same job of resisting trunk extension with no equipment; the standard plank was not among the highest-EMG plank variations in the study that ranked them, so treat it as an easier regression.",
+   "citationIds": [
+    "calatayud-2017-plank-progression",
+    "garcia-vaquero-2012-bridge-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "ab-wheel-rollout",
+   "to": "hanging-leg-raise",
+   "quality": "acceptable",
+   "rationale": "Wheel roll-outs and hanging knee-ups were both among the highest for abdominal EMG in one study; hanging raises add hip flexor work because the hips flex.",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "mcgill-2015-hanging-leg-raise",
+    "andersson-1997-abdominal-hip-flexor"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "ab-wheel-rollout",
+   "to": "crunch",
+   "quality": "acceptable",
+   "rationale": "Same prime mover (rectus abdominis) with no equipment; EMG comparisons found less abdominal activity in the crunch than in roll-outs.",
+   "citationIds": [
+    "youdas-2008-ab-slide-emg",
+    "escamilla-2010-swiss-ball-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "pallof-press",
+   "to": "side-plank",
+   "quality": "acceptable",
+   "rationale": "Loads the obliques with no equipment by resisting side-bending rather than rotation; the side bridge has EMG support for the external oblique. No head-to-head trial.",
+   "citationIds": [
+    "ekstrom-2007-core-rehab-emg",
+    "santana-2007-standing-cable-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pallof-press",
+   "to": "suitcase-carry",
+   "quality": "acceptable",
+   "rationale": "Another offset-load exercise where the trunk must stay square; resists side-bending more than rotation and adds a grip demand. No head-to-head trial.",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg",
+    "santana-2007-standing-cable-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pallof-press",
+   "to": "cable-woodchop",
+   "quality": "acceptable",
+   "rationale": "Works the same rotators by producing rotation instead of resisting it; no EMG study of either exercise was found. No head-to-head trial.",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "santana-2007-standing-cable-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pallof-press",
+   "to": "bird-dog",
+   "quality": "acceptable",
+   "rationale": "A no-equipment hold that also resists trunk rotation; EMG shows oblique activity in the bird dog, but with more back-muscle and glute work. No head-to-head trial.",
+   "citationIds": [
+    "stevens-2007-four-point-kneeling",
+    "garcia-vaquero-2012-bridge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bird-dog",
+   "to": "quadruped-hip-extension",
+   "quality": "acceptable",
+   "rationale": "Same four-point position without the arm reach; EMG found lumbar multifidus and gluteus maximus most active in both, with less back-muscle activity when only the leg is lifted.",
+   "citationIds": [
+    "stevens-2007-four-point-kneeling"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "bird-dog",
+   "to": "back-extension",
+   "quality": "acceptable",
+   "rationale": "Trains the same back extensors through movement; fine-wire EMG found higher deep multifidus activity in trunk extension, but the bird dog isolates it with less erector spinae work.",
+   "citationIds": [
+    "lawrence-2026-multifidus-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "bird-dog",
+   "to": "side-plank",
+   "quality": "acceptable",
+   "rationale": "Another floor stability hold; lateral planks gave the highest lumbar erector spinae EMG among plank variations, but the emphasis shifts to the obliques and the hip extension is lost. No head-to-head trial.",
+   "citationIds": [
+    "calatayud-2017-plank-progression",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "farmers-carry",
+   "to": "suitcase-carry",
+   "quality": "acceptable",
+   "rationale": "Same loaded walk with one implement; EMG shows both raise trunk muscle activity, with the suitcase carry adding loaded-side work, but total load is roughly halved.",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "farmers-carry",
+   "to": "trap-bar-deadlift",
+   "quality": "suboptimal",
+   "rationale": "Keeps a heavy load held in the hands with a braced trunk, but there is no walking, and carrying was found to challenge different abilities than lifting. No head-to-head trial.",
+   "citationIds": [
+    "mcgill-2009-strongman-events",
+    "pratt-2020-deadlift-grip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "farmers-carry",
+   "to": "conventional-deadlift",
+   "quality": "suboptimal",
+   "rationale": "Keeps the grip and braced-trunk demand of holding a heavy load (deadlift grip EMG), but there is no walking, and carrying was found to challenge different abilities than lifting. No head-to-head trial.",
+   "citationIds": [
+    "mcgill-2009-strongman-events",
+    "pratt-2020-deadlift-grip-emg",
+    "harris-2016-strongman-physiological"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "farmers-carry",
+   "to": "plank",
+   "quality": "suboptimal",
+   "rationale": "A no-equipment option that keeps only the trunk bracing; grip, upper back and the walking component are lost. No head-to-head trial.",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg",
+    "ratamess-2015-battling-rope-metabolic"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "suitcase-carry",
+   "to": "farmers-carry",
+   "quality": "acceptable",
+   "rationale": "Same loaded walk with a weight in each hand; EMG shows raised trunk activity in both, but the one-sided loading that adds oblique work is lost.",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "suitcase-carry",
+   "to": "side-plank",
+   "quality": "suboptimal",
+   "rationale": "A no-equipment way to load the obliques against side-bending; the grip work and walking are lost. No head-to-head trial.",
+   "citationIds": [
+    "ekstrom-2007-core-rehab-emg",
+    "ellestad-2024-loaded-carry-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "suitcase-carry",
+   "to": "pallof-press",
+   "quality": "suboptimal",
+   "rationale": "Another offset-load exercise for the obliques using a cable or band; resists rotation rather than side-bending and loses the grip work and walking. No head-to-head trial.",
+   "citationIds": [
+    "santana-2007-standing-cable-press",
+    "ellestad-2024-loaded-carry-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "sled-push",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "An EMG crossover found similar quadriceps and hamstring activity in a maximal sled push and a heavy back squat; the squat gives less calf work and is strength work rather than conditioning.",
+   "citationIds": [
+    "maddigan-2014-sled-squat-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "sled-push",
+   "to": "jump-squat",
+   "quality": "acceptable",
+   "rationale": "A no-equipment, hard leg-extension effort using the same hip, knee and ankle extensors; bodyweight only, so the resistance is far lower. Not compared head-to-head.",
+   "citationIds": [
+    "hubley-1983-vertical-jump",
+    "sturdy-2024-kettlebell-hift-epoc"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "sled-push",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "A no-equipment whole-body interval drill with a measured high oxygen cost; the leg loading is much lighter than pushing a sled. Not compared head-to-head.",
+   "citationIds": [
+    "ratamess-2015-battling-rope-metabolic",
+    "baumann-2024-sled-push"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "sled-push",
+   "to": "kettlebell-swing",
+   "quality": "suboptimal",
+   "rationale": "Keeps a lower-body-driven conditioning effort with a measured oxygen cost, but it is a hip hinge and loses the quadriceps emphasis. Not compared head-to-head.",
+   "citationIds": [
+    "farrar-2010-kettlebell-swing-oxygen",
+    "maddigan-2014-sled-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "battle-rope-waves",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "In one acute study battling ropes and burpees produced the two highest oxygen costs of 13 exercises; the burpee shifts the work from shoulders to legs and chest. Not an equivalence trial.",
+   "citationIds": [
+    "ratamess-2015-battling-rope-metabolic"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "battle-rope-waves",
+   "to": "medicine-ball-slam",
+   "quality": "acceptable",
+   "rationale": "Another upper-body-driven interval drill; rope waves are vigorous in adults, while the only slam data found are from children. Not compared head-to-head.",
+   "citationIds": [
+    "fountaine-2015-rope-training",
+    "faigenbaum-2018-medicine-ball-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "battle-rope-waves",
+   "to": "mountain-climber",
+   "quality": "acceptable",
+   "rationale": "A no-equipment interval drill that keeps the shoulders and trunk working in a support position; no mountain climber EMG study was found. Not compared head-to-head.",
+   "citationIds": [
+    "calatayud-2015-battle-rope-emg",
+    "mcrae-2012-whole-body-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-rope",
+   "to": "jump-squat",
+   "quality": "acceptable",
+   "rationale": "Repeated jumping with no equipment; bigger jumps move the work from the calves toward the knee and hip extensors. Not compared head-to-head.",
+   "citationIds": [
+    "lin-2022-rope-jumping-biomechanics",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-rope",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "Both have measured high cardiorespiratory demand when done in hard bouts; the burpee loses the calf emphasis. Not compared head-to-head.",
+   "citationIds": [
+    "quirk-1982-rope-skipping",
+    "phongchin-2025-rope-skipping-hiie",
+    "gist-2014-burpee-vs-sprint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-rope",
+   "to": "box-jump",
+   "quality": "acceptable",
+   "rationale": "Both are jump training, which improves jumping ability in meta-analyses; box jumps are fewer, bigger efforts with less calf endurance work. Not compared head-to-head.",
+   "citationIds": [
+    "singh-2022-jump-rope-meta",
+    "markovic-2007-plyometric-jump-meta"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-rope",
+   "to": "bodyweight-calf-raise",
+   "quality": "suboptimal",
+   "rationale": "Keeps the calf work that EMG shows dominates two-foot rope jumping, with no equipment, but loses the conditioning effect. No head-to-head trial.",
+   "citationIds": [
+    "lin-2022-rope-jumping-biomechanics"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "medicine-ball-slam",
+   "to": "battle-rope-waves",
+   "quality": "acceptable",
+   "rationale": "Another upper-body-driven interval drill with a measured vigorous heart rate and oxygen response; the only slam data found are from children. Not compared head-to-head.",
+   "citationIds": [
+    "fountaine-2015-rope-training",
+    "faigenbaum-2018-medicine-ball-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "medicine-ball-slam",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "A no-equipment whole-body interval drill with a measured high oxygen cost; no slam muscle-activity study was found, so the muscle match is unverified. Not compared head-to-head.",
+   "citationIds": [
+    "ratamess-2015-battling-rope-metabolic",
+    "faigenbaum-2018-medicine-ball-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "medicine-ball-slam",
+   "to": "mountain-climber",
+   "quality": "acceptable",
+   "rationale": "A no-equipment interval drill that keeps the trunk working; no muscle-activity study of either exercise was found. Not compared head-to-head.",
+   "citationIds": [
+    "mcrae-2012-whole-body-interval",
+    "faigenbaum-2018-medicine-ball-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "medicine-ball-slam",
+   "to": "kettlebell-swing",
+   "quality": "suboptimal",
+   "rationale": "Another explosive implement drill with a measured oxygen cost, but it is driven by hip extension rather than the overhead pull-down. Not compared head-to-head.",
+   "citationIds": [
+    "farrar-2010-kettlebell-swing-oxygen",
+    "faigenbaum-2018-medicine-ball-interval"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "box-jump",
+   "to": "jump-squat",
+   "quality": "good",
+   "rationale": "Same maximal take-off; a force-plate study found box height had little effect on take-off performance when a maximal jump was intended; the landing differs and was not what the study examined.",
+   "citationIds": [
+    "dos-santos-2024-box-height",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "box-jump",
+   "to": "jump-rope",
+   "quality": "acceptable",
+   "rationale": "Jump training with small, repeated hops; relies more on the calves and less on the knee and hip extensors than a maximal jump. Not compared head-to-head.",
+   "citationIds": [
+    "singh-2022-jump-rope-meta",
+    "lin-2022-rope-jumping-biomechanics"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "box-jump",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "A no-equipment drill that includes a jump on every repetition; jumps are submaximal and the upper body shares the work. Not compared head-to-head.",
+   "citationIds": [
+    "gist-2014-burpee-vs-sprint",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "burpee",
+   "to": "mountain-climber",
+   "quality": "acceptable",
+   "rationale": "Both were used as whole-body interval exercises in a training study that improved aerobic fitness; the mountain climber has no jump or push-up. Not an equivalence trial.",
+   "citationIds": [
+    "mcrae-2012-whole-body-interval",
+    "sturdy-2024-kettlebell-hift-epoc"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "burpee",
+   "to": "jump-squat",
+   "quality": "acceptable",
+   "rationale": "Keeps the repeated jump and leg work with no equipment; the push-up portion and upper-body work are lost. Not compared head-to-head.",
+   "citationIds": [
+    "sturdy-2024-kettlebell-hift-epoc",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "burpee",
+   "to": "battle-rope-waves",
+   "quality": "acceptable",
+   "rationale": "In one acute study battling ropes and burpees produced the two highest oxygen costs of 13 exercises; rope waves shift the work to the shoulders and trunk. Not an equivalence trial.",
+   "citationIds": [
+    "ratamess-2015-battling-rope-metabolic"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "burpee",
+   "to": "kettlebell-swing",
+   "quality": "acceptable",
+   "rationale": "Continuous swings have a measured oxygen cost high enough for cardiorespiratory training; it is a hip hinge with no chest or quadriceps emphasis. Not compared head-to-head.",
+   "citationIds": [
+    "farrar-2010-kettlebell-swing-oxygen",
+    "sturdy-2024-kettlebell-hift-epoc"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "mountain-climber",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "Both were used as whole-body interval exercises in a training study that improved aerobic fitness; the burpee adds a jump and push-up and less hip flexor work. Not an equivalence trial.",
+   "citationIds": [
+    "mcrae-2012-whole-body-interval",
+    "ratamess-2015-battling-rope-metabolic"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "mountain-climber",
+   "to": "plank",
+   "quality": "suboptimal",
+   "rationale": "Keeps the front-support abdominal work, but a static plank had the lowest oxygen cost of 13 exercises in one study, so the conditioning effect is lost.",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "ratamess-2015-battling-rope-metabolic"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "mountain-climber",
+   "to": "battle-rope-waves",
+   "quality": "acceptable",
+   "rationale": "A vigorous interval drill that keeps the shoulders and trunk working (EMG); the hip flexor work is lost. Not compared head-to-head.",
+   "citationIds": [
+    "calatayud-2015-battle-rope-emg",
+    "fountaine-2015-rope-training"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "mountain-climber",
+   "to": "jump-squat",
+   "quality": "acceptable",
+   "rationale": "Both were part of the same bodyweight interval circuit with a measured post-exercise oxygen response; jump squats move the work from trunk and hip flexors to the legs. Not compared head-to-head.",
+   "citationIds": [
+    "sturdy-2024-kettlebell-hift-epoc"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-squat",
+   "to": "box-jump",
+   "quality": "good",
+   "rationale": "Same maximal take-off; a force-plate study found box height had little effect on take-off performance when a maximal jump was intended; the landing differs.",
+   "citationIds": [
+    "dos-santos-2024-box-height",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-squat",
+   "to": "bodyweight-squat",
+   "quality": "acceptable",
+   "rationale": "Same hip, knee and ankle extensors without leaving the floor; the explosive take-off and landing are lost. No head-to-head trial.",
+   "citationIds": [
+    "hubley-1983-vertical-jump",
+    "arntz-2022-plyometric-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-squat",
+   "to": "jump-rope",
+   "quality": "acceptable",
+   "rationale": "Jump training with small, repeated hops; relies more on the calves and less on the quadriceps and glutes. Not compared head-to-head.",
+   "citationIds": [
+    "singh-2022-jump-rope-meta",
+    "lin-2022-rope-jumping-biomechanics"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-squat",
+   "to": "burpee",
+   "quality": "acceptable",
+   "rationale": "A no-equipment interval drill that keeps a jump on every repetition; jumps are submaximal and the upper body shares the work. Not compared head-to-head.",
+   "citationIds": [
+    "sturdy-2024-kettlebell-hift-epoc",
+    "gist-2014-burpee-vs-sprint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "jump-squat",
+   "to": "sled-push",
+   "quality": "acceptable",
+   "rationale": "A hard leg-extension effort with EMG-confirmed quadriceps and calf activity and adjustable load; it has no jump or landing. Not compared head-to-head.",
+   "citationIds": [
+    "maddigan-2014-sled-squat-emg",
+    "hubley-1983-vertical-jump"
+   ],
+   "evidence": "joint_action"
+  }
+ ],
+ "muscles": [
+  {
+   "scope": "pattern:trunk_flexion",
+   "citationIds": [
+    "konrad-2001-trunk-training-emg",
+    "escamilla-2006-abdominal-emg",
+    "monfort-panego-2009-abdominal-emg-synthesis",
+    "andersson-1997-abdominal-hip-flexor"
+   ]
+  },
+  {
+   "scope": "pattern:trunk_rotation",
+   "citationIds": [
+    "ng-2001-axial-rotation-emg",
+    "kumar-2002-axial-rotation-emg"
+   ]
+  },
+  {
+   "scope": "pattern:trunk_stability",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "calatayud-2017-plank-progression",
+    "ekstrom-2007-core-rehab-emg",
+    "stevens-2007-four-point-kneeling",
+    "oliva-lozano-2020-core-emg-review"
+   ]
+  },
+  {
+   "scope": "pattern:carry",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg",
+    "stastny-2015-farmers-walk-gluteus"
+   ]
+  },
+  {
+   "scope": "exercise:crunch",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "sternlicht-2007-stability-ball-crunch",
+    "konrad-2001-trunk-training-emg"
+   ]
+  },
+  {
+   "scope": "exercise:reverse-crunch",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg"
+   ]
+  },
+  {
+   "scope": "exercise:stability-ball-crunch",
+   "citationIds": [
+    "sternlicht-2007-stability-ball-crunch"
+   ]
+  },
+  {
+   "scope": "exercise:hanging-leg-raise",
+   "citationIds": [
+    "mcgill-2015-hanging-leg-raise",
+    "escamilla-2006-abdominal-emg",
+    "andersson-1997-abdominal-hip-flexor",
+    "bordoni-2026-iliopsoas-anatomy"
+   ]
+  },
+  {
+   "scope": "exercise:plank",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "calatayud-2017-plank-progression"
+   ]
+  },
+  {
+   "scope": "exercise:side-plank",
+   "citationIds": [
+    "ekstrom-2007-core-rehab-emg",
+    "garcia-vaquero-2012-bridge-emg",
+    "calatayud-2017-plank-progression"
+   ]
+  },
+  {
+   "scope": "exercise:ab-wheel-rollout",
+   "citationIds": [
+    "escamilla-2006-abdominal-emg",
+    "escamilla-2010-swiss-ball-emg",
+    "youdas-2008-ab-slide-emg"
+   ]
+  },
+  {
+   "scope": "exercise:bird-dog",
+   "citationIds": [
+    "stevens-2007-four-point-kneeling",
+    "lawrence-2026-multifidus-exercises"
+   ]
+  },
+  {
+   "scope": "exercise:farmers-carry",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg",
+    "stastny-2015-farmers-walk-gluteus"
+   ]
+  },
+  {
+   "scope": "exercise:suitcase-carry",
+   "citationIds": [
+    "ellestad-2024-loaded-carry-emg"
+   ]
+  },
+  {
+   "scope": "exercise:sled-push",
+   "citationIds": [
+    "maddigan-2014-sled-squat-emg"
+   ]
+  },
+  {
+   "scope": "exercise:battle-rope-waves",
+   "citationIds": [
+    "calatayud-2015-battle-rope-emg"
+   ]
+  },
+  {
+   "scope": "exercise:jump-rope",
+   "citationIds": [
+    "lin-2022-rope-jumping-biomechanics"
+   ]
+  },
+  {
+   "scope": "exercise:jump-squat",
+   "citationIds": [
+    "hubley-1983-vertical-jump",
+    "arntz-2022-plyometric-hypertrophy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1014 @@
+{
+  "region": "knee-dominant lower body",
+  "citations": [
+    {
+      "id": "hartmann-2013-squat-depth-knee-spine-load",
+      "authors": "Hartmann H, Wirth K, Klusemann M",
+      "year": 2013,
+      "title": "Analysis of the load on the knee joint and vertebral column with changes in squatting depth and weight load.",
+      "journal": "Sports Med",
+      "doi": "10.1007/s40279-013-0073-6",
+      "pmid": "23821469",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23821469/",
+      "studyType": "narrative_review",
+      "supports": "A literature review of over 164 articles concluded that, with accurately learned technique and progressive loading, deep squats do not increase injury risk to passive knee tissues compared with half or quarter squats.",
+      "verified": true,
+      "evidenceExcerpt": "Contrary to commonly voiced concern, deep squats do not contribute increased risk of injury to passive tissues.",
+      "note": "Literature review (PubMed search, not a meta-analysis), largely based on biomechanical calculations and cadaver data. Conclusion is conditional on technique being learned under expert supervision with progressive loads. Disagrees with the more cautious Escamilla 2001 review on deep squats."
+    },
+    {
+      "id": "escamilla-2001-squat-knee-biomechanics",
+      "authors": "Escamilla RF",
+      "year": 2001,
+      "title": "Knee biomechanics of the dynamic squat exercise.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-200101000-00020",
+      "pmid": "11194098",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11194098/",
+      "studyType": "narrative_review",
+      "supports": "Knee joint forces and quadriceps, hamstring and gastrocnemius activity generally increase as knee flexion increases in the squat, and the parallel squat was not injurious to the healthy knee.",
+      "verified": true,
+      "evidenceExcerpt": "it was demonstrated that the parallel squat was not injurious to the healthy knee ... The squat does not compromise knee stability, and can enhance stability if performed correctly.",
+      "note": "Review. It recommends the parallel squat over the deep squat for athletes with healthy knees because injury potential to menisci and ligaments 'may increase' with the deep squat; the later Hartmann 2013 review disputes this. Present both when discussing depth."
+    },
+    {
+      "id": "chandler-1989-squat-knee-stability",
+      "authors": "Chandler TJ, Wilson GD, Stone MH",
+      "year": 1989,
+      "title": "The effect of the squat exercise on knee stability.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "",
+      "pmid": "2733579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2733579/",
+      "studyType": "cohort",
+      "supports": "Eight weeks of full or half squat training did not consistently change knee ligament stability versus non-squatting controls, and experienced powerlifters and weightlifters were not looser than controls.",
+      "verified": true,
+      "evidenceExcerpt": "Over an 8-wk training program, full or half squats did not consistently affect knee stability compared to non-squatting controls.",
+      "note": "No DOI shown on PubMed. Arthrometer measures of ligament laxity in 100 students plus cross-sectional lifter comparison; measures laxity, not injury incidence. This is the experimental study, not the NSCA position paper (which was not found on PubMed)."
+    },
+    {
+      "id": "kubo-2019-squat-depth-muscle-volume",
+      "authors": "Kubo K, Ikebukuro T, Yata H",
+      "year": 2019,
+      "title": "Effects of squat training with different depths on lower limb muscle volumes.",
+      "journal": "Eur J Appl Physiol",
+      "doi": "10.1007/s00421-019-04181-y",
+      "pmid": "31230110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+      "studyType": "rct",
+      "supports": "Over 10 weeks, full squats and half squats produced similar knee extensor muscle volume gains, but full squats produced greater gluteus maximus and adductor volume gains; rectus femoris and hamstring volume did not change in either group.",
+      "verified": true,
+      "evidenceExcerpt": "relative increases in adductor (p = 0.026) and gluteus maximus (p = 0.008) muscle volumes were significantly greater in FST than in HST.",
+      "note": "17 males, 10 weeks, 2 days/week, MRI muscle volume. Small sample. Squats did not grow rectus femoris or hamstrings at either depth."
+    },
+    {
+      "id": "bloomquist-2013-squat-range-of-motion",
+      "authors": "Bloomquist K, Langberg H, Karlsen S, Madsgaard S, Boesen M, Raastad T",
+      "year": 2013,
+      "title": "Effect of range of motion in heavy load squatting on muscle and tendon adaptations.",
+      "journal": "Eur J Appl Physiol",
+      "doi": "10.1007/s00421-013-2642-7",
+      "pmid": "23604798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23604798/",
+      "studyType": "rct",
+      "supports": "Twelve weeks of deep squats (0-120 degrees knee flexion) produced larger increases in front thigh muscle cross-sectional area than shallow squats (0-60 degrees), and strength gains were specific to the depth trained.",
+      "verified": true,
+      "evidenceExcerpt": "DS training resulted in superior increases in front thigh muscle CSA (4-7 %) compared to SS training, whereas no differences were observed in patellar tendon CSA.",
+      "note": "17 male students, 12 weeks. Shallow here means 60 degrees of knee flexion (quarter-squat range), shallower than the half squat in Kubo 2019."
+    },
+    {
+      "id": "caterisano-2002-squat-depth-emg",
+      "authors": "Caterisano A, Moss RF, Pellinger TK, Woodruff K, Lewis VC, Booth W, Khadra T",
+      "year": 2002,
+      "title": "The effect of back squat depth on the EMG activity of 4 superficial hip and thigh muscles.",
+      "journal": "J Strength Cond Res",
+      "doi": "",
+      "pmid": "12173958",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12173958/",
+      "studyType": "emg",
+      "supports": "The relative EMG contribution of the gluteus maximus during the concentric phase increased with squat depth (partial < parallel < full), with no significant depth effect for biceps femoris or the vasti.",
+      "verified": true,
+      "evidenceExcerpt": "the GM, rather than the BF, the VMO, or the VL, becomes more active in concentric contraction as squat depth increases.",
+      "note": "No DOI shown on PubMed. 10 experienced lifters; same absolute load (100-125% body weight) at all depths, and EMG expressed as share of the 4 muscles' total. Contreras 2016 found no depth difference with relative (10RM) loads."
+    },
+    {
+      "id": "contreras-2016-parallel-full-front-squat-emg",
+      "authors": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, Cronin J",
+      "year": 2016,
+      "title": "A Comparison of Gluteus Maximus, Biceps Femoris, and Vastus Lateralis Electromyography Amplitude in the Parallel, Full, and Front Squat Variations in Resistance-Trained Females.",
+      "journal": "J Appl Biomech",
+      "doi": "10.1123/jab.2015-0113",
+      "pmid": "26252837",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26252837/",
+      "studyType": "emg",
+      "supports": "At matched relative effort (estimated 10RM), mean and peak EMG amplitude of gluteus maximus, biceps femoris and vastus lateralis did not differ between front, full and parallel squats.",
+      "verified": true,
+      "evidenceExcerpt": "There were no statistical (P ≤ .05) differences between full, front, and parallel squats in any of the tested muscles.",
+      "note": "13 resistance-trained women. EMG amplitude only; authors still recommend full range of motion on the basis of training studies."
+    },
+    {
+      "id": "fry-2003-knee-position-squat-torques",
+      "authors": "Fry AC, Smith JC, Schilling BK",
+      "year": 2003,
+      "title": "Effect of knee position on hip and knee torques during the barbell squat.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/1533-4287(2003)017<0629:eokpoh>2.0.co;2",
+      "pmid": "14636100",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14636100/",
+      "studyType": "biomechanics",
+      "supports": "Blocking the knees from passing the toes in a parallel squat lowered knee torque (about 150 to 117 N·m) but raised hip torque roughly tenfold (about 28 to 303 N·m) and increased forward trunk lean.",
+      "verified": true,
+      "evidenceExcerpt": "For the unrestricted squat, knee torque = 150.1 +/- 50.8 and hip torque = 28.2 +/- 65.0. For the restricted squat, knee torque = 117.3 ... hip torque = 302.7",
+      "note": "7 weight-trained men, bar load = body weight, static 2D video analysis. Torques, not injuries, were measured; the low-back statement is the authors' inference."
+    },
+    {
+      "id": "lorenzetti-2012-restricted-unrestricted-squat-moments",
+      "authors": "Lorenzetti S, Gülay T, Stoop M, List R, Gerber H, Schellenberg F, Stüssi E",
+      "year": 2012,
+      "title": "Comparison of the angles and corresponding moments in the knee and hip during restricted and unrestricted squats.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e318267918b",
+      "pmid": "22801421",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22801421/",
+      "studyType": "biomechanics",
+      "supports": "Squats with unrestricted forward knee travel produced higher knee moments, lower hip moments and deeper knee flexion (about 106 vs 86 degrees) than squats with the knees kept behind the toes.",
+      "verified": true,
+      "evidenceExcerpt": "During the unrestricted squats, the maximum moments in the knee were significantly higher, and those in the hip were significantly lower than during restricted squats.",
+      "note": "20 subjects, light loads (0, 25%, 50% body weight). Independent replication of Fry 2003 with 3D motion capture."
+    },
+    {
+      "id": "list-2013-restricted-unrestricted-squat-trunk-kinematics",
+      "authors": "List R, Gülay T, Stoop M, Lorenzetti S",
+      "year": 2013,
+      "title": "Kinematics of the trunk and the lower extremities during restricted and unrestricted squats.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3182736034",
+      "pmid": "22990570",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22990570/",
+      "studyType": "biomechanics",
+      "supports": "Keeping the knees behind the toes increased motion between lumbar and thoracic segments and changes in thoracic curvature compared with letting the knees travel forward.",
+      "verified": true,
+      "evidenceExcerpt": "practitioners should not be overly strict in coaching against anterior knee displacement during performance of the squat.",
+      "note": "30 subjects, loads up to 50% body weight. Spine kinematics measured; 'lower stresses in the back' is the authors' interpretation."
+    },
+    {
+      "id": "illmeier-2023-anterior-knee-displacement-review",
+      "authors": "Illmeier G, Rechberger JS",
+      "year": 2023,
+      "title": "The Limitations of Anterior Knee Displacement during Different Barbell Squat Techniques: A Comprehensive Review.",
+      "journal": "J Clin Med",
+      "doi": "10.3390/jcm12082955",
+      "pmid": "37109294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37109294/",
+      "studyType": "narrative_review",
+      "supports": "A review concluded that restricting forward knee travel in the barbell squat is likely not an effective general strategy for healthy trained individuals, with knee rehabilitation patients as an exception.",
+      "verified": true,
+      "evidenceExcerpt": "restricting this natural movement is likely not an effective strategy for healthy trained individuals. With the exception of knee rehabilitation patients ... it should not be practiced",
+      "note": "Narrative review; explicitly calls 'knees must not pass the toes' a myth traced to 1970s-80s research."
+    },
+    {
+      "id": "straub-2021-trunk-shank-inclination-knee-moment",
+      "authors": "Straub RK, Barrack AJ, Cannon J, Powers CM",
+      "year": 2021,
+      "title": "Trunk Inclination During Squatting is a Better Predictor of the Knee-Extensor Moment Than Shank Inclination.",
+      "journal": "J Sport Rehabil",
+      "doi": "10.1123/jsr.2020-0397",
+      "pmid": "33596542",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33596542/",
+      "studyType": "biomechanics",
+      "supports": "In barbell squats, more forward shin inclination increased the knee extensor moment while more forward trunk inclination decreased it, and trunk inclination was the stronger predictor.",
+      "verified": true,
+      "evidenceExcerpt": "Increased forward shank posture increases the KEM, while increased forward trunk posture decreases the KEM.",
+      "note": "16 healthy adults (8 M, 8 F), 8 manipulated squat conditions, analysed at 60 and 90 degrees knee flexion. Joint moment, not muscle growth."
+    },
+    {
+      "id": "glassbrook-2017-high-bar-low-bar-review",
+      "authors": "Glassbrook DJ, Helms ER, Brown SR, Storey AG",
+      "year": 2017,
+      "title": "A Review of the Biomechanical Differences Between the High-Bar and Low-Bar Back-Squat.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000002007",
+      "pmid": "28570490",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28570490/",
+      "studyType": "narrative_review",
+      "supports": "The high-bar back squat is characterised by greater knee flexion, a more upright torso and greater quadriceps activity; the low-bar squat by greater hip flexion, more forward lean and greater erector spinae, adductor and gluteal activity.",
+      "verified": true,
+      "evidenceExcerpt": "the HBBS is characterized by greater knee flexion, lesser hip flexion, a more upright torso ... The LBBS is characterized by greater hip flexion and, therefore, a greater forward lean.",
+      "note": "Review of kinematic, force and EMG studies; muscle statements are EMG activity, not hypertrophy."
+    },
+    {
+      "id": "wretenberg-1996-high-low-bar-squat",
+      "authors": "Wretenberg P, Feng Y, Arborelius UP",
+      "year": 1996,
+      "title": "High- and low-bar squatting techniques during weight-training.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-199602000-00010",
+      "pmid": "8775157",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8775157/",
+      "studyType": "biomechanics",
+      "supports": "High-bar squatters distributed load more evenly between hip and knee, low-bar squatters loaded the hip relatively more, and peak knee moments were higher in deep than parallel squats.",
+      "verified": true,
+      "evidenceExcerpt": "The weightlifters had the load more equally distributed between hip and knee, whereas the powerlifters put relatively more load on the hip joint.",
+      "note": "Between-group comparison (8 weightlifters high-bar vs 6 powerlifters low-bar) at 65% 1RM, so bar position is confounded with lifter type."
+    },
+    {
+      "id": "gullett-2009-front-vs-back-squat",
+      "authors": "Gullett JC, Tillman MD, Gutierrez GM, Chow JW",
+      "year": 2009,
+      "title": "A biomechanical comparison of back and front squats in healthy trained individuals.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e31818546bb",
+      "pmid": "19002072",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+      "studyType": "crossover",
+      "supports": "Front squats produced muscle activity similar to back squats with significantly lower knee compressive forces and knee extensor moments.",
+      "verified": true,
+      "evidenceExcerpt": "The front squat was as effective as the back squat in terms of overall muscle recruitment, with significantly less compressive forces and extensor moments.",
+      "note": "15 healthy trained individuals. Front squats use lighter absolute loads. The suggestion of benefit for knee problems/long-term joint health is the authors' inference, not a measured outcome."
+    },
+    {
+      "id": "paoli-2009-squat-stance-width-emg",
+      "authors": "Paoli A, Marcolin G, Petrone N",
+      "year": 2009,
+      "title": "The effect of stance width on the electromyographical activity of eight superficial thigh muscles during back squat with different bar loads.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/jsc.0b013e3181876811",
+      "pmid": "19130646",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19130646/",
+      "studyType": "emg",
+      "supports": "Across three stance widths, only gluteus maximus EMG changed (higher at the widest stance at 0 and 70% 1RM); the quadriceps, hamstrings, gluteus medius and adductor showed no significant differences.",
+      "verified": true,
+      "evidenceExcerpt": "a significant difference in EMG activity only for the gluteus maximus ... higher electrical activity of this muscle when back squats were performed at the maximum stance widths",
+      "note": "Only 6 experienced lifters. EMG amplitude only."
+    },
+    {
+      "id": "escamilla-2001-squat-leg-press-technique-variations",
+      "authors": "Escamilla RF, Fleisig GS, Zheng N, Lander JE, Barrentine SW, Andrews JR, et al.",
+      "year": 2001,
+      "title": "Effects of technique variations on knee biomechanics during the squat and leg press.",
+      "journal": "Med Sci Sports Exerc",
+      "doi": "10.1097/00005768-200109000-00020",
+      "pmid": "11528346",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11528346/",
+      "studyType": "biomechanics",
+      "supports": "Turning the feet out 30 degrees versus straight did not change muscle activity or knee forces in the squat or leg press; the squat produced greater quadriceps and hamstring activity than the leg press; and high versus low foot placement on the leg press did not change knee forces.",
+      "verified": true,
+      "evidenceExcerpt": "No differences were found in muscle activity or knee forces between foot angle variations. The squat generated greater quadriceps and hamstrings activity than the LPH and LPL",
+      "note": "10 experienced male lifters. All knee forces rose with knee flexion; authors advise caution at deep knee flexion for people with PCL or patellofemoral disorders (not for healthy knees). Wide-stance high-foot leg press gave more hamstring activity than narrow."
+    },
+    {
+      "id": "clark-2012-squat-muscle-activation-review",
+      "authors": "Clark DR, Lambert MI, Hunter AM",
+      "year": 2012,
+      "title": "Muscle activation in the loaded free barbell squat: a brief review.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e31822d533d",
+      "pmid": "22373894",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22373894/",
+      "studyType": "narrative_review",
+      "supports": "A review of 18 EMG studies reported that prime-mover activation in the squat increases with external load, while stance width, hip rotation and front versus back squat do not significantly affect muscle activation.",
+      "verified": true,
+      "evidenceExcerpt": "muscle activation of the prime movers ... increases with an increase in the external load. Also ... stance width, hip rotation, and front squat do not significantly affect muscle activation.",
+      "note": "Brief narrative review of EMG studies up to about 2011."
+    },
+    {
+      "id": "lorenzetti-2018-how-to-squat-stance-foot-angle",
+      "authors": "Lorenzetti S, Ostermann M, Zeidler F, Zimmer P, Jentsch L, List R, et al.",
+      "year": 2018,
+      "title": "How to squat? Effects of various stance widths, foot placement angles and level of experience on knee, hip and trunk motion and loading.",
+      "journal": "BMC Sports Sci Med Rehabil",
+      "doi": "10.1186/s13102-018-0103-7",
+      "pmid": "30026952",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30026952/",
+      "studyType": "biomechanics",
+      "supports": "Stance width and foot angle changed hip and knee joint moments and side-to-side knee displacement; novices showed more mediolateral knee displacement than experienced squatters, and the largest joint moments occurred in extreme combinations (narrow stance with 42 degrees toe-out, wide stance with feet straight).",
+      "verified": true,
+      "evidenceExcerpt": "special care should be taken in extreme positions (narrow stand-42° and wide stance-0°) where large knee and hips joint moments were observed.",
+      "note": "21 novice and 21 experienced squatters; bodyweight and 50% body-weight loads only. An erratum exists (PMID 32021692). 'To avoid injury' is the authors' inference from joint moments; no injuries were measured."
+    },
+    {
+      "id": "murray-2013-squat-foot-position-quadriceps-emg",
+      "authors": "Murray N, Cipriani D, O'Rand D, Reed-Jones R",
+      "year": 2013,
+      "title": "Effects of Foot Position during Squatting on the Quadriceps Femoris: An Electromyographic Study.",
+      "journal": "Int J Exerc Sci",
+      "doi": "10.70252/FLLL2291",
+      "pmid": "27293497",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27293497/",
+      "studyType": "emg",
+      "supports": "Rotating the feet inward or outward during a partial-weight squat had little to no effect on EMG amplitude of the rectus femoris, vastus medialis oblique or vastus lateralis.",
+      "verified": true,
+      "evidenceExcerpt": "altering the foot position during a partial weight squat has little to no effect on the EMG amplitudes of the quadriceps.",
+      "note": "20 active adults, partial-weight (not loaded barbell) squat. Lower-tier journal; consistent with Escamilla 2001."
+    },
+    {
+      "id": "macrum-2012-ankle-dorsiflexion-squat-knee-valgus",
+      "authors": "Macrum E, Bell DR, Boling M, Lewek M, Padua D",
+      "year": 2012,
+      "title": "Effect of limiting ankle-dorsiflexion range of motion on lower extremity kinematics and muscle-activation patterns during a squat.",
+      "journal": "J Sport Rehabil",
+      "doi": "10.1123/jsr.21.2.144",
+      "pmid": "22100617",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22100617/",
+      "studyType": "biomechanics",
+      "supports": "Simulating restricted ankle dorsiflexion with a forefoot wedge increased knee valgus angle and medial knee displacement and reduced knee flexion and quadriceps EMG during a bodyweight squat.",
+      "verified": true,
+      "evidenceExcerpt": "Altering ankle-dorsiflexion starting position during a double-leg squat resulted in increased knee valgus and MKD, as well as decreased quadriceps activation and increased soleus activation.",
+      "note": "30 healthy adults, unloaded double-leg squat. Mechanistic; does not show that valgus during squats causes injury."
+    },
+    {
+      "id": "padua-2012-medial-knee-displacement-heel-lift",
+      "authors": "Padua DA, Bell DR, Clark MA",
+      "year": 2012,
+      "title": "Neuromuscular characteristics of individuals displaying excessive medial knee displacement.",
+      "journal": "J Athl Train",
+      "doi": "10.4085/1062-6050-47.5.10",
+      "pmid": "23068590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23068590/",
+      "studyType": "biomechanics",
+      "supports": "In people whose knees moved inward during a bodyweight squat, a 2-inch heel lift eliminated the medially directed knee motion; knee valgus is described as a potential risk factor for some lower-extremity injuries.",
+      "verified": true,
+      "evidenceExcerpt": "Use of heel lifts also eliminated medially directed frontal-plane knee motion in those displaying medial knee displacement.",
+      "note": "37 healthy participants, unloaded squat. Participants were selected because a heel lift corrected their knee motion (see companion study Bell 2008, PMID 18586134), so the heel-lift effect will not generalise to everyone. 'Potential risk factor' wording comes from the abstract's context statement, mostly from landing/cutting literature, not loaded squatting."
+    },
+    {
+      "id": "saraceni-2020-lumbar-flexion-lifting-low-back-pain",
+      "authors": "Saraceni N, Kent P, Ng L, Campbell A, Straker L, O'Sullivan P",
+      "year": 2020,
+      "title": "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2020.9218",
+      "pmid": "31775556",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31775556/",
+      "studyType": "meta_analysis",
+      "supports": "Low-quality evidence indicates that greater lumbar flexion during lifting was not a risk factor for low back pain onset or persistence.",
+      "verified": true,
+      "evidenceExcerpt": "There was low-quality evidence that greater lumbar spine flexion during lifting was not a risk factor for LBP onset/persistence or a differentiator of people with and without LBP.",
+      "note": "Studies were mostly occupational/light lifting tasks, not heavy barbell squats, and were rated low quality. It does not show that rounding under heavy squat loads is safe; it shows the injury claim lacks direct support."
+    },
+    {
+      "id": "sayers-2020-heel-elevation-squat-spine",
+      "authors": "Sayers MGL, Bachem C, Schütz P, Taylor WR, List R, Lorenzetti S, et al.",
+      "year": 2020,
+      "title": "The effect of elevating the heels on spinal kinematics and kinetics during the back squat in trained and novice weight trainers.",
+      "journal": "J Sports Sci",
+      "doi": "10.1080/02640414.2020.1738675",
+      "pmid": "32183616",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32183616/",
+      "studyType": "biomechanics",
+      "supports": "On a flat floor novice squatters had greater L4/L5 moments than regular weight trainers late in the lift, a difference that disappeared with the heels elevated; regular trainers gained only limited benefit from heel elevation or weightlifting shoes.",
+      "verified": true,
+      "evidenceExcerpt": "during the LF condition the novice weight trainers had greater moments around L4/L5 than the regular weight trainers ... this difference becoming non-significant during the EH condition.",
+      "note": "10 novice and 10 regular trainers, light loads (25% and 50% body weight). 'Spinal safety' is the authors' framing of joint moments."
+    },
+    {
+      "id": "dasilva-2008-leg-press-variations-emg",
+      "authors": "Da Silva EM, Brentano MA, Cadore EL, De Almeida AP, Kruel LF",
+      "year": 2008,
+      "title": "Analysis of muscle activation during different leg press exercises at submaximum effort levels.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181739445",
+      "pmid": "18545207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18545207/",
+      "studyType": "emg",
+      "supports": "At 80% 1RM, a low foot placement on the leg press produced higher rectus femoris and vastus lateralis EMG than a high placement, while the high placement produced higher gluteus maximus EMG.",
+      "verified": true,
+      "evidenceExcerpt": "if the goal is to induce greater rectus femoris and vastus lateralis (quadriceps) activation, the LPL should be performed ... to induce gluteus maximus activity, the LPH should be performed.",
+      "note": "14 women; compares horizontal leg press with high vs low feet and a 45-degree leg press, so foot height is partly confounded with machine type. EMG only."
+    },
+    {
+      "id": "farrokhi-2008-lunge-trunk-position",
+      "authors": "Farrokhi S, Pollard CD, Souza RB, Chen YJ, Reischl S, Powers CM",
+      "year": 2008,
+      "title": "Trunk position influences the kinematics, kinetics, and muscle activity of the lead lower extremity during the forward lunge exercise.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2008.2634",
+      "pmid": "18591759",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18591759/",
+      "studyType": "biomechanics",
+      "supports": "Leaning the trunk forward during a forward lunge increased hip extensor impulse and gluteus maximus and biceps femoris EMG in the lead leg, whereas leaning the trunk back did not change joint impulse or muscle activation.",
+      "verified": true,
+      "evidenceExcerpt": "Performing a lunge with the trunk forward increased the hip extensor impulse and the recruitment of the hip extensors.",
+      "note": "10 healthy adults; bodyweight lunges. Knee extensor impulse was not reported as changed."
+    },
+    {
+      "id": "schutz-2014-split-squat-step-length-tibia-angle",
+      "authors": "Schütz P, List R, Zemp R, Schellenberg F, Taylor WR, Lorenzetti S",
+      "year": 2014,
+      "title": "Joint angles of the ankle, knee, and hip and loading conditions during split squats.",
+      "journal": "J Appl Biomech",
+      "doi": "10.1123/jab.2013-0175",
+      "pmid": "24345718",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24345718/",
+      "studyType": "biomechanics",
+      "supports": "In split squats, changing the front shin (tibia) angle changed front knee range of motion and the knee and hip moments, while the load split between front and rear legs changed by less than 25% across variations.",
+      "verified": true,
+      "evidenceExcerpt": "Increases in the tibia angle resulted in a smaller range of motion (ROM) of the front knee and a larger ROM of the rear knee and hip.",
+      "note": "11 subjects, 25% body-weight barbell. The abstract does not define the sign convention of 'tibia angle' (which direction counts as an increase), so do not state a direction to users without the full text."
+    },
+    {
+      "id": "riemann-2013-lunge-direction-step-length",
+      "authors": "Riemann B, Congleton A, Ward R, Davies GJ",
+      "year": 2013,
+      "title": "Biomechanical comparison of forward and lateral lunges at varying step lengths.",
+      "journal": "J Sports Med Phys Fitness",
+      "doi": "",
+      "pmid": "23584319",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23584319/",
+      "studyType": "biomechanics",
+      "supports": "Forward lunges, particularly with a longer step (60% of body height), placed the greatest demand on the hip extensors, while lateral lunges produced greater ankle and knee extensor contributions.",
+      "verified": true,
+      "evidenceExcerpt": "Forward lunges, particularly using 60% body height step length, appear to place the greatest demands on the hip extensors.",
+      "note": "No DOI shown on PubMed. 32 young adults, bodyweight lunges. Self-selected forward steps were about 10% shorter than the standardised step."
+    },
+    {
+      "id": "mackey-2021-bulgarian-split-squat-vs-back-squat",
+      "authors": "Mackey ER, Riemann BL",
+      "year": 2021,
+      "title": "Biomechanical Differences Between the Bulgarian Split-Squat and Back Squat.",
+      "journal": "Int J Exerc Sci",
+      "doi": "10.70252/CIYT8956",
+      "pmid": "34055144",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34055144/",
+      "studyType": "biomechanics",
+      "supports": "In both the Bulgarian split squat and the back squat, hip joint moment, impulse and work exceeded those at the knee and ankle, and knee demand was relatively lower in the Bulgarian split squat.",
+      "verified": true,
+      "evidenceExcerpt": "Both the BSS and BS are hip dominant exercises. The BSS may best be used in circumstances to focus on hip extension while minimizing the knee joint demands",
+      "note": "20 resistance-trained men; back squat at 70% 1RM vs Bulgarian split squat at 35% of back squat 1RM. Lower-tier journal. Net joint moments, not muscle activity."
+    },
+    {
+      "id": "neto-2020-gluteus-maximus-activation-review",
+      "authors": "Neto WK, Soares EG, Vieira TL, Aguiar R, Chola TA, Sampaio VL, et al.",
+      "year": 2020,
+      "title": "Gluteus Maximus Activation during Common Strength and Hypertrophy Exercises: A Systematic Review.",
+      "journal": "J Sports Sci Med",
+      "doi": "",
+      "pmid": "32132843",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32132843/",
+      "studyType": "systematic_review",
+      "supports": "A systematic review of 16 EMG studies classified step-ups and their variations, split squats and lunges among exercises producing very high gluteus maximus activation (>60% MVIC), with step-ups the highest.",
+      "verified": true,
+      "evidenceExcerpt": "The step-up exercise and its variations present the highest levels of GMax activation followed by several loaded exercises and its variations, such as deadlifts, hip thrusts, lunges, and squats.",
+      "note": "No DOI shown on PubMed. Cross-study comparison of %MVIC values with differing loads and normalisation methods; EMG amplitude is not hypertrophy."
+    },
+    {
+      "id": "collins-2021-goblet-vs-landmine-squat",
+      "authors": "Collins KS, Klawitter LA, Waldera RW, Mahoney SJ, Christensen BK",
+      "year": 2021,
+      "title": "Differences in Muscle Activity and Kinetics Between the Goblet Squat and Landmine Squat in Men and Women.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000004094",
+      "pmid": "34341315",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34341315/",
+      "studyType": "emg",
+      "supports": "Compared with the landmine squat, the goblet squat produced greater quadriceps (vastus medialis and lateralis) EMG and greater vertical ground reaction force.",
+      "verified": true,
+      "evidenceExcerpt": "the GBS can better target quadriceps activity and increase vertical loading.",
+      "note": "16 men and 16 women at a light load (30% of body mass). Only comparison is the landmine squat."
+    },
+    {
+      "id": "schwanbeck-2009-free-weight-vs-smith-squat-emg",
+      "authors": "Schwanbeck S, Chilibeck PD, Binsted G",
+      "year": 2009,
+      "title": "A comparison of free weight squat to Smith machine squat using electromyography.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181b1b181",
+      "pmid": "19855308",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19855308/",
+      "studyType": "emg",
+      "supports": "At an 8RM load, EMG of the gastrocnemius, biceps femoris and vastus medialis was higher in the free-weight squat than in the Smith machine squat.",
+      "verified": true,
+      "evidenceExcerpt": "Electromyographic activity was significantly higher by 34, 26, and 49 in the gastrocnemius, biceps femoris, and vastus medialis, respectively, during the free weight squat compared to the Smith machine squat",
+      "note": "Only 6 participants. Smith machine, not hack squat or leg press; included as the closest verified machine-guided squat comparison."
+    },
+    {
+      "id": "larsen-2025-leg-extension-hip-angle-hypertrophy",
+      "authors": "Larsen S, Sandvik Kristiansen B, Swinton PA, Wolf M, Bao Fredriksen A, Nygaard Falch H, et al.",
+      "year": 2025,
+      "title": "The effects of hip flexion angle on quadriceps femoris muscle hypertrophy in the leg extension exercise.",
+      "journal": "J Sports Sci",
+      "doi": "10.1080/02640414.2024.2444713",
+      "pmid": "39699974",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39699974/",
+      "studyType": "rct",
+      "supports": "Over ten weeks, leg extensions performed reclined (40 degrees hip flexion) produced greater rectus femoris muscle thickness gains than upright (90 degrees), with no difference for vastus lateralis.",
+      "verified": true,
+      "evidenceExcerpt": "\"extreme\" evidence supporting a hypertrophic response favouring the 40° hip angle for the rectus femoris ... and \"strong\" evidence supporting no difference in hypertrophic response for the vastus lateralis",
+      "note": "22 untrained men, within-participant (one leg per condition), ultrasound muscle thickness, Bayesian analysis."
+    },
+    {
+      "id": "stoutenberg-2005-leg-extension-foot-position-emg",
+      "authors": "Stoutenberg M, Pluchino AP, Ma F, Hoctor JE, Signorile JF",
+      "year": 2005,
+      "title": "The impact of foot position on electromyographical activity of the superficial quadriceps muscles during leg extension.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/r-16364.1",
+      "pmid": "16437818",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16437818/",
+      "studyType": "emg",
+      "supports": "During leg extensions, medial (inward) rotation of the leg produced the highest vastus lateralis and vastus medialis EMG and lateral (outward) rotation produced the highest rectus femoris EMG.",
+      "verified": true,
+      "evidenceExcerpt": "medial rotation produced the greatest muscle activation for the VL and VM, whereas lateral rotation produced the greatest activation in the RF.",
+      "note": "24 men and women at 70% of 8RM. Acute EMG only; the abstract's suggestion about selectively increasing muscle size was not tested."
+    },
+    {
+      "id": "kinoshita-2023-standing-vs-seated-calf-raise",
+      "authors": "Kinoshita M, Maeo S, Kobayashi Y, Eihara Y, Ono M, Sato M, et al.",
+      "year": 2023,
+      "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training.",
+      "journal": "Front Physiol",
+      "doi": "10.3389/fphys.2023.1272106",
+      "pmid": "38156065",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+      "studyType": "rct",
+      "supports": "After 12 weeks, standing (knee-straight) calf raises produced much greater gastrocnemius muscle volume gains than seated (knee-bent) calf raises, while soleus gains were similar between the two.",
+      "verified": true,
+      "evidenceExcerpt": "lateral gastrocnemius (12.4% vs. 1.7%), medial gastrocnemius (9.2% vs. 0.6%) ... (p ≤ 0.011), but similar between legs in the soleus (2.1% vs. 2.9%, p = 0.410).",
+      "note": "14 untrained adults, within-participant (one leg per condition), MRI volume, 70% 1RM. Contradicts the common belief that seated calf raises are better for the soleus: soleus growth was similar."
+    },
+    {
+      "id": "kassiano-2023-calf-raise-partial-rom-long-length",
+      "authors": "Kassiano W, Costa B, Kunevaliki G, Soares D, Zacarias G, Manske I, et al.",
+      "year": 2023,
+      "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000004460",
+      "pmid": "37015016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+      "studyType": "rct",
+      "supports": "Over 8 weeks, calf raises done only in the stretched (bottom) half of the range produced greater medial gastrocnemius thickness gains than full-range or top-half-only calf raises.",
+      "verified": true,
+      "evidenceExcerpt": "INITIAL ROM elicited greater medial gastrocnemius increases than FULL ROM and FINAL ROM (INITIAL ROM = +15.2% vs. FULL ROM = +6.7% and FINAL ROM = +3.4%; p ≤ 0.009).",
+      "note": "42 untrained young women, straight-knee calf raise on a horizontal leg press, ultrasound thickness. For lateral gastrocnemius, bottom-half was superior to top-half but not significantly different from full ROM (p = 0.060)."
+    },
+    {
+      "id": "nunes-2020-calf-raise-foot-position-hypertrophy",
+      "authors": "Nunes JP, Costa BDV, Kassiano W, Kunevaliki G, Castro-E-Souza P, Rodacki ALF, et al.",
+      "year": 2020,
+      "title": "Different Foot Positioning During Calf Training to Induce Portion-Specific Gastrocnemius Muscle Hypertrophy.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000003674",
+      "pmid": "32735428",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32735428/",
+      "studyType": "rct",
+      "supports": "Over 9 weeks of calf raises, feet pointed outward produced greater medial gastrocnemius thickness gains and feet pointed inward produced greater lateral gastrocnemius gains; all positions produced growth in both heads.",
+      "verified": true,
+      "evidenceExcerpt": "Positioning FPO potentiated the increases in MT of the medial gastrocnemius head, whereas FPI provided greater gains for the lateral gastrocnemius head.",
+      "note": "22 young men, legs randomised to conditions. Significant differences were only between outward and inward positions, not versus feet forward. Single small study."
+    },
+    {
+      "id": "schoenfeld-2020-range-of-motion-systematic-review",
+      "authors": "Schoenfeld BJ, Grgic J",
+      "year": 2020,
+      "title": "Effects of range of motion on muscle development during resistance training interventions: A systematic review.",
+      "journal": "SAGE Open Med",
+      "doi": "10.1177/2050312120901559",
+      "pmid": "32030125",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32030125/",
+      "studyType": "systematic_review",
+      "supports": "A systematic review of six training studies inferred that full range of motion is beneficial for lower-body muscle hypertrophy compared with partial range of motion, while upper-limb evidence is limited and conflicting.",
+      "verified": true,
+      "evidenceExcerpt": "performing RT through a full ROM confers beneficial effects on hypertrophy of the lower body musculature versus training with a partial ROM.",
+      "note": "Only six studies (n = 135, 127 men), four on lower limbs. No meta-analysis. Pre-dates long-muscle-length partial studies such as Kassiano 2023."
+    },
+    {
+      "id": "pallares-2021-range-of-motion-meta-analysis",
+      "authors": "Pallarés JG, Hernández-Belmonte A, Martínez-Cava A, Vetrovsky T, Steffl M, Courel-Ibáñez J",
+      "year": 2021,
+      "title": "Effects of range of motion on resistance training adaptations: A systematic review and meta-analysis.",
+      "journal": "Scand J Med Sci Sports",
+      "doi": "10.1111/sms.14006",
+      "pmid": "34170576",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34170576/",
+      "studyType": "meta_analysis",
+      "supports": "A meta-analysis of 16 studies found full range of motion training produced greater gains than partial range in muscle strength (ES = 0.56) and lower-limb hypertrophy (ES = 0.88).",
+      "verified": true,
+      "evidenceExcerpt": "Full ROM training produced significantly greater adaptations than partial ROM on muscle strength (ES = 0.56, p = 0.004) and lower-limb hypertrophy (ES = 0.88, p = 0.027).",
+      "note": "Prospectively registered (PROSPERO). No significant difference for muscle thickness, pennation angle or fascicle length. Partial ROM in the included studies was mostly at shorter muscle lengths."
+    },
+    {
+      "id": "schoenfeld-2010-squat-kinematics-kinetics",
+      "authors": "Schoenfeld BJ",
+      "year": 2010,
+      "title": "Squatting kinematics and kinetics and their application to exercise performance.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181bac2d7",
+      "pmid": "20182386",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20182386/",
+      "studyType": "narrative_review",
+      "supports": "Review of squat kinematics and kinetics at the ankle, knee, hip and spine with performance recommendations; the abstract does not state the specific recommendations.",
+      "verified": false,
+      "evidenceExcerpt": "to examine kinematics and kinetics of the dynamic squat with respect to the ankle, knee, hip and spinal joints and ... provide recommendations",
+      "note": "PubMed record fetched and bibliographic details confirmed, but the abstract contains no specific findings, so no technique claim can be verified from it. Not used in claims. Full text needed for neutral-spine or depth recommendations."
+    },
+    {
+      "id": "myer-2014-back-squat-assessment",
+      "authors": "Myer GD, Kushner AM, Brent JL, Schoenfeld BJ, Hugentobler J, Lloyd RS, et al.",
+      "year": 2014,
+      "title": "The back squat: A proposed assessment of functional deficits and technical factors that limit performance.",
+      "journal": "Strength Cond J",
+      "doi": "10.1519/SSC.0000000000000103",
+      "pmid": "25506270",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25506270/",
+      "studyType": "narrative_review",
+      "supports": "Deconstructs back squat technique and proposes a screening tool for functional deficits; the abstract does not list the individual technique criteria.",
+      "verified": false,
+      "evidenceExcerpt": "this first (1 of 2) report deconstructs the technical performance of the back squat as a foundation training exercise and presents a novel dynamic screening tool",
+      "note": "PubMed record fetched and bibliographic details confirmed (free full text at PMC4262933), but the abstract does not state specific cues (neutral spine, knee tracking, heels down, etc.), so those cannot be verified from what was read. Not used in claims; read the PMC full text before citing it for specific cues."
+    },
+    {
+      "id": "straub-2024-squat-biomechanical-review",
+      "authors": "Straub RK, Powers CM",
+      "year": 2024,
+      "title": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice.",
+      "journal": "Int J Sports Phys Ther",
+      "doi": "10.26603/001c.94600",
+      "pmid": "38576836",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38576836/",
+      "studyType": "narrative_review",
+      "supports": "Clinical commentary on how stance width, foot rotation, trunk position, tibia position and depth modify squat joint loading and muscular demands; the abstract gives no specific findings.",
+      "verified": false,
+      "evidenceExcerpt": "Performance of the squat can be modified by changing parameters such as stance width, foot rotation, trunk position, tibia position, and depth.",
+      "note": "PubMed record fetched and bibliographic details confirmed (free full text at PMC10987311), but the abstract contains no specific findings. Not used in claims."
+    }
+  ],
+  "claims": [
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat",
+        "hack-squat"
+      ],
+      "kind": "cue",
+      "statement": "Squat as deep as you can control with good technique: in training studies, deeper squats produced more thigh muscle growth than shallow (quarter-range) squats and more glute and adductor growth than half squats.",
+      "citationIds": [
+        "bloomquist-2013-squat-range-of-motion",
+        "kubo-2019-squat-depth-muscle-volume",
+        "pallares-2021-range-of-motion-meta-analysis"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat"
+      ],
+      "kind": "muscles",
+      "statement": "Squats mainly grow the quadriceps (vasti), glutes and adductors; in a 10-week MRI study the hamstrings and rectus femoris did not grow from squatting at either depth, so train those with other exercises.",
+      "citationIds": [
+        "kubo-2019-squat-depth-muscle-volume"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat"
+      ],
+      "kind": "cue",
+      "statement": "For healthy knees, squatting to parallel or deeper has not been shown to harm the knee or loosen its ligaments when technique is sound and load is built up gradually. Reviews disagree on whether going below parallel adds ligament or meniscus risk, and knee joint forces do rise with knee bend, so people with existing knee problems may prefer a shallower range.",
+      "citationIds": [
+        "hartmann-2013-squat-depth-knee-spine-load",
+        "escamilla-2001-squat-knee-biomechanics",
+        "chandler-1989-squat-knee-stability",
+        "escamilla-2001-squat-leg-press-technique-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat",
+        "hack-squat"
+      ],
+      "kind": "cue",
+      "statement": "Let your knees travel forward over your toes as far as your squat naturally needs. Holding them back lowers knee torque somewhat but shifts much more load to the hips and increases forward trunk lean.",
+      "citationIds": [
+        "fry-2003-knee-position-squat-torques",
+        "lorenzetti-2012-restricted-unrestricted-squat-moments",
+        "list-2013-restricted-unrestricted-squat-trunk-kinematics",
+        "illmeier-2023-anterior-knee-displacement-review"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat"
+      ],
+      "kind": "cue",
+      "statement": "A more upright torso with more forward knee travel shifts demand toward the knee extensors (quadriceps); leaning the trunk further forward shifts demand toward the hips.",
+      "citationIds": [
+        "straub-2021-trunk-shank-inclination-knee-moment",
+        "fry-2003-knee-position-squat-torques"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat"
+      ],
+      "kind": "setup",
+      "statement": "A high bar position goes with a more upright torso, more knee bend and more quadriceps activity; a low bar position goes with more forward lean and more hip, glute and back-extensor involvement. Choose the one that suits your goal and build.",
+      "citationIds": [
+        "glassbrook-2017-high-bar-low-bar-review",
+        "wretenberg-1996-high-low-bar-squat"
+      ]
+    },
+    {
+      "exercises": [
+        "front-squat"
+      ],
+      "kind": "muscles",
+      "statement": "Front squats produce thigh and glute muscle activity similar to back squats while using lighter loads and creating lower knee compressive forces and knee extensor moments.",
+      "citationIds": [
+        "gullett-2009-front-vs-back-squat",
+        "contreras-2016-parallel-full-front-squat-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat"
+      ],
+      "kind": "setup",
+      "statement": "Pick a stance width that feels strong and lets you reach depth: in EMG studies stance width did not change quadriceps or hamstring activity, and only glute activity was higher with a wide stance.",
+      "citationIds": [
+        "paoli-2009-squat-stance-width-emg",
+        "clark-2012-squat-muscle-activation-review"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat",
+        "leg-press"
+      ],
+      "kind": "setup",
+      "statement": "Turn your toes out to whatever moderate angle is comfortable: studies found foot rotation made no meaningful difference to quadriceps activity or knee forces. Avoid extreme combinations (very narrow with feet turned far out, or very wide with feet straight), which produced the largest hip and knee joint moments.",
+      "citationIds": [
+        "escamilla-2001-squat-leg-press-technique-variations",
+        "murray-2013-squat-foot-position-quadriceps-emg",
+        "lorenzetti-2018-how-to-squat-stance-foot-angle"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "goblet-squat"
+      ],
+      "kind": "mistake",
+      "statement": "If your knees drift inward as you squat, limited ankle mobility may be a contributor: restricting ankle dorsiflexion increased inward knee movement in lab studies, and raising the heels removed it in people selected for this pattern.",
+      "citationIds": [
+        "macrum-2012-ankle-dorsiflexion-squat-knee-valgus",
+        "padua-2012-medial-knee-displacement-heel-lift"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat"
+      ],
+      "kind": "setup",
+      "statement": "If you are new to squatting, raising your heels slightly (a wedge, plates or lifting shoes) may help: in one study it removed the higher lower-back moments seen in novices on a flat floor.",
+      "citationIds": [
+        "sayers-2020-heel-elevation-squat-spine"
+      ]
+    },
+    {
+      "exercises": [
+        "goblet-squat"
+      ],
+      "kind": "muscles",
+      "statement": "The goblet squat is a quadriceps-focused squat: it produced greater quadriceps activity and vertical loading than the landmine squat at a light load.",
+      "citationIds": [
+        "collins-2021-goblet-vs-landmine-squat"
+      ]
+    },
+    {
+      "exercises": [
+        "leg-press"
+      ],
+      "kind": "setup",
+      "statement": "Placing your feet lower on the leg press platform produced higher quadriceps activity, and placing them higher produced more glute activity; knee joint forces did not differ between high and low placements.",
+      "citationIds": [
+        "dasilva-2008-leg-press-variations-emg",
+        "escamilla-2001-squat-leg-press-technique-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "leg-press",
+        "barbell-back-squat"
+      ],
+      "kind": "muscles",
+      "statement": "The barbell squat produced greater quadriceps and hamstring activity than the leg press, along with higher knee joint forces; the leg press is a lower-knee-force alternative.",
+      "citationIds": [
+        "escamilla-2001-squat-leg-press-technique-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "lunge",
+        "split-squat",
+        "bulgarian-split-squat"
+      ],
+      "kind": "cue",
+      "statement": "Leaning your torso slightly forward in a lunge increases hip extensor loading and glute and hamstring activity in the front leg; staying upright or leaning back did not change loading compared with a normal lunge.",
+      "citationIds": [
+        "farrokhi-2008-lunge-trunk-position"
+      ]
+    },
+    {
+      "exercises": [
+        "lunge",
+        "split-squat"
+      ],
+      "kind": "setup",
+      "statement": "A longer forward step puts more demand on the hip extensors, and changing your front shin angle changes how much the front knee bends and how load is shared between knee and hip, so adjust step length and shin angle to the joint you want to emphasise.",
+      "citationIds": [
+        "riemann-2013-lunge-direction-step-length",
+        "schutz-2014-split-squat-step-length-tibia-angle"
+      ]
+    },
+    {
+      "exercises": [
+        "bulgarian-split-squat"
+      ],
+      "kind": "muscles",
+      "statement": "The Bulgarian split squat loads the hip more than the knee and places relatively less demand on the knee than a back squat, so it trains the glutes hard as well as the quadriceps.",
+      "citationIds": [
+        "mackey-2021-bulgarian-split-squat-vs-back-squat"
+      ]
+    },
+    {
+      "exercises": [
+        "step-up",
+        "lunge",
+        "split-squat"
+      ],
+      "kind": "muscles",
+      "statement": "Step-ups, lunges and split squats rank among the exercises with very high glute (gluteus maximus) muscle activity, with step-up variations the highest in a systematic review of EMG studies.",
+      "citationIds": [
+        "neto-2020-gluteus-maximus-activation-review"
+      ]
+    },
+    {
+      "exercises": [
+        "leg-extension"
+      ],
+      "kind": "setup",
+      "statement": "Reclining the seat back on the leg extension (a more open hip angle) produced more rectus femoris growth than sitting upright, with similar vastus lateralis growth either way.",
+      "citationIds": [
+        "larsen-2025-leg-extension-hip-angle-hypertrophy"
+      ]
+    },
+    {
+      "exercises": [
+        "leg-extension"
+      ],
+      "kind": "setup",
+      "statement": "Foot rotation on the leg extension slightly changes which quadriceps muscle is most active (toes in: more vastus activity; toes out: more rectus femoris activity), but this is a muscle-activity finding only and has not been shown to change muscle growth.",
+      "citationIds": [
+        "stoutenberg-2005-leg-extension-foot-position-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "standing-calf-raise",
+        "seated-calf-raise"
+      ],
+      "kind": "muscles",
+      "statement": "Straight-knee (standing) calf raises grew the gastrocnemius far more than bent-knee (seated) calf raises, while the soleus grew about the same with both; if you only do one, the straight-knee version trains the whole calf better.",
+      "citationIds": [
+        "kinoshita-2023-standing-vs-seated-calf-raise"
+      ]
+    },
+    {
+      "exercises": [
+        "standing-calf-raise",
+        "seated-calf-raise"
+      ],
+      "kind": "cue",
+      "statement": "Lower your heels into a full stretch on every rep: training the stretched bottom half of the calf raise produced more gastrocnemius growth than the top half, and at least as much as the full range.",
+      "citationIds": [
+        "kassiano-2023-calf-raise-partial-rom-long-length"
+      ]
+    },
+    {
+      "exercises": [
+        "standing-calf-raise"
+      ],
+      "kind": "setup",
+      "statement": "Any foot angle grows the calves; one study found toes-out favoured the inner (medial) head and toes-in the outer (lateral) head of the gastrocnemius.",
+      "citationIds": [
+        "nunes-2020-calf-raise-foot-position-hypertrophy"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "front-squat",
+        "leg-press",
+        "hack-squat",
+        "lunge",
+        "leg-extension"
+      ],
+      "kind": "cue",
+      "statement": "Use a full range of motion by default: pooled evidence shows full-range training produces greater lower-body muscle growth and strength than partial-range training.",
+      "citationIds": [
+        "pallares-2021-range-of-motion-meta-analysis",
+        "schoenfeld-2020-range-of-motion-systematic-review"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-back-squat",
+        "smith-machine-squat"
+      ],
+      "kind": "muscles",
+      "statement": "Free-weight squats produced higher muscle activity in the calves, hamstrings and vastus medialis than Smith machine squats at a matched 8-rep-max effort.",
+      "citationIds": [
+        "schwanbeck-2009-free-weight-vs-smith-squat-emg"
+      ]
+    }
+  ],
+  "unsupportedClaims": [
+    {
+      "claim": "Never let your knees go past your toes when squatting or lunging; it is dangerous for the knees.",
+      "whatEvidenceSays": "Restricting forward knee travel reduced knee torque only modestly while raising hip torque about tenfold and increasing trunk lean and spinal motion. Reviews call the rule a myth for healthy lifters and reserve restriction for knee rehabilitation. No study retrieved showed injury from forward knee travel.",
+      "citationIds": [
+        "fry-2003-knee-position-squat-torques",
+        "lorenzetti-2012-restricted-unrestricted-squat-moments",
+        "list-2013-restricted-unrestricted-squat-trunk-kinematics",
+        "illmeier-2023-anterior-knee-displacement-review"
+      ]
+    },
+    {
+      "claim": "Deep squats (below parallel) are bad for healthy knees.",
+      "whatEvidenceSays": "Not supported for healthy knees. A 164-article review found concerns about degenerative changes from deep squats unfounded, and squat training did not reduce knee ligament stability. A 2001 review did advise parallel over deep squats because injury potential 'may increase', so the literature is not unanimous, and knee forces do rise with flexion, which matters for people with existing PCL or patellofemoral problems.",
+      "citationIds": [
+        "hartmann-2013-squat-depth-knee-spine-load",
+        "chandler-1989-squat-knee-stability",
+        "escamilla-2001-squat-knee-biomechanics",
+        "escamilla-2001-squat-leg-press-technique-variations"
+      ]
+    },
+    {
+      "claim": "Any lower-back rounding at the bottom of a squat ('butt wink') will injure your spine.",
+      "whatEvidenceSays": "No squat-specific study linking butt wink to injury was found. A meta-analysis of lifting studies found low-quality evidence that greater lumbar flexion was not a risk factor for low back pain, but those were mostly light or occupational lifts, not heavy barbell squats. Keeping a neutral spine is therefore a reasonable convention cue, not an evidence-backed injury claim.",
+      "citationIds": [
+        "saraceni-2020-lumbar-flexion-lifting-low-back-pain"
+      ]
+    },
+    {
+      "claim": "Knees caving inward during a squat causes ACL or knee injury.",
+      "whatEvidenceSays": "Knee valgus is described as a potential risk factor for ACL injury and patellofemoral pain, but the studies retrieved measured kinematics and muscle activity in unloaded squats, not injuries from squatting. They do show that limited ankle dorsiflexion increases inward knee motion. 'Knees track over toes' remains a convention cue.",
+      "citationIds": [
+        "padua-2012-medial-knee-displacement-heel-lift",
+        "macrum-2012-ankle-dorsiflexion-squat-knee-valgus"
+      ]
+    },
+    {
+      "claim": "A narrow stance targets the outer quads and a wide stance or toes-out targets the inner quads/VMO in the squat.",
+      "whatEvidenceSays": "EMG studies found no significant change in any quadriceps muscle with stance width or foot rotation in the squat; only gluteus maximus activity rose with a wide stance.",
+      "citationIds": [
+        "paoli-2009-squat-stance-width-emg",
+        "escamilla-2001-squat-leg-press-technique-variations",
+        "murray-2013-squat-foot-position-quadriceps-emg",
+        "clark-2012-squat-muscle-activation-review"
+      ]
+    },
+    {
+      "claim": "Seated calf raises are needed to build the soleus; standing calf raises only hit the gastrocnemius.",
+      "whatEvidenceSays": "In a 12-week within-person MRI study, soleus growth was similar with standing and seated calf raises (2.1% vs 2.9%), while gastrocnemius growth was far greater standing.",
+      "citationIds": [
+        "kinoshita-2023-standing-vs-seated-calf-raise"
+      ]
+    },
+    {
+      "claim": "Pointing your toes in or out on the leg extension builds a specific part of the quad.",
+      "whatEvidenceSays": "One acute EMG study found small shifts in activation between quadriceps muscles with leg rotation, but no training study retrieved shows this changes muscle growth.",
+      "citationIds": [
+        "stoutenberg-2005-leg-extension-foot-position-emg"
+      ]
+    }
+  ],
+  "conventionCues": [
+    "Keep your spine neutral and chest up throughout the squat (no squat-specific outcome evidence was retrieved; Myer 2014 and Schoenfeld 2010 likely discuss it in full text but their abstracts do not state it).",
+    "Brace your core and take a deep breath before each rep.",
+    "Keep your whole foot planted with heels down; push through mid-foot.",
+    "Keep your knees tracking in line with your toes rather than letting them collapse inward.",
+    "Control the descent; do not bounce out of the bottom.",
+    "Front squat: keep elbows high so the bar stays on the shoulders.",
+    "Goblet squat: hold the weight close to your chest and keep elbows inside the knees at the bottom.",
+    "Leg press: keep your lower back and hips flat against the pad and do not let the pelvis roll off the seat at the bottom (no study on leg-press pelvic tuck was found).",
+    "Leg press and hack squat: do not forcefully lock out or snap the knees at the top.",
+    "Hack squat: keep back and head against the pad (no verified hack-squat-specific technique study was found on PubMed).",
+    "Lunge and split squat: keep the front heel down and lower under control until the rear knee is just above the floor.",
+    "Bulgarian split squat: set the rear foot on a bench about knee height and keep most of the load on the front leg.",
+    "Step-up: drive through the top leg and avoid pushing off the trailing foot; lower slowly.",
+    "Leg extension: align the knee with the machine's pivot, avoid swinging, and pause briefly at the top.",
+    "Calf raise: pause briefly at the bottom stretch and at the top; avoid bouncing."
+  ]
+}

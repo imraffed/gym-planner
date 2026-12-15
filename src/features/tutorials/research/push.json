@@ -1,0 +1,916 @@
+{
+  "region": "upper-body-pushing",
+  "citations": [
+    {
+      "id": "stastny-2017-bench-press-emg-review",
+      "authors": "Stastny P, Gołaś A, Blazek D, Maszczyk A, Wilk M, Pietraszewski P, et al.",
+      "year": 2017,
+      "title": "A systematic review of surface electromyography analyses of the bench press movement task.",
+      "journal": "PLoS One",
+      "doi": "10.1371/journal.pone.0171632",
+      "pmid": "28170449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28170449/",
+      "studyType": "systematic_review",
+      "supports": "Across 14 EMG studies of the barbell bench press, pectoralis major and triceps brachii showed similar EMG amplitude, both higher than anterior deltoid; exercise intensity was the main factor changing muscle activity.",
+      "verified": true,
+      "evidenceExcerpt": "PM and TB EMG activity is more dominant and shows greater EMG amplitude than anterior deltoid during the BP.",
+      "note": "Systematic review of surface-EMG studies only (search to June 2016); EMG amplitude, not hypertrophy or strength outcomes. Authors note unresolved EMG-method limitations."
+    },
+    {
+      "id": "noteboom-2024-bench-press-shoulder-loads",
+      "authors": "Noteboom L, Belli I, Hoozemans MJM, Seth A, Veeger HEJ, Van Der Helm FCT",
+      "year": 2024,
+      "title": "Effects of bench press technique variations on musculoskeletal shoulder loads and potential injury risk.",
+      "journal": "Front Physiol",
+      "doi": "10.3389/fphys.2024.1393235",
+      "pmid": "38974522",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38974522/",
+      "studyType": "biomechanics",
+      "supports": "In a musculoskeletal-model study, grip widths under 1.5 bi-acromial widths lowered modelled acromioclavicular compression, and scapula retraction or a grip under 1.5 bi-acromial widths lowered modelled glenohumeral posterior shear and rotator cuff activity.",
+      "verified": true,
+      "evidenceExcerpt": "scapula retraction, as well as a grip width of < 1.5 BAW (p < 0.05), decreased glenohumeral posterior shear force components and rotator cuff activity",
+      "note": "n=10 experienced lifters; OpenSim model estimates, not measured joint forces and not injury outcomes ('may decrease the risk'). Open full text (PMC11224528) was also read: a light 16 kg barbell was used; lowest modelled pectoralis major activity occurred with small grips, retracted scapulae and small abduction angles; a 45-degree shoulder abduction angle INCREASED the modelled glenohumeral superior shear component versus 70 degrees (authors suggest people with subacromial pain might avoid 45 degrees abduction and 1-BAW grips). Abduction-angle result is in the full text, not the abstract."
+    },
+    {
+      "id": "saeterbakken-2021-grip-width-bench-press",
+      "authors": "Saeterbakken AH, Stien N, Pedersen H, Solstad TEJ, Cumming KT, Andersen V",
+      "year": 2021,
+      "title": "The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men.",
+      "journal": "Int J Environ Res Public Health",
+      "doi": "10.3390/ijerph18126444",
+      "pmid": "34198674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34198674/",
+      "studyType": "emg",
+      "supports": "At 6-RM loads, a wide grip showed lower triceps EMG than medium or narrow grips, biceps EMG rose with grip width, pectoralis EMG was similar across grips, and 6-RM load was lowest with a narrow grip.",
+      "verified": true,
+      "evidenceExcerpt": "wide grip displayed lower triceps brachii activation than medium and narrow ... Both groups demonstrated lower 6-RM loads using a narrow grip compared to the other grips.",
+      "note": "n=28 men (novice and resistance-trained subgroups). Acute EMG and 6-RM only. 'Similar muscle activities ... for the other muscles' includes pectoralis major."
+    },
+    {
+      "id": "larsen-2021-grip-width-bench-press-kinetics",
+      "authors": "Larsen S, Gomo O, van den Tillaar R",
+      "year": 2021,
+      "title": "A Biomechanical Analysis of Wide, Medium, and Narrow Grip Width Effects on Kinematics, Horizontal Kinetics, and Muscle Activity on the Sticking Region in Recreationally Trained Males During 1-RM Bench Pressing.",
+      "journal": "Front Sports Act Living",
+      "doi": "10.3389/fspor.2020.637066",
+      "pmid": "33554113",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33554113/",
+      "studyType": "biomechanics",
+      "supports": "In 1-RM bench pressing, wide and medium grips allowed slightly higher loads and produced greater horizontal shoulder moments than a narrow grip, while triceps (medial head) EMG was greater with medium and narrow grips.",
+      "verified": true,
+      "evidenceExcerpt": "The wide and medium grip widths produced greater horizontal shoulder moments than the narrow grip width during the sticking region.",
+      "note": "n=14 bench-press-trained males, 1-RM attempts. PubMed lists publication date 2021 Jan 22 (journal volume year 2020). Mean 1-RM 109.8, 108.9 and 103.7 kg for wide, medium, narrow."
+    },
+    {
+      "id": "mausehund-2022-bench-press-joint-moments",
+      "authors": "Mausehund L, Werkhausen A, Bartsch J, Krosshaug T",
+      "year": 2022,
+      "title": "Understanding Bench Press Biomechanics-The Necessity of Measuring Lateral Barbell Forces.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000003948",
+      "pmid": "33555823",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33555823/",
+      "studyType": "biomechanics",
+      "supports": "Narrower bench press grips produced larger elbow net joint moments and higher triceps lateral head, anterior deltoid and clavicular pectoralis EMG; wider grips produced larger shoulder net joint moments and higher abdominal-head pectoralis EMG.",
+      "verified": true,
+      "evidenceExcerpt": "A decrease in grip width induced larger elbow NJMs ... An increase in grip width elicited larger shoulder NJMs and nNJMs",
+      "note": "n=35 strength-trained adults, 6-8RM sets. Acute joint moments and EMG; the hypertrophy implications in the abstract are the authors' expectation ('may be expected'), not measured."
+    },
+    {
+      "id": "trebs-2010-chest-press-angles-emg",
+      "authors": "Trebs AA, Brandenburg JP, Pitney WA",
+      "year": 2010,
+      "title": "An electromyography analysis of 3 muscles surrounding the shoulder joint during the performance of a chest press exercise at several angles.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181ddfae7",
+      "pmid": "20512064",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20512064/",
+      "studyType": "emg",
+      "supports": "At 70% 1RM, clavicular-head pectoralis EMG was higher at 44 and 56 degrees of incline than flat, sternocostal-head EMG was highest flat, and anterior deltoid EMG was higher at every incline than flat.",
+      "verified": true,
+      "evidenceExcerpt": "Activation of the clavicular head of the pectoralis major was significantly greater at 44 degrees compared to 0 degrees (p = 0.010)",
+      "note": "n=15 men; load was 70% of the 1RM for each angle. Acute EMG amplitude only."
+    },
+    {
+      "id": "lauver-2016-bench-angle-emg",
+      "authors": "Lauver JD, Cayot TE, Scheuermann BW",
+      "year": 2016,
+      "title": "Influence of bench angle on upper extremity muscular activation during bench press exercise.",
+      "journal": "Eur J Sport Sci",
+      "doi": "10.1080/17461391.2015.1022605",
+      "pmid": "25799093",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25799093/",
+      "studyType": "emg",
+      "supports": "Upper pectoralis EMG did not differ between -15, 0, 30 and 45 degree benches over the whole concentric phase (only during 26-50% of it, favouring 30 and 45 degrees), and lower pectoralis EMG was lower at 45 degrees than at the other angles.",
+      "verified": true,
+      "evidenceExcerpt": "The sEMG of upper pectoralis displayed no difference during any of the bench conditions when examining the complete concentric contraction",
+      "note": "n=14 resistance-trained men, 65% 1RM. Decline (-15 degrees) did not give higher lower-pectoralis EMG than flat (100.4 vs 100.1 %MVIC)."
+    },
+    {
+      "id": "rodriguez-ridao-2020-bench-inclination-emg",
+      "authors": "Rodríguez-Ridao D, Antequera-Vique JA, Martín-Fuentes I, Muyor JM",
+      "year": 2020,
+      "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise.",
+      "journal": "Int J Environ Res Public Health",
+      "doi": "10.3390/ijerph17197339",
+      "pmid": "33049982",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33049982/",
+      "studyType": "emg",
+      "supports": "At 60% 1RM, upper pectoralis EMG peaked at a 30-degree incline, middle and lower pectoralis EMG were highest flat, anterior deltoid EMG was highest at 60 degrees, and triceps EMG was similar at all inclinations.",
+      "verified": true,
+      "evidenceExcerpt": "An inclination of 30° produces greater activation of the upper portion of the pectoralis major. Inclinations greater than 45° produce significantly higher activation of the anterior deltoid",
+      "note": "n=30 trained adults; 0, 15, 30, 45, 60 degrees. Acute EMG at a moderate load."
+    },
+    {
+      "id": "saeterbakken-2017-bench-press-variations",
+      "authors": "Saeterbakken AH, Mo DA, Scott S, Andersen V",
+      "year": 2017,
+      "title": "The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance.",
+      "journal": "J Hum Kinet",
+      "doi": "10.1515/hukin-2017-0047",
+      "pmid": "28713459",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28713459/",
+      "studyType": "emg",
+      "supports": "In competitive bench pressers at 6RM, pectoralis and deltoid EMG did not differ significantly between flat, incline and decline or between grip widths; incline lowered triceps EMG and 6RM load, and a narrow grip lowered 6RM load.",
+      "verified": true,
+      "evidenceExcerpt": "The 6-RM loads were 5.8-11.1% greater using a medium and wide grip compared to narrow grip width and 18.5-21.5% lower in the inclined bench position compared with flat and declined.",
+      "note": "n=12 national/international-level bench press athletes; incline/decline were done with a wide grip. Conflicts with Trebs 2010 and Rodríguez-Ridao 2020 on incline and pectoralis EMG, so the incline evidence is mixed."
+    },
+    {
+      "id": "saeterbakken-2011-chest-press-stability",
+      "authors": "Saeterbakken AH, van den Tillaar R, Fimland MS",
+      "year": 2011,
+      "title": "A comparison of muscle activity and 1-RM strength of three chest-press exercises with different stability requirements.",
+      "journal": "J Sports Sci",
+      "doi": "10.1080/02640414.2010.543916",
+      "pmid": "21225489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21225489/",
+      "studyType": "emg",
+      "supports": "At 1-RM, dumbbell chest press load was 14% lower than Smith machine and 17% lower than barbell; pectoralis and anterior deltoid EMG did not differ, triceps EMG was lower and biceps EMG higher with dumbbells.",
+      "verified": true,
+      "evidenceExcerpt": "The dumbbell load was 14% less than that for the Smith machine ... Electrical activity in the pectoralis major and anterior deltoid did not differ during the lifts.",
+      "note": "n=12 resistance-trained males, 1-RM attempts. Barbell load was about 3% higher than Smith machine."
+    },
+    {
+      "id": "coratella-2020-bench-press-variations-chest-press-machine",
+      "authors": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E",
+      "year": 2020,
+      "title": "Specific prime movers' excitation during free-weight bench press variations and chest press machine in competitive bodybuilders.",
+      "journal": "Eur J Sport Sci",
+      "doi": "10.1080/17461391.2019.1655101",
+      "pmid": "31397215",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31397215/",
+      "studyType": "emg",
+      "supports": "At 80% 1RM, sternocostal pectoralis EMG was similar between flat bench press and a chest press machine, while clavicular pectoralis, triceps long head and lateral deltoid EMG were lower on the machine; clavicular-head EMG was highest on a 45-degree incline.",
+      "verified": true,
+      "evidenceExcerpt": "The sternocostal head was similarly excited in DBP vs. BP and BP vs. CP ... BP variations vs. CP allows overall greater triceps brachii and lateral deltoid excitation",
+      "note": "n=10 competitive bodybuilders, 4 non-exhaustive reps. Anterior deltoid EMG was lowest in the decline press. One machine design only; EMG amplitude only."
+    },
+    {
+      "id": "garcia-ramos-2021-flat-vs-arched-bench-press",
+      "authors": "García-Ramos A, Pérez-Castilla A, Villar Macias FJ, Latorre-Román PÁ, Párraga JA, García-Pinillos F",
+      "year": 2021,
+      "title": "Differences in the one-repetition maximum and load-velocity profile between the flat and arched bench press in competitive powerlifters.",
+      "journal": "Sports Biomech",
+      "doi": "10.1080/14763141.2018.1544662",
+      "pmid": "30526366",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30526366/",
+      "studyType": "crossover",
+      "supports": "In competitive powerlifters, 1RM did not differ between a flat bench press (natural lumbar arch, moderate scapular retraction) and an arched bench press (pronounced arch and retraction).",
+      "verified": true,
+      "evidenceExcerpt": "the 1RM did not significantly differ between the flat (115.9 ± 17.9 kg) and arched (115.7 ± 18.4 kg) BP variants (p = 0.942",
+      "note": "n=11 male powerlifters, two sessions. Epub 2018, issue 2021. Performance only; no joint-load or injury data."
+    },
+    {
+      "id": "duffey-2007-bench-press-bar-kinematics-fatigue",
+      "authors": "Duffey MJ, Challis JH",
+      "year": 2007,
+      "title": "Fatigue effects on bar kinematics during the bench press.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/R-19885.1",
+      "pmid": "17530967",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17530967/",
+      "studyType": "biomechanics",
+      "supports": "In recreational lifters taking a 75% 1RM set to failure, lift time more than doubled from first to last repetition and the bar path shifted to stay more directly over the shoulder.",
+      "verified": true,
+      "evidenceExcerpt": "The path the bar followed also changed, with subjects keeping the bar more directly over the shoulder during the lift.",
+      "note": "n=18 recreational lifters (10 men, 8 women). Describes how bar path changes with fatigue; it does not establish an optimal bar path."
+    },
+    {
+      "id": "cogley-2005-push-up-hand-position-emg",
+      "authors": "Cogley RM, Archambault TA, Fibeger JF, Koverman MM, Youdas JW, Hollman JH",
+      "year": 2005,
+      "title": "Comparison of muscle activation using various hand positions during the push-up exercise.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/15094.1",
+      "pmid": "16095413",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16095413/",
+      "studyType": "emg",
+      "supports": "Pectoralis major and triceps brachii EMG were both greater in push-ups with a narrow hand base than with a wide base.",
+      "verified": true,
+      "evidenceExcerpt": "The EMG activity was greater in both muscle groups during push-ups performed from the narrow base hand position compared with the wide base position (p < 0.05).",
+      "note": "n=40 (11 men, 29 women), one repetition per condition. EMG amplitude only."
+    },
+    {
+      "id": "gouvali-2005-push-up-variants",
+      "authors": "Gouvali MK, Boudolos K",
+      "year": 2005,
+      "title": "Dynamic and electromyographical analysis in variants of push-up exercise.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/14733.1",
+      "pmid": "15705025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15705025/",
+      "studyType": "biomechanics",
+      "supports": "The initial hand load was 66.4% of body weight in a normal push-up and 52.9% in a knee push-up, and pectoralis and triceps EMG were lower on the knees.",
+      "verified": true,
+      "evidenceExcerpt": "The initial load relative to body weight was 66.4% at the normal position, while only 52.9% at the on-knees EV.",
+      "note": "n=8 healthy men. Hands placed further back ('posterior') raised pectoralis and lowered triceps EMG versus normal."
+    },
+    {
+      "id": "suprak-2011-push-up-body-mass-supported",
+      "authors": "Suprak DN, Dawes J, Stephenson MD",
+      "year": 2011,
+      "title": "The effect of position on the percentage of body mass supported during traditional and modified push-up variants.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181bde2cf",
+      "pmid": "20179649",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20179649/",
+      "studyType": "biomechanics",
+      "supports": "In both standard and knee push-ups the hands support a larger share of body mass in the bottom position than at the top, with a larger change between positions in the knee push-up.",
+      "verified": true,
+      "evidenceExcerpt": "In both the traditional and modified push-ups, subjects supported less weight in the up vs. the down position.",
+      "note": "n=28 highly strength-trained men, static positions on a force platform. The abstract gives no percentage values, so none are quoted here."
+    },
+    {
+      "id": "ebben-2011-push-up-variations-kinetics",
+      "authors": "Ebben WP, Wurm B, VanderZanden TL, Spadavecchia ML, Durocher JJ, Bickham CT, et al.",
+      "year": 2011,
+      "title": "Kinetic analysis of several variations of push-ups.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e31820c8587",
+      "pmid": "21873902",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21873902/",
+      "studyType": "biomechanics",
+      "supports": "Feet-elevated push-ups produced higher peak ground reaction force at the hands than regular push-ups, and hands-elevated and bent-knee push-ups produced lower force.",
+      "verified": true,
+      "evidenceExcerpt": "Push-ups with the feet elevated produced a higher GRF than all other push-up variations ... Push-ups with hands elevated and push-ups from the flexed knee position produced a lower GRF",
+      "note": "n=23 recreationally fit (14 men, 9 women); boxes of 30.48 and 60.96 cm. No sex differences found. Abstract gives no percentages."
+    },
+    {
+      "id": "calatayud-2015-bench-press-vs-push-up-strength",
+      "authors": "Calatayud J, Borreani S, Colado JC, Martin F, Tella V, Andersen LL",
+      "year": 2015,
+      "title": "Bench press and push-up at comparable levels of muscle activity results in similar strength gains.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000000589",
+      "pmid": "24983847",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24983847/",
+      "studyType": "rct",
+      "supports": "Five weeks of 6RM elastic-band-resisted push-ups produced 1RM and 6RM bench press strength gains similar to 6RM bench press training when EMG levels were matched.",
+      "verified": true,
+      "evidenceExcerpt": "Six repetition maximum bench press group and 6RM elastic band push-up group improved their 1RM and 6RM ... tests significantly with similar gains, whereas control group remains unchanged.",
+      "note": "n=30 students with advanced training experience, 3 groups, 5 weeks. The push-up was loaded with elastic bands to a 6RM, not a plain bodyweight push-up. Strength only; no muscle size measure."
+    },
+    {
+      "id": "kikuchi-2017-low-load-bench-press-vs-push-up",
+      "authors": "Kikuchi N, Nakazato K",
+      "year": 2017,
+      "title": "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain.",
+      "journal": "J Exerc Sci Fit",
+      "doi": "10.1016/j.jesf.2017.06.003",
+      "pmid": "29541130",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29541130/",
+      "studyType": "rct",
+      "supports": "Eight weeks of push-ups matched to a 40% 1RM bench press load increased pectoralis major and triceps muscle thickness and bench press 1RM, as did bench press training at 40% 1RM.",
+      "verified": true,
+      "evidenceExcerpt": "Push-up exercise with similar load to 40%1RM bench press is comparably effective for muscle hypertrophy and strength gain over an 8-week training period.",
+      "note": "n=18 young men (9 per group), twice weekly, low load. The abstract prints identical pectoralis thickness values for both groups (possible typo), so no mm values are quoted. Small sample."
+    },
+    {
+      "id": "saeterbakken-2013-shoulder-press-position-modality",
+      "authors": "Saeterbakken AH, Fimland MS",
+      "year": 2013,
+      "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e318276b873",
+      "pmid": "23096062",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+      "studyType": "emg",
+      "supports": "Standing dumbbell shoulder presses showed the highest deltoid EMG but the lowest 1-RM (about 7% below standing barbell and 10% below seated dumbbells); triceps EMG was higher with a barbell than dumbbells when standing.",
+      "verified": true,
+      "evidenceExcerpt": "the exercise with the greatest stability requirement (standing and dumbbells) demonstrated the highest neuromuscular activity of the deltoid muscles, although this was the exercise with the lowest 1-RM strength.",
+      "note": "n=15 healthy men, EMG at 80% 1-RM. Several of the listed differences were trends (p between 0.05 and 0.10). EMG amplitude only."
+    },
+    {
+      "id": "padovan-2025-front-vs-back-overhead-press-emg",
+      "authors": "Padovan R, Toninelli N, Longo S, Tornatore G, Esposito F, Cè E, et al.",
+      "year": 2025,
+      "title": "High-Density Surface Electromyography Excitation in Front vs. Back Overhead Press Prime Movers.",
+      "journal": "J Hum Kinet",
+      "doi": "10.5114/jhk/205466",
+      "pmid": "42713087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42713087/",
+      "studyType": "emg",
+      "supports": "With an 8-RM load, the front barbell overhead press showed higher anterior deltoid and pectoralis major EMG, and the behind-the-neck press showed higher posterior deltoid, upper trapezius and triceps EMG in the lowering phase.",
+      "verified": true,
+      "evidenceExcerpt": "The front- and back-OHP appeared to provide different overall excitation in the prime movers.",
+      "note": "n=14 resistance-trained men; non-fatiguing set. PubMed date 2025 Dec 10 (eCollection 2026). EMG only: no kinematic, joint-load or injury data, so it says nothing about the safety of either version."
+    },
+    {
+      "id": "coratella-2020-lateral-raise-variations-emg",
+      "authors": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E",
+      "year": 2020,
+      "title": "An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders.",
+      "journal": "Int J Environ Res Public Health",
+      "doi": "10.3390/ijerph17176015",
+      "pmid": "32824894",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32824894/",
+      "studyType": "emg",
+      "supports": "Medial deltoid EMG was greater in the lateral raise with neutral humeral rotation than with external rotation, a bent elbow or a front raise; internal rotation raised posterior deltoid and upper trapezius EMG; the front raise mainly raised anterior deltoid and pectoralis EMG.",
+      "verified": true,
+      "evidenceExcerpt": "Medial deltoid showed greater sEMG RMS in LR-neutral than LR-external ... When humerus rotates internally, greater activation of posterior deltoid, triceps brachii, and upper trapezius occurs.",
+      "note": "n=10 competitive bodybuilders. The abstract's results sentence (neutral > external for medial deltoid) and its summary sentence ('external rotation increases the activation of anterior and medial deltoid') are not fully consistent; the results sentence is used here. EMG only."
+    },
+    {
+      "id": "escamilla-2009-shoulder-rehab-exercises",
+      "authors": "Escamilla RF, Yamashiro K, Paulos L, Andrews JR",
+      "year": 2009,
+      "title": "Shoulder muscle activity and function in common shoulder rehabilitation exercises.",
+      "journal": "Sports Med",
+      "doi": "10.2165/00007256-200939080-00004",
+      "pmid": "19769415",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19769415/",
+      "studyType": "narrative_review",
+      "supports": "Raising the arm in the scapular plane with internal rotation ('empty can') involves more scapular internal rotation and anterior tilt, which reduce subacromial space, than with external rotation ('full can'), with similar supraspinatus activity.",
+      "verified": true,
+      "evidenceExcerpt": "Supraspinatus activity is similar between 'empty can' and 'full can' exercises, although the 'full can' results in less risk of subacromial impingement.",
+      "note": "Narrative review of rehabilitation exercises (light loads, scapular-plane raises), not gym lateral raises; applying it to thumbs-down lateral raises is an extrapolation. Also states scapular retraction (vs protraction) increases subacromial space width during elevation."
+    },
+    {
+      "id": "kolber-2014-impingement-weight-training",
+      "authors": "Kolber MJ, Cheatham SW, Salamh PA, Hanney WJ",
+      "year": 2014,
+      "title": "Characteristics of shoulder impingement in the recreational weight-training population.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000000250",
+      "pmid": "24077379",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24077379/",
+      "studyType": "cohort",
+      "supports": "In recreational weight trainers, clinical signs of subacromial impingement were associated with performing lateral raises and upright rows above 90 degrees, and inversely associated with external rotator strengthening.",
+      "verified": true,
+      "evidenceExcerpt": "A significant association existed between clinical characteristics of SIS (p ≤ 0.004) and both lateral deltoid raises and upright rows above 90°.",
+      "note": "Cross-sectional case-control design (46 weight trainers, 31 controls, all men) using questionnaire plus two clinical tests; nearest enum is 'cohort'. Association only, cannot show that raising above 90 degrees causes impingement."
+    },
+    {
+      "id": "kolber-2010-shoulder-injuries-resistance-training",
+      "authors": "Kolber MJ, Beekhuizen KS, Cheng MS, Hellman MA",
+      "year": 2010,
+      "title": "Shoulder injuries attributed to resistance training: a brief review.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181dc4330",
+      "pmid": "20508476",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20508476/",
+      "studyType": "narrative_review",
+      "supports": "Up to 36% of documented resistance-training injuries and disorders occur at the shoulder, and most available research is retrospective, with little evidence identifying variables that predict injury.",
+      "verified": true,
+      "evidenceExcerpt": "up to 36% of documented RT-related injuries and disorders occur at the shoulder complex ... A paucity of research was available to identify predictive variables leading to injury",
+      "note": "Brief literature review; mostly surveys and descriptive reports. Names 'improper attention to exercise technique' as an extrinsic risk factor but the abstract does not single out specific exercises."
+    },
+    {
+      "id": "maeo-2023-triceps-overhead-vs-neutral",
+      "authors": "Maeo S, Wu Y, Huang M, Sakurai H, Kusagawa Y, Sugiyama T, et al.",
+      "year": 2023,
+      "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position.",
+      "journal": "Eur J Sport Sci",
+      "doi": "10.1080/17461391.2022.2100279",
+      "pmid": "35819335",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+      "studyType": "rct",
+      "supports": "After 12 weeks of cable elbow extensions, MRI-measured triceps muscle volume increased more in the arm trained overhead than the arm trained at the side (long head +28.5% vs +19.6%; whole triceps +19.9% vs +13.9%), despite lower absolute loads overhead.",
+      "verified": true,
+      "evidenceExcerpt": "Changes in muscle volume in Overhead-Arm compared to Neutral-Arm were 1.5-fold greater for the TBLong (+28.5% vs. +19.6% ... and 1.4-fold greater for the Whole-TB (+19.9% vs. +13.9%",
+      "note": "n=21 adults; within-subject design (one arm per condition), so nearest enum is 'rct'. Cable extensions through 90-0 degrees of elbow flexion only; does not test skull crushers, dumbbell overhead extensions or rope/bar pushdown technique. Epub 2022, issue 2023."
+    },
+    {
+      "id": "alves-2018-triceps-shoulder-position-emg",
+      "authors": "Alves D, Matta T, Oliveira L",
+      "year": 2018,
+      "title": "Effect of shoulder position on triceps brachii heads activity in dumbbell elbow extension exercises.",
+      "journal": "J Sports Med Phys Fitness",
+      "doi": "10.23736/S0022-4707.17.06849-9",
+      "pmid": "28677940",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28677940/",
+      "studyType": "emg",
+      "supports": "Overhead and lying dumbbell elbow extensions showed similar triceps long and lateral head EMG patterns, with higher concentric activity in the initial and middle parts of the elbow range than the final part.",
+      "verified": true,
+      "evidenceExcerpt": "Since both exercises presented similar activation patterns, the prescription of OD and LD on the same training routine should be avoided.",
+      "note": "n=21 resistance-trained men; only 1-2 repetitions at a light load (40% of an isometric maximum). EMG pattern only."
+    },
+    {
+      "id": "mckenzie-2022-bench-bar-ring-dips",
+      "authors": "McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk W",
+      "year": 2022,
+      "title": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+      "journal": "Int J Environ Res Public Health",
+      "doi": "10.3390/ijerph192013211",
+      "pmid": "36293792",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36293792/",
+      "studyType": "biomechanics",
+      "supports": "Bench dips required a greater shoulder extension range than bar or ring dips, and peak triceps EMG was lower on the bench (0.83 mV) than on bars (1.04 mV) or rings (1.05 mV).",
+      "verified": true,
+      "evidenceExcerpt": "The bench dip predominantly targets the triceps brachii but requires greater shoulder extension range.",
+      "note": "n=13 experienced males, 4 bodyweight repetitions each; 3D motion capture plus surface EMG. Kinematics and EMG only: no joint loads or injury outcomes, though authors flag relevance for people with shoulder pain history."
+    },
+    {
+      "id": "solstad-2020-bench-press-vs-dumbbell-flyes",
+      "authors": "Solstad TE, Andersen V, Shaw M, Hoel EM, Vonheim A, Saeterbakken AH",
+      "year": 2020,
+      "title": "A Comparison of Muscle Activation between Barbell Bench Press and Dumbbell Flyes in Resistance-Trained Males.",
+      "journal": "J Sports Sci Med",
+      "doi": null,
+      "pmid": "33239937",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33239937/",
+      "studyType": "emg",
+      "supports": "At 6-RM loads, the barbell bench press showed higher pectoralis major, anterior deltoid and triceps EMG than dumbbell flyes, while flyes showed higher biceps EMG.",
+      "verified": true,
+      "evidenceExcerpt": "higher muscle activation in the whole movement and the majority of the lifting phases for pectoralis major, deltoids anterior, and triceps brachii for the BBP compared to the DF",
+      "note": "n=17 resistance-trained men. No DOI shown on PubMed (PMCID PMC7675616). EMG amplitude only; dumbbell flyes only (no cable fly or pec deck)."
+    },
+    {
+      "id": "welsch-2005-bench-press-dumbbell-fly-emg",
+      "authors": "Welsch EA, Bird M, Mayhew JL",
+      "year": 2005,
+      "title": "Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/14513.1",
+      "pmid": "15903389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+      "studyType": "emg",
+      "supports": "At 6RM loads, pectoralis major and anterior deltoid EMG amplitude did not differ between barbell bench press, dumbbell bench press and dumbbell fly, but the fly had a shorter relative time of activation.",
+      "verified": true,
+      "evidenceExcerpt": "Motor unit activation of both muscles was not significantly different during all 3 lifts. However, dumbbell flys had significantly less relative time of activation",
+      "note": "n=12 college-age men and women of mixed experience; concentric phase only. Differs from Solstad 2020 on fly vs press amplitude, so that comparison is mixed."
+    },
+    {
+      "id": "green-2007-grip-width-bench-press-injury",
+      "authors": "Green CM, Comfort P",
+      "year": 2007,
+      "title": "The Affect of Grip Width on Bench Press Performance and Risk of Injury",
+      "journal": "Strength and Conditioning Journal",
+      "doi": "10.1519/00126548-200710000-00001",
+      "pmid": null,
+      "url": "https://doi.org/10.1519/00126548-200710000-00001",
+      "studyType": "narrative_review",
+      "supports": "NOT VERIFIED. Lead claim: grips wider than 1.5 biacromial widths may increase shoulder injury risk and narrowing to 1.5 or less has little effect on recruitment or 1RM.",
+      "verified": false,
+      "evidenceExcerpt": "",
+      "note": "UNVERIFIED: not indexed in PubMed; the publisher landing page returned HTTP 402, so the abstract was not read at source. Title/authors/journal/year/DOI were confirmed only through the Crossref API. Do not cite to users; Noteboom 2024 is the verified source for grip-width shoulder loading."
+    },
+    {
+      "id": "mckean-2015-overhead-press-front-vs-behind",
+      "authors": "McKean MR, Burkett BJ",
+      "year": 2015,
+      "title": "Overhead shoulder press – In-front of the head or behind the head?",
+      "journal": "Journal of Sport and Health Science",
+      "doi": "10.1016/j.jshs.2013.11.007",
+      "pmid": null,
+      "url": "https://doi.org/10.1016/j.jshs.2013.11.007",
+      "studyType": "biomechanics",
+      "supports": "NOT VERIFIED. Lead claim: with adequate shoulder range of motion and trunk stability, seated overhead pressing in front of or behind the head stayed within passive shoulder range except external rotation in males behind the head.",
+      "verified": false,
+      "evidenceExcerpt": "",
+      "note": "UNVERIFIED: not found in PubMed; the DOI landing page (ScienceDirect) returned HTTP 403. Title/authors/journal/DOI confirmed through Crossref (issue date 2015-09; vol 4, pp 250-257) and an abstract was seen only through third-party indexes, which does not meet the brief's verification rule. Do not cite to users until read at source."
+    }
+  ],
+  "claims": [
+    {
+      "exercises": [
+        "barbell-bench-press",
+        "dumbbell-bench-press",
+        "machine-chest-press"
+      ],
+      "kind": "muscles",
+      "statement": "The bench press mainly works the chest (pectoralis major) and triceps, with the front of the shoulder (anterior deltoid) assisting: in a systematic review of EMG studies, chest and triceps activity were similar and both higher than front-deltoid activity.",
+      "citationIds": [
+        "stastny-2017-bench-press-emg-review"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-bench-press"
+      ],
+      "kind": "setup",
+      "statement": "A grip no wider than about 1.5 times shoulder (bi-acromial) width is a reasonable default: in a musculoskeletal-model study it lowered estimated compression at the acromioclavicular joint and posterior shear at the shoulder compared with a very wide grip. This is modelled joint loading, not a measured injury rate.",
+      "citationIds": [
+        "noteboom-2024-bench-press-shoulder-loads"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-bench-press"
+      ],
+      "kind": "cue",
+      "statement": "Squeeze your shoulder blades together and keep them there while you press: in a modelling study, retracted shoulder blades lowered estimated shoulder joint forces and rotator cuff demand compared with a neutral position.",
+      "citationIds": [
+        "noteboom-2024-bench-press-shoulder-loads"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-bench-press",
+        "close-grip-bench-press"
+      ],
+      "kind": "muscles",
+      "statement": "Grip width shifts the work slightly rather than changing which muscles work: narrower grips raise elbow-extension demand and triceps activity, wider grips raise shoulder demand, and chest activity is broadly similar across widths.",
+      "citationIds": [
+        "mausehund-2022-bench-press-joint-moments",
+        "saeterbakken-2021-grip-width-bench-press",
+        "larsen-2021-grip-width-bench-press-kinetics"
+      ]
+    },
+    {
+      "exercises": [
+        "close-grip-bench-press"
+      ],
+      "kind": "setup",
+      "statement": "Expect to lift less with a close grip: 6-rep-max and 1-rep-max loads were lower with a narrow grip than with medium or wide grips.",
+      "citationIds": [
+        "saeterbakken-2021-grip-width-bench-press",
+        "saeterbakken-2017-bench-press-variations",
+        "larsen-2021-grip-width-bench-press-kinetics"
+      ]
+    },
+    {
+      "exercises": [
+        "incline-barbell-bench-press",
+        "incline-dumbbell-bench-press"
+      ],
+      "kind": "muscles",
+      "statement": "An incline of roughly 30 to 45 degrees tends to shift activity toward the upper (clavicular) chest and the front deltoid and away from the mid and lower chest, although not every study found a difference in upper-chest activity.",
+      "citationIds": [
+        "trebs-2010-chest-press-angles-emg",
+        "rodriguez-ridao-2020-bench-inclination-emg",
+        "lauver-2016-bench-angle-emg",
+        "saeterbakken-2017-bench-press-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "incline-barbell-bench-press",
+        "incline-dumbbell-bench-press"
+      ],
+      "kind": "setup",
+      "statement": "Keep the incline moderate: at steeper angles (above about 45 degrees) front-deltoid activity rose and chest activity fell, making it more of a shoulder press.",
+      "citationIds": [
+        "rodriguez-ridao-2020-bench-inclination-emg",
+        "trebs-2010-chest-press-angles-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "incline-barbell-bench-press"
+      ],
+      "kind": "setup",
+      "statement": "Expect to use less weight on an incline than on a flat bench; competitive bench pressers lifted about 18 to 22% less for 6 reps on an incline.",
+      "citationIds": [
+        "saeterbakken-2017-bench-press-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "decline-barbell-bench-press"
+      ],
+      "kind": "muscles",
+      "statement": "A decline bench works the mid and lower chest about as much as a flat bench, with less front-deltoid activity in one study; studies did not find clearly higher lower-chest activity than flat pressing.",
+      "citationIds": [
+        "lauver-2016-bench-angle-emg",
+        "coratella-2020-bench-press-variations-chest-press-machine",
+        "saeterbakken-2017-bench-press-variations"
+      ]
+    },
+    {
+      "exercises": [
+        "dumbbell-bench-press"
+      ],
+      "kind": "muscles",
+      "statement": "Dumbbell pressing gives similar chest and front-deltoid activity to barbell pressing with lower triceps activity, and you will handle less total weight (about 17% less than a barbell at 1-rep max in one study).",
+      "citationIds": [
+        "saeterbakken-2011-chest-press-stability",
+        "welsch-2005-bench-press-dumbbell-fly-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "machine-chest-press"
+      ],
+      "kind": "muscles",
+      "statement": "A chest press machine produced mid-chest (sternocostal) activity similar to a flat barbell bench press, with lower triceps, upper-chest and side-deltoid activity in one study of bodybuilders.",
+      "citationIds": [
+        "coratella-2020-bench-press-variations-chest-press-machine"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-bench-press"
+      ],
+      "kind": "mistake",
+      "statement": "Letting the bar path drift as you tire: bar path and speed change measurably across a set taken to failure, so newer lifters may do better practising a consistent bar path than chasing failure.",
+      "citationIds": [
+        "duffey-2007-bench-press-bar-kinematics-fatigue"
+      ]
+    },
+    {
+      "exercises": [
+        "push-up",
+        "knee-push-up"
+      ],
+      "kind": "setup",
+      "statement": "A standard push-up loads the hands with roughly two-thirds of body weight and a knee push-up with roughly half, and the load is higher at the bottom than at the top.",
+      "citationIds": [
+        "gouvali-2005-push-up-variants",
+        "suprak-2011-push-up-body-mass-supported"
+      ]
+    },
+    {
+      "exercises": [
+        "push-up",
+        "incline-push-up",
+        "decline-push-up",
+        "knee-push-up"
+      ],
+      "kind": "setup",
+      "statement": "To make push-ups easier, raise the hands or drop to the knees; to make them harder, raise the feet. Force through the hands was lowest with hands elevated or knees down and highest with feet elevated.",
+      "citationIds": [
+        "ebben-2011-push-up-variations-kinetics"
+      ]
+    },
+    {
+      "exercises": [
+        "push-up",
+        "close-grip-push-up"
+      ],
+      "kind": "muscles",
+      "statement": "Bringing the hands closer together increases both chest and triceps activity compared with a wide hand position.",
+      "citationIds": [
+        "cogley-2005-push-up-hand-position-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "push-up"
+      ],
+      "kind": "muscles",
+      "statement": "Push-ups can build the chest and triceps much like the bench press when the load is comparable: load-matched push-ups gave similar gains in muscle thickness (low loads, 8 weeks) and band-resisted push-ups gave similar strength gains (5 weeks) in small trials.",
+      "citationIds": [
+        "kikuchi-2017-low-load-bench-press-vs-push-up",
+        "calatayud-2015-bench-press-vs-push-up-strength"
+      ]
+    },
+    {
+      "exercises": [
+        "dumbbell-chest-fly",
+        "barbell-bench-press"
+      ],
+      "kind": "muscles",
+      "statement": "Dumbbell flyes work the chest and front deltoid with less triceps involvement than pressing, and in one study chest activity was lower in flyes than in the barbell bench press (another found no difference), so flyes suit an accessory role.",
+      "citationIds": [
+        "solstad-2020-bench-press-vs-dumbbell-flyes",
+        "welsch-2005-bench-press-dumbbell-fly-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "overhead-press",
+        "dumbbell-shoulder-press",
+        "seated-dumbbell-shoulder-press",
+        "seated-barbell-overhead-press"
+      ],
+      "kind": "muscles",
+      "statement": "Standing and dumbbell versions of the shoulder press raise deltoid activity but reduce the weight you can lift; standing dumbbell pressing showed the highest deltoid activity and the lowest 1-rep max.",
+      "citationIds": [
+        "saeterbakken-2013-shoulder-press-position-modality"
+      ]
+    },
+    {
+      "exercises": [
+        "overhead-press",
+        "behind-the-neck-press"
+      ],
+      "kind": "muscles",
+      "statement": "Pressing a barbell in front of the head emphasises the front deltoid and upper chest; pressing behind the neck shifts some activity to the rear deltoid, upper trapezius and triceps.",
+      "citationIds": [
+        "padovan-2025-front-vs-back-overhead-press-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "lateral-raise"
+      ],
+      "kind": "cue",
+      "statement": "Raise with a neutral arm (thumbs roughly level, not tipped down): side-deltoid activity was highest with neutral rotation, while turning the thumbs down shifted activity to the rear deltoid and upper trapezius.",
+      "citationIds": [
+        "coratella-2020-lateral-raise-variations-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "lateral-raise",
+        "front-raise"
+      ],
+      "kind": "muscles",
+      "statement": "A front raise mainly works the front deltoid and upper chest, not the side deltoid; bending the elbow in a lateral raise lowered side-deltoid activity.",
+      "citationIds": [
+        "coratella-2020-lateral-raise-variations-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "lateral-raise"
+      ],
+      "kind": "cue",
+      "statement": "Stopping at about shoulder height is a reasonable default: among recreational lifters, raising above 90 degrees in lateral raises and upright rows was associated with clinical signs of shoulder impingement. This is an association from a cross-sectional study, not proof of cause.",
+      "citationIds": [
+        "kolber-2014-impingement-weight-training"
+      ]
+    },
+    {
+      "exercises": [
+        "lateral-raise"
+      ],
+      "kind": "cue",
+      "statement": "If thumbs-down raising bothers your shoulder, raise slightly in front of the body with thumbs up: in rehabilitation research the thumbs-up ('full can') position works the supraspinatus similarly with a scapular position that leaves more subacromial space.",
+      "citationIds": [
+        "escamilla-2009-shoulder-rehab-exercises"
+      ]
+    },
+    {
+      "exercises": [
+        "overhead-triceps-extension",
+        "triceps-pushdown"
+      ],
+      "kind": "muscles",
+      "statement": "For triceps growth, include an overhead extension: 12 weeks of cable extensions with the arm overhead increased triceps muscle volume about 1.4 times more than the same exercise with the arm at the side, most clearly in the long head.",
+      "citationIds": [
+        "maeo-2023-triceps-overhead-vs-neutral"
+      ]
+    },
+    {
+      "exercises": [
+        "overhead-triceps-extension",
+        "skull-crusher"
+      ],
+      "kind": "muscles",
+      "statement": "Overhead and lying dumbbell triceps extensions showed similar activation patterns of the long and lateral heads, so they can be treated as alternatives.",
+      "citationIds": [
+        "alves-2018-triceps-shoulder-position-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "bench-dip",
+        "dips"
+      ],
+      "kind": "setup",
+      "statement": "Bench dips take the shoulder into more extension than bar dips and produced lower peak triceps activity; if the bottom of a bench dip feels uncomfortable at the front of the shoulder, limit the depth or use bar dips.",
+      "citationIds": [
+        "mckenzie-2022-bench-bar-ring-dips"
+      ]
+    },
+    {
+      "exercises": [
+        "dips",
+        "ring-dip",
+        "bench-dip"
+      ],
+      "kind": "setup",
+      "statement": "Progress dips from bench to bars to rings: bar dips showed higher peak muscle activity than bench dips, and ring dips were similar to bar dips with a few muscles higher still.",
+      "citationIds": [
+        "mckenzie-2022-bench-bar-ring-dips"
+      ]
+    },
+    {
+      "exercises": [
+        "barbell-bench-press",
+        "overhead-press",
+        "lateral-raise",
+        "dips"
+      ],
+      "kind": "setup",
+      "statement": "The shoulder is one of the most commonly reported injury sites in resistance training (up to 36% of documented injuries), but research identifying which techniques predict injury is sparse, so treat pain as a reason to adjust grip, range or exercise choice.",
+      "citationIds": [
+        "kolber-2010-shoulder-injuries-resistance-training"
+      ]
+    }
+  ],
+  "unsupportedClaims": [
+    {
+      "claim": "Tucking the elbows to about 45 degrees is the safe bench press position and flaring them injures the shoulder.",
+      "whatEvidenceSays": "No verified study with injury outcomes was found. The one modelling study that varied shoulder abduction (45, 70, 90 degrees) reported, in its full text, a larger estimated superior shear force at the shoulder with 45 degrees than with 70 degrees and suggested people with subacromial pain might avoid the 45-degree position. Its clear load reductions came from grip width under 1.5 bi-acromial widths and scapular retraction, not from elbow tuck.",
+      "citationIds": [
+        "noteboom-2024-bench-press-shoulder-loads"
+      ]
+    },
+    {
+      "claim": "A wide bench press grip is dangerous / causes shoulder injury.",
+      "whatEvidenceSays": "Modelled joint loads (acromioclavicular compression, glenohumeral posterior shear) were higher at 2 than at 1.5 or fewer bi-acromial widths, and wide grips raise shoulder joint moments, but no verified study measured injury incidence by grip width. Wording should be 'may reduce shoulder loading', not 'prevents injury'.",
+      "citationIds": [
+        "noteboom-2024-bench-press-shoulder-loads",
+        "mausehund-2022-bench-press-joint-moments",
+        "kolber-2010-shoulder-injuries-resistance-training"
+      ]
+    },
+    {
+      "claim": "A big arch lets you bench more weight.",
+      "whatEvidenceSays": "In competitive powerlifters 1RM did not differ between a flat technique (natural arch, moderate retraction) and a pronounced arch with strong retraction.",
+      "citationIds": [
+        "garcia-ramos-2021-flat-vs-arched-bench-press"
+      ]
+    },
+    {
+      "claim": "Incline pressing is required to build the upper chest / decline pressing targets the lower chest.",
+      "whatEvidenceSays": "EMG findings are mixed: two studies found higher clavicular-head activity at about 30 to 45 degrees, one found no whole-repetition difference, and one in competitive lifters found no pectoralis difference between incline, flat and decline. Decline did not exceed flat for lower-chest EMG. None of these measured muscle growth.",
+      "citationIds": [
+        "trebs-2010-chest-press-angles-emg",
+        "rodriguez-ridao-2020-bench-inclination-emg",
+        "lauver-2016-bench-angle-emg",
+        "saeterbakken-2017-bench-press-variations"
+      ]
+    },
+    {
+      "claim": "Wide push-ups target the chest and narrow push-ups only target the triceps.",
+      "whatEvidenceSays": "Both chest and triceps EMG were higher with a narrow hand base than with a wide base.",
+      "citationIds": [
+        "cogley-2005-push-up-hand-position-emg"
+      ]
+    },
+    {
+      "claim": "Push-ups cannot build muscle or strength like the bench press.",
+      "whatEvidenceSays": "When load was matched, small trials found similar muscle-thickness gains (40% 1RM-equivalent, 8 weeks) and similar strength gains (band-loaded 6RM push-ups, 5 weeks). Evidence is limited to short, small studies and loaded or load-matched push-ups.",
+      "citationIds": [
+        "kikuchi-2017-low-load-bench-press-vs-push-up",
+        "calatayud-2015-bench-press-vs-push-up-strength"
+      ]
+    },
+    {
+      "claim": "Behind-the-neck pressing always injures the shoulders (or, conversely, is proven safe).",
+      "whatEvidenceSays": "No verified study with injury outcomes was found. The verified evidence is EMG only and shows a different muscle emphasis between front and behind-the-neck pressing. A kinematic study (McKean and Burkett) could not be read at source and is recorded as unverified, so neither a blanket warning nor a safety claim should be shown.",
+      "citationIds": [
+        "padovan-2025-front-vs-back-overhead-press-emg",
+        "kolber-2010-shoulder-injuries-resistance-training"
+      ]
+    },
+    {
+      "claim": "Lateral raises or upright rows above shoulder height cause impingement.",
+      "whatEvidenceSays": "A cross-sectional study found an association between raising above 90 degrees and clinical impingement signs in recreational lifters; it cannot show causation, and rehabilitation literature on thumbs-down versus thumbs-up raising concerns subacromial space and scapular position, not injury rates in lifters.",
+      "citationIds": [
+        "kolber-2014-impingement-weight-training",
+        "escamilla-2009-shoulder-rehab-exercises"
+      ]
+    },
+    {
+      "claim": "Free weights always activate more muscle than machines / dumbbells activate the chest more than a barbell.",
+      "whatEvidenceSays": "Chest and front-deltoid EMG did not differ between Smith machine, barbell and dumbbell chest presses at 1-RM; differences were in triceps (lower with dumbbells) and biceps (higher with dumbbells). A chest press machine matched flat bench for mid-chest EMG.",
+      "citationIds": [
+        "saeterbakken-2011-chest-press-stability",
+        "coratella-2020-bench-press-variations-chest-press-machine"
+      ]
+    },
+    {
+      "claim": "Deep dips are bad for the shoulders.",
+      "whatEvidenceSays": "Only kinematic and EMG data were found: bench dips need more shoulder extension range than bar or ring dips. No verified study linked dip depth to injury.",
+      "citationIds": [
+        "mckenzie-2022-bench-bar-ring-dips"
+      ]
+    },
+    {
+      "claim": "Pushdowns with a rope versus a bar, or skull crushers, target specific triceps heads.",
+      "whatEvidenceSays": "No verified evidence on attachment or grip effects on triceps heads was found. The only verified hypertrophy comparison is arm overhead versus arm at the side with a cable (overhead grew more in all heads), and overhead versus lying dumbbell extensions showed similar EMG patterns.",
+      "citationIds": [
+        "maeo-2023-triceps-overhead-vs-neutral",
+        "alves-2018-triceps-shoulder-position-emg"
+      ]
+    }
+  ],
+  "conventionCues": [
+    "Bench press: plant the feet and use leg drive (no direct evidence found for or against).",
+    "Bench press: tuck the elbows to roughly 45 to 70 degrees from the torso (no injury-outcome evidence; modelling evidence does not clearly favour 45 degrees).",
+    "Bench press: lower the bar to the lower chest / nipple line and press back toward the shoulders (bar-path studies describe changes with fatigue, not an optimal path).",
+    "Bench press: keep wrists stacked over elbows and grip the bar hard; keep glutes on the bench.",
+    "Bench press: use a slight arch with the chest up (arched and flat techniques gave the same 1RM in powerlifters; no injury data).",
+    "Dumbbell bench press: lower the dumbbells until the upper arms are about level with the torso; neutral or angled grip if more comfortable.",
+    "Machine chest press: set the seat so the handles are at mid-chest height and keep the shoulder blades against the pad.",
+    "Push-up: keep a straight line from head to heels, brace the trunk and do not let the hips sag.",
+    "Push-up: keep elbows at roughly 45 degrees to the body rather than flared straight out.",
+    "Chest fly (dumbbell, cable, pec deck): keep a soft bend in the elbows and stop the stretch where the shoulders stay comfortable; no direct evidence found for cable fly or pec deck technique.",
+    "Overhead press: squeeze the glutes and brace the trunk to avoid leaning back; move the head 'through' once the bar passes the forehead.",
+    "Overhead press: start with forearms vertical and the bar or dumbbells at about collarbone height.",
+    "Machine shoulder press: adjust the seat so the handles start at about shoulder height.",
+    "Lateral raise: lead with the elbows, keep a slight elbow bend, avoid swinging the torso, and lower under control.",
+    "Lateral raise: raise slightly in front of the body (scapular plane) rather than straight out to the side (extrapolated from rehabilitation literature, not tested in loaded lateral raises).",
+    "Dips: lean forward to emphasise the chest, stay upright to emphasise the triceps (not tested in the verified dip study).",
+    "Dips: lower until the upper arms are about parallel to the floor and keep the shoulders down away from the ears.",
+    "Triceps pushdown: pin the elbows to the sides and move only the forearms; rope versus bar is personal preference.",
+    "Overhead triceps extension and skull crusher: keep the upper arms still and elbows pointing forward/up rather than flaring.",
+    "Close-grip bench press: hands about shoulder width (not touching), elbows closer to the torso."
+  ]
+}

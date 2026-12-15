@@ -1,0 +1,14 @@
+{
+  "detections": [
+    null,
+    "treadmill",
+    42,
+    ["treadmill"],
+    {},
+    { "type_id": "unmapped", "name": "   " },
+    { "type_id": 7, "name": null, "count": 1, "confidence": 0.9 },
+    { "type_id": "treadmill" },
+    { "name": "  Thing   with   no  type  ", "why": 12 }
+  ],
+  "notes": ["  ", 5, null, "A real note."]
+}

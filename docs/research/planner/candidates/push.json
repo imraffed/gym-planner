@@ -1,0 +1,2380 @@
+{
+ "citations": [
+  {
+   "id": "kikuchi-2017-pushup-bench-press",
+   "pmid": "29541130",
+   "doi": "10.1016/j.jesf.2017.06.003",
+   "authors": "Kikuchi N, Nakazato K",
+   "year": 2017,
+   "title": "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain.",
+   "journal": "J Exerc Sci Fit",
+   "studyType": "rct",
+   "supports": "In an 8-week randomized trial, push-ups adjusted to the same load as a 40% 1RM bench press produced comparable pectoralis major and triceps thickness gains and bench press strength gains.",
+   "quote": "Push-up exercise with similar load to 40%1RM bench press is comparably effective for muscle hypertrophy and strength gain over an 8-week training period."
+  },
+  {
+   "id": "calatayud-2015-pushup-bench-press",
+   "pmid": "24983847",
+   "doi": "10.1519/JSC.0000000000000589",
+   "authors": "Calatayud J, Borreani S, Colado JC, Martin F, Tella V, Andersen LL",
+   "year": 2015,
+   "title": "Bench press and push-up at comparable levels of muscle activity results in similar strength gains.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Elastic-band-resisted push-ups at a 6RM load showed EMG comparable to the 6RM bench press and produced similar strength gains over 5 weeks in trained students.",
+   "quote": "Six repetition maximum bench press group and 6RM elastic band push-up group improved their 1RM and 6RM (Δ ranging from 13.65 to 22.21) tests significantly with similar gains, whereas control group remains unchanged."
+  },
+  {
+   "id": "calatayud-2014-push-exercises-emg",
+   "pmid": "25419894",
+   "doi": "10.3810/psm.2014.11.2097",
+   "authors": "Calatayud J, Borreani S, Colado JC, Martin F, Rogers ME",
+   "year": 2014,
+   "title": "Muscle activity levels in upper-body push exercises with different loads and stability conditions.",
+   "journal": "Phys Sportsmed",
+   "studyType": "emg",
+   "supports": "EMG: push-ups with added elastic resistance activated the pressing prime movers to a similar degree as the bench press at high loads.",
+   "quote": "Elastic-resisted push-ups induce similar EMG stimulus in the prime movers as the bench press at high loads while also providing a greater core challenge."
+  },
+  {
+   "id": "kotarsky-2018-calisthenic-pushup",
+   "pmid": "29466268",
+   "doi": "10.1519/JSC.0000000000002345",
+   "authors": "Kotarsky CJ, Christensen BK, Miller JS, Hackney KJ",
+   "year": 2018,
+   "title": "Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Four weeks of progressive push-up variations increased bench press 1RM, as did bench press training, in moderately trained men; muscle thickness did not change measurably in either group over that short period.",
+   "quote": "Results revealed significant increases in 1RM (p < 0.001) and PUP (p < 0.001) for both groups after training."
+  },
+  {
+   "id": "schwanbeck-2020-free-weights-machines",
+   "pmid": "32358310",
+   "doi": "10.1519/JSC.0000000000003349",
+   "authors": "Schwanbeck SR, Cornish SM, Barss T, Chilibeck PD",
+   "year": 2020,
+   "title": "Effects of Training With Free Weights Versus Machines on Muscle Mass, Strength, Free Testosterone, and Free Cortisol Levels.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Eight weeks of training with free weights or with machines produced similar increases in muscle thickness and strength.",
+   "quote": "Training sessions with free weights induced greater increases in free testosterone in men; however, training with free weights or machines resulted in similar increases in muscle mass and strength."
+  },
+  {
+   "id": "haugen-2023-free-weight-machine",
+   "pmid": "37582807",
+   "doi": "10.1186/s13102-023-00713-4",
+   "authors": "Haugen ME, Vårvik FT, Larsen S, Haugen AS, van den Tillaar R, Bjørnsen T",
+   "year": 2023,
+   "title": "Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis.",
+   "journal": "BMC Sports Sci Med Rehabil",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis of trials found no difference in hypertrophy or directly compared strength between free-weight and machine training; strength gains were specific to the modality trained.",
+   "quote": "No differences were detected in the direct comparison of strength, jump performance and muscle hypertrophy. Current body of evidence indicates that strength changes are specific to the training modality"
+  },
+  {
+   "id": "hernandez-belmonte-2023-free-weight-machine",
+   "pmid": "37535335",
+   "doi": "10.1249/MSS.0000000000003271",
+   "authors": "Hernández-Belmonte A, Martínez-Cava A, Buendía-Romero Á, Franco-López F, Pallarés JG",
+   "year": 2023,
+   "title": "Free-Weight and Machine-Based Training Are Equally Effective on Strength and Hypertrophy: Challenging a Traditional Myth.",
+   "journal": "Med Sci Sports Exerc",
+   "studyType": "rct",
+   "supports": "In resistance-trained men, 8 weeks of barbell or machine versions of the squat, bench press, prone bench pull and shoulder press gave similar strength gains and similar pectoralis major cross-sectional area gains.",
+   "quote": "Free-weight and machine-based modalities are similarly effective to promote strength and hypertrophy without increasing joint discomfort."
+  },
+  {
+   "id": "chaves-2020-incline-horizontal-bench",
+   "pmid": "32922646",
+   "doi": "10.70252/FDNB1158",
+   "authors": "Chaves SFN, Rocha-JÚnior VA, EncarnaÇÃo IGA, et al.",
+   "year": 2020,
+   "title": "Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men.",
+   "journal": "Int J Exerc Sci",
+   "studyType": "rct",
+   "supports": "In untrained men, 8 weeks of horizontal, incline, or combined bench press training gave similar strength gains; pectoralis thickness changes differed at only one of three sites (the upper site, favouring incline).",
+   "quote": "The present results indicate that strength and conditioning professionals might consider that horizontal and incline bench press exercises, or a combination of both exercises can render similar change in general strength."
+  },
+  {
+   "id": "maeo-2023-overhead-triceps",
+   "pmid": "35819335",
+   "doi": "10.1080/17461391.2022.2100279",
+   "authors": "Maeo S, Wu Y, Huang M, et al.",
+   "year": 2023,
+   "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position.",
+   "journal": "Eur J Sport Sci",
+   "studyType": "rct",
+   "supports": "Twelve weeks of cable elbow extensions with the arm overhead grew the triceps (especially the biarticular long head) more than the same training with the arm at the side, despite lighter loads.",
+   "quote": "In conclusion, triceps brachii hypertrophy was substantially greater after elbow extension training performed in the overhead versus neutral arm position, even with lower absolute loads used during the training"
+  },
+  {
+   "id": "brandao-2020-single-multi-joint-order",
+   "pmid": "32149887",
+   "doi": "10.1519/JSC.0000000000003550",
+   "authors": "Brandão L, de Salles Painelli V, Lasevicius T, et al.",
+   "year": 2020,
+   "title": "Varying the Order of Combinations of Single- and Multi-Joint Exercises Differentially Affects Resistance Training Adaptations.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Bench press alone grew the pectoralis major and the triceps lateral head but grew the triceps long head less than programs that included the lying barbell triceps press, and whole-triceps size did not increase significantly; the lying triceps press alone grew the pectoralis less.",
+   "quote": "Alternatively, significantly greater increases in the long head were observed for SJ, MJ + SJ, and SJ + MJ compared with MJ."
+  },
+  {
+   "id": "de-franca-2015-single-joint-added",
+   "pmid": "26244600",
+   "doi": "10.1139/apnm-2015-0109",
+   "authors": "de França HS, Branco PA, Guedes Junior DP, Gentil P, Steele J, Teixeira CV",
+   "year": 2015,
+   "title": "The effects of adding single-joint exercises to a multi-joint exercise resistance training program on upper body muscle strength and size in trained men.",
+   "journal": "Appl Physiol Nutr Metab",
+   "studyType": "rct",
+   "supports": "In trained men, adding single-joint arm exercises to a multi-joint upper-body program for 8 weeks did not produce additional gains in elbow extension strength or arm circumference.",
+   "quote": "In conclusion, 8 weeks of RT involving MJ or MJ+SJ resulted in similar alterations in muscle strength and size in trained participants."
+  },
+  {
+   "id": "gentil-2017-single-multi-joint-review",
+   "pmid": "27677913",
+   "doi": "10.1007/s40279-016-0627-5",
+   "authors": "Gentil P, Fisher J, Steele J",
+   "year": 2017,
+   "title": "A Review of the Acute Effects and Long-Term Adaptations of Single- and Multi-Joint Exercises during Resistance Training.",
+   "journal": "Sports Med",
+   "studyType": "narrative_review",
+   "supports": "A review of experimental studies reported no difference in upper-limb muscle size and strength gains between single-joint and multi-joint exercises.",
+   "quote": "Long-term studies comparing increases in muscle size and strength in the upper limbs reported no difference between SJ and MJ exercises and no additional effects when SJ exercises were included in an MJ exercise program."
+  },
+  {
+   "id": "barbalho-2021-exercise-selection-women",
+   "pmid": "32252103",
+   "doi": "10.1055/a-1121-7736",
+   "authors": "Barbalho M, Souza D, Coswig V, Abrahin O, Paoli A, Gentil P",
+   "year": 2021,
+   "title": "The Effects of Resistance Exercise Selection on Muscle Size and Strength in Trained Women.",
+   "journal": "Int J Sports Med",
+   "studyType": "rct",
+   "supports": "Over six months in trained women, programs containing multi-joint exercises increased pectoralis major thickness more than a single-joint-only program.",
+   "quote": "However, MJ and MJ+SJ groups presented greater increases in gluteus maximus, quadriceps femoris and pectoralis major in comparison with the SJ group."
+  },
+  {
+   "id": "stastny-2017-bench-press-emg-review",
+   "pmid": "28170449",
+   "doi": "10.1371/journal.pone.0171632",
+   "authors": "Stastny P, Gołaś A, Blazek D, et al.",
+   "year": 2017,
+   "title": "A systematic review of surface electromyography analyses of the bench press movement task.",
+   "journal": "PLoS One",
+   "studyType": "systematic_review",
+   "supports": "A systematic review of EMG studies found the pectoralis major and triceps brachii are the most active muscles in the barbell bench press, with the anterior deltoid active to a lesser degree.",
+   "quote": "The triceps brachii (TB) and pectoralis major (PM) muscles were found to have similar activity during the BP, which was significantly higher than the activity of the anterior deltoid."
+  },
+  {
+   "id": "rodriguez-ridao-2020-bench-inclination",
+   "pmid": "33049982",
+   "doi": "10.3390/ijerph17197339",
+   "authors": "Rodríguez-Ridao D, Antequera-Vique JA, Martín-Fuentes I, Muyor JM",
+   "year": 2020,
+   "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise.",
+   "journal": "Int J Environ Res Public Health",
+   "studyType": "emg",
+   "supports": "EMG: a 30° incline raised upper pectoralis major activity, the flat bench gave the highest mid and lower pectoralis activity, and inclines above 45° shifted activity to the anterior deltoid.",
+   "quote": "An inclination of 30° produces greater activation of the upper portion of the pectoralis major. Inclinations greater than 45° produce significantly higher activation of the anterior deltoid and decrease the muscular performance of the pectoralis major."
+  },
+  {
+   "id": "coratella-2020-bench-press-chest-press",
+   "pmid": "31397215",
+   "doi": "10.1080/17461391.2019.1655101",
+   "authors": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E",
+   "year": 2020,
+   "title": "Specific prime movers' excitation during free-weight bench press variations and chest press machine in competitive bodybuilders.",
+   "journal": "Eur J Sport Sci",
+   "studyType": "emg",
+   "supports": "EMG in bodybuilders: pectoralis head excitation depended on bench angle, and free-weight bench press variations excited the triceps and lateral deltoid more than a chest press machine.",
+   "quote": "The present outcomes showed that the excitation of the clavicular and sternocostal head of pectoralis major depends on the bench inclination angle. The use of BP variations vs. CP allows overall greater triceps brachii and lateral deltoid excitation, due to the greater instability."
+  },
+  {
+   "id": "saeterbakken-2011-chest-press-stability",
+   "pmid": "21225489",
+   "doi": "10.1080/02640414.2010.543916",
+   "authors": "Saeterbakken AH, van den Tillaar R, Fimland MS",
+   "year": 2011,
+   "title": "A comparison of muscle activity and 1-RM strength of three chest-press exercises with different stability requirements.",
+   "journal": "J Sports Sci",
+   "studyType": "emg",
+   "supports": "EMG: Smith machine, barbell and dumbbell chest presses gave similar pectoralis major and anterior deltoid activity; dumbbells were lifted with less load and gave lower triceps activity.",
+   "quote": "In conclusion, high stability requirements in the chest press (dumbbells) result in similar (pectoralis major and anterior deltoid), lower (triceps brachii) or higher (biceps brachii) muscle activity."
+  },
+  {
+   "id": "schick-2010-smith-free-bench",
+   "pmid": "20093960",
+   "doi": "10.1519/JSC.0b013e3181cc2237",
+   "authors": "Schick EE, Coburn JW, Brown LE, et al.",
+   "year": 2010,
+   "title": "A comparison of muscle activation between a Smith machine and free weight bench press.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: Smith machine and free-weight bench press differed in medial deltoid activation (greater with free weight); no difference was reported for the pectoralis major or anterior deltoid.",
+   "quote": "Results indicated greater activation of the medial deltoid on the free weight bench press than on the Smith machine bench press."
+  },
+  {
+   "id": "welsch-2005-pec-deltoid-three-lifts",
+   "pmid": "15903389",
+   "doi": "10.1519/14513.1",
+   "authors": "Welsch EA, Bird M, Mayhew JL",
+   "year": 2005,
+   "title": "Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: pectoralis major and anterior deltoid activation did not differ between barbell bench press, dumbbell bench press and dumbbell fly at a 6RM load, though the fly had a shorter relative time of activation.",
+   "quote": "Therefore, dumbbell flys may be better suited as an auxiliary lift, whereas barbell and dumbbell bench presses may be used interchangeably in training programs."
+  },
+  {
+   "id": "solstad-2020-bench-press-dumbbell-flyes",
+   "pmid": "33239937",
+   "authors": "Solstad TE, Andersen V, Shaw M, Hoel EM, Vonheim A, Saeterbakken AH",
+   "year": 2020,
+   "title": "A Comparison of Muscle Activation between Barbell Bench Press and Dumbbell Flyes in Resistance-Trained Males.",
+   "journal": "J Sports Sci Med",
+   "studyType": "emg",
+   "supports": "EMG at 6RM: the barbell bench press gave higher pectoralis major, anterior deltoid and triceps activation than dumbbell flyes, which gave higher biceps activation.",
+   "quote": "The results showed a higher muscle activation in the whole movement and the majority of the lifting phases for pectoralis major, deltoids anterior, and triceps brachii for the BBP compared to the DF (8-81 %, p ≤ 0.05)."
+  },
+  {
+   "id": "saeterbakken-2013-shoulder-press",
+   "pmid": "23096062",
+   "doi": "10.1519/JSC.0b013e318276b873",
+   "authors": "Saeterbakken AH, Fimland MS",
+   "year": 2013,
+   "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: dumbbell shoulder presses gave higher deltoid activity than barbell presses but were performed with lower 1RM loads, and the standing barbell press gave higher triceps activity than standing dumbbells.",
+   "quote": "In conclusion, the exercise with the greatest stability requirement (standing and dumbbells) demonstrated the highest neuromuscular activity of the deltoid muscles, although this was the exercise with the lowest 1-RM strength."
+  },
+  {
+   "id": "coratella-2022-overhead-press",
+   "pmid": "35936912",
+   "doi": "10.3389/fphys.2022.825880",
+   "authors": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E",
+   "year": 2022,
+   "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training.",
+   "journal": "Front Physiol",
+   "studyType": "emg",
+   "supports": "EMG in bodybuilders: the barbell overhead press excited the shoulder muscles more than the shoulder press machine; deltoids, triceps, upper trapezius and pectoralis major were recorded in both.",
+   "quote": "Overhead press performed using barbell excites muscles more than using machine to stabilize the trajectory of the external load."
+  },
+  {
+   "id": "campos-2020-deltoid-shoulder-exercises",
+   "pmid": "33312291",
+   "doi": "10.2478/hukin-2020-0033",
+   "authors": "Campos YAC, Vianna JM, Guimarães MP, et al.",
+   "year": 2020,
+   "title": "Different Shoulder Exercises Affect the Activation of Deltoid Portions in Resistance-Trained Individuals.",
+   "journal": "J Hum Kinet",
+   "studyType": "emg",
+   "supports": "EMG: the shoulder press and lateral raise activated the anterior and medial deltoid more than the bench press and dumbbell fly; the shoulder press gave the highest anterior deltoid activity and the lateral raise and shoulder press similar medial deltoid activity.",
+   "quote": "In conclusion, the shoulder press and lateral raise exercises showed a higher level of muscle activation in the anterior deltoid and medial deltoid when compared to the bench press and dumbbell fly exercises."
+  },
+  {
+   "id": "larsen-2025-dumbbell-cable-lateral-raise",
+   "pmid": "40692697",
+   "doi": "10.3389/fphys.2025.1611468",
+   "authors": "Larsen S, Wolf M, Schoenfeld BJ, et al.",
+   "year": 2025,
+   "title": "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study.",
+   "journal": "Front Physiol",
+   "studyType": "rct",
+   "supports": "In a within-participant 8-week trial, dumbbell and cable lateral raises increased lateral deltoid thickness similarly in resistance-trained lifters.",
+   "quote": "In conclusion, our data suggest that both dumbbell and cable lateral raises are similarly effective for increasing lateral deltoid muscle hypertrophy in resistance-trained lifters."
+  },
+  {
+   "id": "lopes-2019-elastic-conventional",
+   "pmid": "30815258",
+   "doi": "10.1177/2050312119831116",
+   "authors": "Lopes JSS, Machado AF, Micheletti JK, de Almeida AC, Cavina AP, Pastre CM",
+   "year": 2019,
+   "title": "Effects of training with elastic resistance versus conventional resistance on muscular strength: A systematic review and meta-analysis.",
+   "journal": "SAGE Open Med",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis of eight studies found similar upper- and lower-limb strength gains from elastic-resistance training and conventional (machine or dumbbell) training.",
+   "quote": "Elastic resistance training is able to promote similar strength gains to conventional resistance training, in different population profiles and using diverse protocols."
+  },
+  {
+   "id": "andersen-2010-dumbbells-elastic",
+   "pmid": "20133444",
+   "doi": "10.2522/ptj.20090167",
+   "authors": "Andersen LL, Andersen CH, Mortensen OS, Poulsen OM, Bjørnlund IB, Zebis MK",
+   "year": 2010,
+   "title": "Muscle activation and perceived loading during rehabilitation exercises: comparison of dumbbells and elastic resistance.",
+   "journal": "Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: at maximal resistance, lateral raises and two other upper-limb exercises gave comparable prime-mover activation with elastic tubing and with dumbbells (in female workers).",
+   "quote": "normalized EMG activity of the prime muscles was not significantly different between dumbbells (59%-87%) and elastic tubing (64%-86%)."
+  },
+  {
+   "id": "cogley-2005-pushup-hand-position",
+   "pmid": "16095413",
+   "doi": "10.1519/15094.1",
+   "authors": "Cogley RM, Archambault TA, Fibeger JF, Koverman MM, Youdas JW, Hollman JH",
+   "year": 2005,
+   "title": "Comparison of muscle activation using various hand positions during the push-up exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: push-ups with a narrow hand position gave greater pectoralis major and triceps activity than a wide hand position.",
+   "quote": "The EMG activity was greater in both muscle groups during push-ups performed from the narrow base hand position compared with the wide base position (p < 0.05)."
+  },
+  {
+   "id": "kim-2016-pushup-palmar-width",
+   "pmid": "27064571",
+   "doi": "10.1589/jpts.28.446",
+   "authors": "Kim YS, Kim DY, Ha MS",
+   "year": 2016,
+   "title": "Effect of the push-up exercise at different palmar width on muscle activities.",
+   "journal": "J Phys Ther Sci",
+   "studyType": "emg",
+   "supports": "EMG: narrow-hand push-ups gave greater triceps activity than shoulder-width or wide push-ups, while pectoralis major activity was similar for narrow and shoulder-width and lower for wide.",
+   "quote": "Pectoralis minor, triceps brachii, and infraspinatus muscle activities were greater during push-ups performed with the 50% palmar width compared with the other palmar widths."
+  },
+  {
+   "id": "gouvali-2005-pushup-variants",
+   "pmid": "15705025",
+   "doi": "10.1519/14733.1",
+   "authors": "Gouvali MK, Boudolos K",
+   "year": 2005,
+   "title": "Dynamic and electromyographical analysis in variants of push-up exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "biomechanics",
+   "supports": "A standard push-up loads the hands with roughly two thirds of body weight and a knee push-up with roughly half, with lower pectoralis and triceps activity on the knees.",
+   "quote": "The initial load relative to body weight was 66.4% at the normal position, while only 52.9% at the on-knees EV."
+  },
+  {
+   "id": "mckenzie-2022-dips",
+   "pmid": "36293792",
+   "doi": "10.3390/ijerph192013211",
+   "authors": "McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk W",
+   "year": 2022,
+   "title": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+   "journal": "Int J Environ Res Public Health",
+   "studyType": "emg",
+   "supports": "EMG and motion capture: bench dips mainly target the triceps with a larger shoulder-extension range, and bar and ring dips gave higher peak triceps activation than bench dips.",
+   "quote": "The bench dip predominantly targets the triceps brachii but requires greater shoulder extension range. The mean peak triceps brachii activation was 0.83 ± 0.34 mV on the bench, 1.04 ± 0.27 mV on the bar, and 1.05 ± 0.40 mV on the ring."
+  },
+  {
+   "id": "saeterbakken-2021-grip-width",
+   "pmid": "34198674",
+   "doi": "10.3390/ijerph18126444",
+   "authors": "Saeterbakken AH, Stien N, Pedersen H, Solstad TEJ, Cumming KT, Andersen V",
+   "year": 2021,
+   "title": "The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men.",
+   "journal": "Int J Environ Res Public Health",
+   "studyType": "emg",
+   "supports": "EMG: narrow- and medium-grip bench press gave higher triceps activation than a wide grip, pectoralis activity was similar across grips, and 6RM loads were lower with a narrow grip.",
+   "quote": "Biceps brachii activity increased with increasing grip width, whereas wide grip displayed lower triceps brachii activation than medium and narrow."
+  },
+  {
+   "id": "lehman-2005-grip-width",
+   "pmid": "16095407",
+   "doi": "10.1519/R-15024.1",
+   "authors": "Lehman GJ",
+   "year": 2005,
+   "title": "The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG (isometric holds): narrowing the bench press grip increased triceps activity and slightly decreased sternal pectoralis major activity.",
+   "quote": "Additionally, moving from wide to narrower grip widths increased triceps activity and decreased the sternoclavicular portion of the pectoralis major."
+  },
+  {
+   "id": "alves-2018-triceps-shoulder-position",
+   "pmid": "28677940",
+   "doi": "10.23736/S0022-4707.17.06849-9",
+   "authors": "Alves D, Matta T, Oliveira L",
+   "year": 2018,
+   "title": "Effect of shoulder position on triceps brachii heads activity in dumbbell elbow extension exercises.",
+   "journal": "J Sports Med Phys Fitness",
+   "studyType": "emg",
+   "supports": "EMG: overhead and lying dumbbell elbow extensions showed similar activation patterns of the triceps long and lateral heads.",
+   "quote": "Since both exercises presented similar activation patterns, the prescription of OD and LD on the same training routine should be avoided."
+  },
+  {
+   "id": "kholinne-2018-triceps-heads",
+   "pmid": "29503079",
+   "doi": "10.1016/j.aott.2018.02.005",
+   "authors": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH",
+   "year": 2018,
+   "title": "The different role of each head of the triceps brachii muscle in elbow extension.",
+   "journal": "Acta Orthop Traumatol Turc",
+   "studyType": "biomechanics",
+   "supports": "The contribution of each triceps head to elbow extension changes with shoulder elevation angle (musculoskeletal modelling plus EMG).",
+   "quote": "Each head of the triceps brachii has a different pattern of force and activity during different shoulder elevations."
+  },
+  {
+   "id": "tiwana-2023-triceps-anatomy",
+   "pmid": "30725681",
+   "authors": "Tiwana MS, Sinkler MA, Bordoni B",
+   "year": 2023,
+   "title": "Anatomy, Shoulder and Upper Limb, Triceps Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The triceps brachii has a long, a lateral and a medial head and its primary function is elbow extension.",
+   "quote": "The primary function of the triceps is the extension of the elbow joint. It is composed of three heads (tri = three, cep = head): a long head, a lateral head, and a medial head."
+  },
+  {
+   "id": "ackland-2008-shoulder-moment-arms",
+   "pmid": "18691376",
+   "doi": "10.1111/j.1469-7580.2008.00965.x",
+   "authors": "Ackland DC, Pak P, Richardson M, Pandy MG",
+   "year": 2008,
+   "title": "Moment arms of the muscles crossing the anatomical shoulder.",
+   "journal": "J Anat",
+   "studyType": "biomechanics",
+   "supports": "Cadaver moment-arm data: the middle and anterior deltoid are the most effective shoulder abductors (arm elevators).",
+   "quote": "The most effective abductors were the middle and anterior deltoid, whereas the most effective adductors were the teres major, middle and inferior latissimus dorsi"
+  },
+  {
+   "id": "kuechle-1997-shoulder-moment-arms",
+   "pmid": "9356931",
+   "doi": "10.1016/s1058-2746(97)70049-1",
+   "authors": "Kuechle DK, Newman SR, Itoi E, Morrey BF, An KN",
+   "year": 1997,
+   "title": "Shoulder muscle moment arms during horizontal flexion and elevation.",
+   "journal": "J Shoulder Elbow Surg",
+   "studyType": "biomechanics",
+   "supports": "Cadaver moment-arm data: the pectoralis major has the largest horizontal flexion (horizontal adduction) moment arm at the shoulder with the arm raised to 90°.",
+   "quote": "The pectoralis major has the largest horizontal flexion moment arm with the humerus elevated 90 degrees, whereas the posterior deltoid and infraspinatus have the largest horizontal extension moment arms in this plane."
+  },
+  {
+   "id": "solari-2023-pectoralis-major-anatomy",
+   "pmid": "30252247",
+   "authors": "Solari F, Burns B",
+   "year": 2023,
+   "title": "Anatomy, Thorax, Pectoralis Major Major",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The pectoralis major has a clavicular and a sternocostal head.",
+   "quote": "The pectoralis major has 2 heads, the clavicular and sternocostal, named according to their sites of origin."
+  }
+ ],
+ "edges": [
+  {
+   "from": "barbell-bench-press",
+   "to": "dumbbell-bench-press",
+   "quality": "good",
+   "rationale": "EMG studies found similar chest and front-delt activity with barbell and dumbbells; dumbbells are lifted with less load and showed somewhat lower triceps activity.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bench-press",
+   "to": "smith-machine-bench-press",
+   "quality": "good",
+   "rationale": "EMG found similar chest and front-delt activity on the Smith machine and with a free barbell; the fixed bar path removes most of the stabilising work.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "schick-2010-smith-free-bench"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bench-press",
+   "to": "machine-chest-press",
+   "quality": "good",
+   "rationale": "Trials and a meta-analysis found similar muscle growth from barbell and machine pressing; strength gains are specific to the lift you train, so barbell bench strength carries over less.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-bench-press",
+   "to": "plate-loaded-chest-press",
+   "quality": "good",
+   "rationale": "Same pressing action on a guided machine; trials and a meta-analysis found similar muscle growth from free-weight and machine training, with strength gains specific to the lift trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-bench-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Load-matched push-ups matched the bench press for chest and triceps growth in an 8-week trial at light loads; bodyweight caps the load unless you add a band or weight.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2015-pushup-bench-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-bench-press",
+   "to": "close-grip-bench-press",
+   "quality": "acceptable",
+   "rationale": "Same lift with a narrower grip: EMG shows chest activity is largely kept and triceps activity is at least as high, but a narrow grip is lifted with less load.",
+   "citationIds": [
+    "saeterbakken-2021-grip-width",
+    "lehman-2005-grip-width"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "barbell-bench-press",
+   "quality": "good",
+   "rationale": "EMG studies found similar chest and front-delt activity with dumbbells and a barbell; the barbell allows more load and showed somewhat higher triceps activity.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "smith-machine-bench-press",
+   "quality": "good",
+   "rationale": "EMG found similar chest and front-delt activity in the dumbbell and Smith machine chest press; the Smith machine allows more load with less stabilising demand.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "machine-chest-press",
+   "quality": "good",
+   "rationale": "Free-weight and machine training produced similar muscle growth in trials and a meta-analysis; strength gains are specific to the equipment trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups matched the (barbell) bench press for chest and triceps growth in an 8-week trial at light, matched loads; bodyweight caps the load unless you add a band or weight. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2014-push-exercises-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "incline-dumbbell-press",
+   "quality": "acceptable",
+   "rationale": "Same press on an incline: EMG shifts activity toward the upper chest and front delts and away from the mid and lower chest; an 8-week trial found similar strength gains from flat and incline pressing. No trial compared these two exercises directly.",
+   "citationIds": [
+    "rodriguez-ridao-2020-bench-inclination",
+    "chaves-2020-incline-horizontal-bench"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-bench-press",
+   "to": "dumbbell-fly",
+   "quality": "suboptimal",
+   "rationale": "Keeps the chest but drops the triceps: EMG found lower chest, front-delt and triceps activity in dumbbell flyes than in the bench press.",
+   "citationIds": [
+    "solstad-2020-bench-press-dumbbell-flyes",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "smith-machine-bench-press",
+   "to": "barbell-bench-press",
+   "quality": "good",
+   "rationale": "EMG found similar chest and front-delt activity on the Smith machine and with a free barbell; the free bar needs more stabilisation.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "schick-2010-smith-free-bench"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "smith-machine-bench-press",
+   "to": "dumbbell-bench-press",
+   "quality": "good",
+   "rationale": "EMG found similar chest and front-delt activity in the Smith machine and dumbbell chest press; dumbbells are lifted with less load and showed lower triceps activity.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "smith-machine-bench-press",
+   "to": "machine-chest-press",
+   "quality": "good",
+   "rationale": "Both are guided presses. EMG (against the free-weight bench press) found similar sternal chest excitation on a chest press machine, with lower upper-chest and triceps excitation; no Smith-versus-machine comparison was found.",
+   "citationIds": [
+    "coratella-2020-bench-press-chest-press",
+    "stastny-2017-bench-press-emg-review"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "smith-machine-bench-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups matched the (free-weight) bench press for chest and triceps growth in an 8-week trial at light, matched loads; bodyweight caps the load unless you add a band or weight. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2015-pushup-bench-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-chest-press",
+   "to": "plate-loaded-chest-press",
+   "quality": "good",
+   "rationale": "Same guided pressing action (chest, triceps and front delts) on a different machine; no head-to-head trial.",
+   "citationIds": [
+    "stastny-2017-bench-press-emg-review",
+    "kuechle-1997-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-chest-press",
+   "to": "barbell-bench-press",
+   "quality": "good",
+   "rationale": "Trials and a meta-analysis found similar muscle growth from machine and barbell pressing; the free bar needs more stabilisation and strength gains are specific to the lift trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-chest-press",
+   "to": "dumbbell-bench-press",
+   "quality": "good",
+   "rationale": "Machine and free-weight training produced similar muscle growth in trials and a meta-analysis; dumbbells need more stabilisation.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-chest-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Same pressing muscles with no equipment: push-ups matched the bench press for chest and triceps growth in an 8-week trial at light, matched loads, but bodyweight caps the load. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2014-push-exercises-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-chest-press",
+   "to": "pec-deck-fly",
+   "quality": "suboptimal",
+   "rationale": "Keeps the chest but drops the triceps; in a six-month trial, programs with multi-joint exercises grew the chest more than a single-joint-only program. No trial compared these two exercises directly.",
+   "citationIds": [
+    "barbalho-2021-exercise-selection-women",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "plate-loaded-chest-press",
+   "to": "machine-chest-press",
+   "quality": "good",
+   "rationale": "Same guided pressing action (chest, triceps and front delts) on a different machine; no head-to-head trial.",
+   "citationIds": [
+    "stastny-2017-bench-press-emg-review",
+    "kuechle-1997-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-chest-press",
+   "to": "barbell-bench-press",
+   "quality": "good",
+   "rationale": "Trials and a meta-analysis found similar muscle growth from machine and barbell pressing; the free bar needs more stabilisation and strength gains are specific to the lift trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-chest-press",
+   "to": "dumbbell-bench-press",
+   "quality": "good",
+   "rationale": "Machine and free-weight training produced similar muscle growth in trials and a meta-analysis; dumbbells need more stabilisation.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-chest-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Same pressing muscles with no equipment: push-ups matched the bench press for chest and triceps growth in an 8-week trial at light, matched loads, but bodyweight caps the load. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2014-push-exercises-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-barbell-bench-press",
+   "to": "incline-dumbbell-press",
+   "quality": "good",
+   "rationale": "Same incline press with dumbbells. Barbell-versus-dumbbell EMG comparisons (done on the flat bench) found similar chest and front-delt activity, with less load and lower triceps activity for dumbbells.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-barbell-bench-press",
+   "to": "plate-loaded-incline-press",
+   "quality": "good",
+   "rationale": "Same incline pressing action on a machine; trials and a meta-analysis found similar muscle growth from free-weight and machine training, with strength gains specific to the lift trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "incline-barbell-bench-press",
+   "to": "barbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "An 8-week trial found similar strength gains from flat and incline bench pressing; EMG shows the flat bench shifts activity from the upper chest and front delts toward the mid and lower chest.",
+   "citationIds": [
+    "chaves-2020-incline-horizontal-bench",
+    "rodriguez-ridao-2020-bench-inclination"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "incline-barbell-bench-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the same pressing muscles and matched the flat bench press for chest and triceps growth at light, matched loads; the upper-chest and front-delt emphasis of the incline is reduced and bodyweight caps the load. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "rodriguez-ridao-2020-bench-inclination"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "incline-dumbbell-press",
+   "to": "incline-barbell-bench-press",
+   "quality": "good",
+   "rationale": "Same incline press with a barbell. Barbell-versus-dumbbell EMG comparisons (done on the flat bench) found similar chest and front-delt activity, with more load and higher triceps activity for the barbell.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-dumbbell-press",
+   "to": "plate-loaded-incline-press",
+   "quality": "good",
+   "rationale": "Same incline pressing action on a machine; free-weight and machine training produced similar muscle growth in trials and a meta-analysis.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "incline-dumbbell-press",
+   "to": "dumbbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "An 8-week trial found similar strength gains from flat and incline pressing; EMG shows the flat bench shifts activity from the upper chest and front delts toward the mid and lower chest. No trial compared these two exercises directly.",
+   "citationIds": [
+    "chaves-2020-incline-horizontal-bench",
+    "rodriguez-ridao-2020-bench-inclination"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-dumbbell-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the same pressing muscles and matched the flat bench press for chest and triceps growth at light, matched loads; the upper-chest and front-delt emphasis of the incline is reduced and bodyweight caps the load. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "rodriguez-ridao-2020-bench-inclination"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-incline-press",
+   "to": "incline-dumbbell-press",
+   "quality": "good",
+   "rationale": "Same incline pressing action with dumbbells; machine and free-weight training produced similar muscle growth in trials and a meta-analysis.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-incline-press",
+   "to": "incline-barbell-bench-press",
+   "quality": "good",
+   "rationale": "Same incline pressing action with a barbell; trials and a meta-analysis found similar muscle growth from machine and free-weight training, with strength gains specific to the lift trained.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "hernandez-belmonte-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-incline-press",
+   "to": "machine-chest-press",
+   "quality": "acceptable",
+   "rationale": "Same pressing muscles on a flatter path: EMG studies of bench angle show less upper-chest and front-delt activity and more mid and lower chest activity when pressing horizontally.",
+   "citationIds": [
+    "rodriguez-ridao-2020-bench-inclination",
+    "coratella-2020-bench-press-chest-press"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "plate-loaded-incline-press",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the same pressing muscles and matched the flat bench press for chest and triceps growth at light, matched loads; the upper-chest and front-delt emphasis of the incline is reduced and bodyweight caps the load. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "rodriguez-ridao-2020-bench-inclination"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "push-up",
+   "to": "barbell-bench-press",
+   "quality": "good",
+   "rationale": "Trials found similar strength gains, and similar chest and triceps growth at matched light loads, from push-ups and the bench press; the bench press is easier to load heavier.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2015-pushup-bench-press",
+    "kotarsky-2018-calisthenic-pushup"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "push-up",
+   "to": "dumbbell-bench-press",
+   "quality": "good",
+   "rationale": "Push-ups were compared with the barbell bench press in trials (similar gains), and EMG found barbell and dumbbell bench presses similar for the chest and front delts. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "push-up",
+   "to": "machine-chest-press",
+   "quality": "good",
+   "rationale": "Same pressing muscles on a machine. Push-ups matched the bench press in trials, and machine and free-weight training grew muscle similarly in a meta-analysis; no direct push-up-versus-machine trial.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "push-up",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "Still a push-up with no equipment: EMG found higher triceps activity with a narrow hand position and chest activity at least as high as with wider hands.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dip",
+   "to": "assisted-dip",
+   "quality": "good",
+   "rationale": "Same movement with part of your bodyweight offset by the machine; no study of the assisted version was found.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dip",
+   "to": "bench-dip",
+   "quality": "acceptable",
+   "rationale": "EMG found lower peak triceps activation in bench dips than bar dips, and bench dips need a larger shoulder-extension range; they mainly train the triceps, so chest work is reduced.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dip",
+   "to": "close-grip-bench-press",
+   "quality": "acceptable",
+   "rationale": "Both press bodyweight or a bar by extending the elbows against load, training triceps and chest; EMG shows high triceps activity in bar dips, and a narrow grip keeps triceps activity high in the bench press. No head-to-head trial.",
+   "citationIds": [
+    "mckenzie-2022-dips",
+    "saeterbakken-2021-grip-width"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dip",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Both are bodyweight presses that train the chest and triceps (push-ups grew both in an 8-week trial); a push-up supports only part of bodyweight, so it is lighter. No head-to-head trial.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "gouvali-2005-pushup-variants",
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dip",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "Bodyweight press with no equipment: EMG found narrow-hand push-ups raise triceps activity; a push-up supports only part of bodyweight, so it is lighter than a dip. No head-to-head trial.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "gouvali-2005-pushup-variants",
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-dip",
+   "to": "dip",
+   "quality": "good",
+   "rationale": "Same movement without the assistance, so the full bodyweight is lifted; no study of the assisted version was found.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-dip",
+   "to": "bench-dip",
+   "quality": "acceptable",
+   "rationale": "EMG found bench dips mainly train the triceps, with lower peak triceps activation than bar dips and a larger shoulder-extension range; chest work is reduced.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "assisted-dip",
+   "to": "machine-chest-press",
+   "quality": "acceptable",
+   "rationale": "Both are adjustable-load presses for the chest and triceps (the prime movers found in bench press EMG); no study compares the assisted dip with a chest press.",
+   "citationIds": [
+    "stastny-2017-bench-press-emg-review",
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-dip",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Both are presses that train the chest and triceps (push-ups grew both in an 8-week trial); a standard push-up supports about two thirds of bodyweight and a knee push-up about half. No head-to-head trial.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "gouvali-2005-pushup-variants"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pec-deck-fly",
+   "to": "cable-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major); no head-to-head trial.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pec-deck-fly",
+   "to": "dumbbell-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major), which EMG studies show is active in dumbbell flyes. No head-to-head trial against the pec deck.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "welsch-2005-pec-deltoid-three-lifts",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pec-deck-fly",
+   "to": "machine-chest-press",
+   "quality": "acceptable",
+   "rationale": "Presses train the chest too, plus triceps and front delts: in a six-month trial, programs with multi-joint exercises grew the chest more than a single-joint-only program. No trial compared these two exercises directly.",
+   "citationIds": [
+    "barbalho-2021-exercise-selection-women",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "pec-deck-fly",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the chest with no equipment (chest thickness increased in an 8-week trial) and add triceps and front-delt work; it is a press rather than a fly. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "kuechle-1997-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-fly",
+   "to": "pec-deck-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major); no head-to-head trial.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-fly",
+   "to": "dumbbell-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major), which EMG studies show is active in dumbbell flyes. No head-to-head trial against cables.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "welsch-2005-pec-deltoid-three-lifts",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-fly",
+   "to": "dumbbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "Presses train the chest too, plus triceps and front delts: EMG found chest activity in the bench press at least as high as in flyes, and multi-joint programs grew the chest more than single-joint-only training over six months. No trial compared these two exercises directly.",
+   "citationIds": [
+    "solstad-2020-bench-press-dumbbell-flyes",
+    "barbalho-2021-exercise-selection-women"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "cable-fly",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the chest with no equipment (chest thickness increased in an 8-week trial) and add triceps and front-delt work; it is a press rather than a fly. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "kuechle-1997-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-fly",
+   "to": "cable-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major); no head-to-head trial.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-fly",
+   "to": "pec-deck-fly",
+   "quality": "good",
+   "rationale": "Same joint action (bringing the raised arm across the body) and prime mover (pectoralis major); no head-to-head trial.",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-fly",
+   "to": "dumbbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "EMG found chest activity in bench presses at least as high as in dumbbell flyes, with added triceps and front-delt work; it is a press rather than a fly.",
+   "citationIds": [
+    "welsch-2005-pec-deltoid-three-lifts",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-fly",
+   "to": "machine-chest-press",
+   "quality": "acceptable",
+   "rationale": "Presses train the chest too, plus triceps and front delts: in a six-month trial, programs with multi-joint exercises grew the chest more than a single-joint-only program. No trial compared these two exercises directly.",
+   "citationIds": [
+    "barbalho-2021-exercise-selection-women",
+    "solstad-2020-bench-press-dumbbell-flyes"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-fly",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Push-ups train the chest with no equipment (chest thickness increased in an 8-week trial) and add triceps and front-delt work; it is a press rather than a fly. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "kuechle-1997-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-overhead-press",
+   "to": "dumbbell-shoulder-press",
+   "quality": "good",
+   "rationale": "EMG found deltoid activity at least as high with dumbbells as with a barbell; dumbbells are lifted with less load and showed lower triceps activity when standing.",
+   "citationIds": [
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-overhead-press",
+   "to": "machine-shoulder-press",
+   "quality": "good",
+   "rationale": "An 8-week trial that included barbell and machine shoulder presses found similar overall strength gains; EMG in bodybuilders showed somewhat lower shoulder-muscle excitation on the machine.",
+   "citationIds": [
+    "hernandez-belmonte-2023-free-weight-machine",
+    "coratella-2022-overhead-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-overhead-press",
+   "to": "plate-loaded-shoulder-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action on a machine: an 8-week trial found similar overall strength gains from barbell and machine training that included shoulder presses, though EMG showed somewhat lower shoulder-muscle excitation on a machine.",
+   "citationIds": [
+    "hernandez-belmonte-2023-free-weight-machine",
+    "coratella-2022-overhead-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-overhead-press",
+   "to": "smith-machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action (arm elevation by the deltoids plus elbow extension) on a guided bar; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-overhead-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using the same joint actions (arm elevation plus elbow extension); no study of the pike push-up was found and the load cannot be matched to a barbell.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-shoulder-press",
+   "to": "barbell-overhead-press",
+   "quality": "good",
+   "rationale": "EMG found the barbell press allows more load and gave higher triceps activity when standing, with slightly lower deltoid activity than dumbbells.",
+   "citationIds": [
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-shoulder-press",
+   "to": "machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Free-weight and machine training produced similar strength and muscle gains in trials and a meta-analysis; EMG (against a barbell) showed somewhat lower shoulder-muscle excitation on a machine.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "coratella-2022-overhead-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "dumbbell-shoulder-press",
+   "to": "smith-machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action (arm elevation by the deltoids plus elbow extension) on a guided bar; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-shoulder-press",
+   "to": "landmine-press",
+   "quality": "acceptable",
+   "rationale": "Similar joint actions (arm elevation by the front delts plus elbow extension) on an angled bar path, one arm at a time; no study of the landmine press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-shoulder-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using the same joint actions (arm elevation plus elbow extension); no study of the pike push-up was found and the load cannot be adjusted like dumbbells.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-shoulder-press",
+   "to": "dumbbell-shoulder-press",
+   "quality": "good",
+   "rationale": "Machine and free-weight training produced similar strength and muscle gains in trials and a meta-analysis; dumbbells need more stabilisation and showed high deltoid EMG.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-shoulder-press",
+   "to": "barbell-overhead-press",
+   "quality": "good",
+   "rationale": "An 8-week trial that included machine and barbell shoulder presses found similar overall strength gains; EMG in bodybuilders showed somewhat higher shoulder-muscle excitation with the barbell.",
+   "citationIds": [
+    "hernandez-belmonte-2023-free-weight-machine",
+    "coratella-2022-overhead-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-shoulder-press",
+   "to": "plate-loaded-shoulder-press",
+   "quality": "good",
+   "rationale": "Same guided overhead pressing action (deltoids plus triceps) on a different machine; no head-to-head trial.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-shoulder-press",
+   "to": "smith-machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action (arm elevation by the deltoids plus elbow extension) on a guided bar; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-shoulder-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using the same joint actions (arm elevation plus elbow extension); no study of the pike push-up was found and the load cannot be adjusted like a machine.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-shoulder-press",
+   "to": "machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Same guided overhead pressing action (deltoids plus triceps) on a different machine; no head-to-head trial.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-shoulder-press",
+   "to": "dumbbell-shoulder-press",
+   "quality": "good",
+   "rationale": "Machine and free-weight training produced similar strength and muscle gains in trials and a meta-analysis; dumbbells need more stabilisation and showed high deltoid EMG.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-shoulder-press",
+   "to": "barbell-overhead-press",
+   "quality": "good",
+   "rationale": "An 8-week trial that included machine and barbell shoulder presses found similar overall strength gains; EMG in bodybuilders showed somewhat higher shoulder-muscle excitation with the barbell.",
+   "citationIds": [
+    "hernandez-belmonte-2023-free-weight-machine",
+    "coratella-2022-overhead-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "plate-loaded-shoulder-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using the same joint actions (arm elevation plus elbow extension); no study of the pike push-up was found and the load cannot be adjusted like a machine.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-shoulder-press",
+   "to": "barbell-overhead-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action (arm elevation by the deltoids plus elbow extension) with a free bar; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-shoulder-press",
+   "to": "dumbbell-shoulder-press",
+   "quality": "good",
+   "rationale": "Same overhead pressing action with dumbbells, which showed high deltoid EMG and need more stabilisation; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-shoulder-press",
+   "to": "machine-shoulder-press",
+   "quality": "good",
+   "rationale": "Both are guided overhead presses using the deltoids and triceps; no study of the Smith machine shoulder press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-shoulder-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using the same joint actions (arm elevation plus elbow extension); no study of the pike push-up was found and the load cannot be matched to a loaded bar.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "landmine-press",
+   "to": "dumbbell-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "Similar joint actions (arm elevation by the front delts plus elbow extension) pressed straight overhead rather than on an angled path; no study of the landmine press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "landmine-press",
+   "to": "machine-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "Similar joint actions (arm elevation by the front delts plus elbow extension) on a guided overhead path; no study of the landmine press was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "landmine-press",
+   "to": "incline-dumbbell-press",
+   "quality": "acceptable",
+   "rationale": "An angled press between a bench press and an overhead press: EMG shows steeper bench inclines raise front-delt activity. No study of the landmine press was found.",
+   "citationIds": [
+    "rodriguez-ridao-2020-bench-inclination",
+    "ackland-2008-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "landmine-press",
+   "to": "pike-push-up",
+   "quality": "suboptimal",
+   "rationale": "Bodyweight overhead-style press using similar joint actions (arm elevation plus elbow extension); neither exercise has been studied and the load is not adjustable.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pike-push-up",
+   "to": "dumbbell-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (arm elevation by the deltoids plus elbow extension) with adjustable load; dumbbell presses showed high deltoid EMG. No study of the pike push-up was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "saeterbakken-2013-shoulder-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pike-push-up",
+   "to": "barbell-overhead-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (arm elevation by the deltoids plus elbow extension) with adjustable load; no study of the pike push-up was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pike-push-up",
+   "to": "machine-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (arm elevation by the deltoids plus elbow extension) on a guided machine; no study of the pike push-up was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pike-push-up",
+   "to": "landmine-press",
+   "quality": "acceptable",
+   "rationale": "Similar joint actions (arm elevation by the front delts plus elbow extension) on an angled bar path; neither exercise has been studied.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lateral-raise",
+   "to": "cable-lateral-raise",
+   "quality": "good",
+   "rationale": "An 8-week within-person trial found dumbbell and cable lateral raises grew the side delts similarly.",
+   "citationIds": [
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "dumbbell-lateral-raise",
+   "to": "band-lateral-raise",
+   "quality": "good",
+   "rationale": "EMG found comparable prime-mover activation in lateral raises with elastic tubing and with dumbbells at maximal resistance; a meta-analysis found similar strength gains from elastic and conventional training.",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-lateral-raise",
+   "to": "machine-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action (raising the arm out to the side) and prime mover (middle deltoid); no study of the lateral raise machine was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lateral-raise",
+   "to": "dumbbell-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "EMG found comparably high middle-deltoid activity in the shoulder press and the lateral raise at matched relative loads, but the press adds front-delt and triceps work. EMG only, no growth comparison.",
+   "citationIds": [
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "cable-lateral-raise",
+   "to": "dumbbell-lateral-raise",
+   "quality": "good",
+   "rationale": "An 8-week within-person trial found cable and dumbbell lateral raises grew the side delts similarly.",
+   "citationIds": [
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "cable-lateral-raise",
+   "to": "machine-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action (raising the arm out to the side) and prime mover (middle deltoid); no study of the lateral raise machine was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-lateral-raise",
+   "to": "band-lateral-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action and prime mover (middle deltoid). Bands were compared with dumbbells (comparable EMG), not with cables.",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic",
+    "ackland-2008-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-lateral-raise",
+   "to": "dumbbell-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action (raising the arm out to the side) and prime mover (middle deltoid); no study of the lateral raise machine was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-lateral-raise",
+   "to": "cable-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action (raising the arm out to the side) and prime mover (middle deltoid); no study of the lateral raise machine was found. Cable and dumbbell raises grew the side delts similarly in a trial.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-lateral-raise",
+   "to": "band-lateral-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action and prime mover (middle deltoid). Bands gave EMG comparable to dumbbells in lateral raises; they were not compared with a machine.",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic",
+    "ackland-2008-shoulder-moment-arms"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-lateral-raise",
+   "to": "dumbbell-shoulder-press",
+   "quality": "acceptable",
+   "rationale": "EMG found comparably high middle-deltoid activity in the shoulder press and the lateral raise at matched relative loads, but the press adds front-delt and triceps work. EMG only, no growth comparison.",
+   "citationIds": [
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-lateral-raise",
+   "to": "dumbbell-lateral-raise",
+   "quality": "good",
+   "rationale": "EMG found comparable prime-mover activation in lateral raises with dumbbells and with elastic tubing at maximal resistance; dumbbells make the load easier to set.",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-lateral-raise",
+   "to": "cable-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action and prime mover (middle deltoid). Bands matched dumbbells for EMG, and cables matched dumbbells for side-delt growth in a trial; bands and cables were not compared directly.",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic",
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-lateral-raise",
+   "to": "machine-lateral-raise",
+   "quality": "good",
+   "rationale": "Same joint action (raising the arm out to the side) and prime mover (middle deltoid); no study of the lateral raise machine was found.",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "campos-2020-deltoid-shoulder-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "overhead-cable-triceps-extension",
+   "quality": "good",
+   "rationale": "A 12-week trial found cable elbow extensions with the arm overhead grew the triceps more than with the arm at the side, using lighter loads.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "band-triceps-pushdown",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover with a band. A meta-analysis found similar strength gains from elastic and conventional training; no pushdown-specific comparison was found.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "machine-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps); no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "skull-crusher",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover; the lying barbell triceps extension grew the triceps, including the long head, in a training study. No head-to-head trial against pushdowns.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "dumbbell-overhead-triceps-extension",
+   "quality": "good",
+   "rationale": "Elbow extension with the arm overhead: in a 12-week cable trial the overhead position grew the triceps more than the arm-at-side position. Dumbbells were not tested in that trial.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial pressing alone grew the triceps long head less than a triceps extension did.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "cable-triceps-pushdown",
+   "to": "close-grip-bench-press",
+   "quality": "acceptable",
+   "rationale": "Pressing trains the triceps too: in trained men, adding single-joint arm work to multi-joint training gave no extra arm size or strength over 8 weeks, though another trial found bench pressing alone grew the triceps long head less than a triceps extension. No trial compared these two exercises directly.",
+   "citationIds": [
+    "de-franca-2015-single-joint-added",
+    "gentil-2017-single-multi-joint-review",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "close-grip-bench-press",
+   "quality": "acceptable",
+   "rationale": "In a trial against the lying triceps extension, the bench press alone grew the triceps lateral head more but the long head less, and did not significantly increase whole-triceps size; the narrow grip itself was not tested there.",
+   "citationIds": [
+    "brandao-2020-single-multi-joint-order",
+    "de-franca-2015-single-joint-added",
+    "saeterbakken-2021-grip-width"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "overhead-cable-triceps-extension",
+   "to": "dumbbell-overhead-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) in the same overhead arm position, which a cable trial found favourable for triceps growth; no cable-versus-dumbbell trial.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "overhead-cable-triceps-extension",
+   "to": "skull-crusher",
+   "quality": "good",
+   "rationale": "EMG found similar triceps long- and lateral-head activation patterns in overhead and lying (dumbbell) elbow extensions; the arm is less elevated when lying.",
+   "citationIds": [
+    "alves-2018-triceps-shoulder-position",
+    "kholinne-2018-triceps-heads"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "overhead-cable-triceps-extension",
+   "to": "cable-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Same elbow extension with the arm at the side: in a 12-week trial this position grew the triceps, especially the long head, less than the overhead position.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "overhead-cable-triceps-extension",
+   "to": "band-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Elbow extension with a band and the arm at the side: a cable trial found the arm-at-side position grew the triceps less than overhead. Elastic and conventional resistance gave similar strength gains in a meta-analysis. No trial compared these two exercises directly.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "overhead-cable-triceps-extension",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial pressing alone grew the triceps long head less than a triceps extension did.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "dumbbell-overhead-triceps-extension",
+   "quality": "good",
+   "rationale": "EMG found similar triceps long- and lateral-head activation patterns in lying and overhead dumbbell elbow extensions.",
+   "citationIds": [
+    "alves-2018-triceps-shoulder-position"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "overhead-cable-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) with the arm raised overhead, a position that a cable trial found favourable for triceps growth; no head-to-head trial against the lying extension.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "maeo-2023-overhead-triceps",
+    "alves-2018-triceps-shoulder-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "cable-triceps-pushdown",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps) with the arm at the side; no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "kholinne-2018-triceps-heads"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "machine-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps); no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "skull-crusher",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial the bench press alone grew the triceps long head less than the lying triceps extension did. No trial compared these two exercises directly.",
+   "citationIds": [
+    "brandao-2020-single-multi-joint-order",
+    "cogley-2005-pushup-hand-position"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-overhead-triceps-extension",
+   "to": "overhead-cable-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) in the same overhead arm position, which a cable trial found favourable for triceps growth; no cable-versus-dumbbell trial.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-overhead-triceps-extension",
+   "to": "skull-crusher",
+   "quality": "good",
+   "rationale": "EMG found similar triceps long- and lateral-head activation patterns in overhead and lying dumbbell elbow extensions.",
+   "citationIds": [
+    "alves-2018-triceps-shoulder-position"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-overhead-triceps-extension",
+   "to": "cable-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Same elbow extension with the arm at the side: in a 12-week cable trial this position grew the triceps, especially the long head, less than the overhead position. No trial compared these two exercises directly.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-overhead-triceps-extension",
+   "to": "band-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Elbow extension with a band and the arm at the side: a cable trial found the arm-at-side position grew the triceps less than overhead. Elastic and conventional resistance gave similar strength gains in a meta-analysis. No trial compared these two exercises directly.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-overhead-triceps-extension",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial pressing alone grew the triceps long head less than a triceps extension did.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-triceps-extension",
+   "to": "cable-triceps-pushdown",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps); no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-triceps-extension",
+   "to": "skull-crusher",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps); the lying barbell triceps extension grew the triceps in a training study. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-triceps-extension",
+   "to": "dumbbell-overhead-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) with the arm overhead, a position that a cable trial found favourable for triceps growth; no head-to-head trial against a machine.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "maeo-2023-overhead-triceps"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-triceps-extension",
+   "to": "band-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Same joint action (elbow extension) and prime mover with a band. A meta-analysis found similar strength gains from elastic and conventional training; no direct band-versus-machine triceps comparison was found.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-triceps-extension",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial pressing alone grew the triceps long head less than a triceps extension did.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-triceps-pushdown",
+   "to": "cable-triceps-pushdown",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover on a cable. A meta-analysis found similar strength gains from elastic and conventional training; no pushdown-specific comparison was found.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-triceps-pushdown",
+   "to": "machine-triceps-extension",
+   "quality": "good",
+   "rationale": "Same joint action (elbow extension) and prime mover (triceps); no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-triceps-pushdown",
+   "to": "dumbbell-overhead-triceps-extension",
+   "quality": "good",
+   "rationale": "Elbow extension with the arm overhead: in a 12-week cable trial the overhead position grew the triceps more than the arm-at-side position. Dumbbells and bands were not tested in that trial.",
+   "citationIds": [
+    "maeo-2023-overhead-triceps",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-triceps-pushdown",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment option: EMG found narrow-hand push-ups raise triceps activity, but in a trial pressing alone grew the triceps long head less than a triceps extension did.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-triceps-pushdown",
+   "to": "bench-dip",
+   "quality": "acceptable",
+   "rationale": "EMG found bench dips mainly target the triceps, but they need a large shoulder-extension range and are loaded by bodyweight; no head-to-head trial.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "barbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "Same lift with a wider grip: EMG found a medium grip keeps triceps activity similar to a narrow grip and allows more load, while a wide grip lowers triceps activity.",
+   "citationIds": [
+    "saeterbakken-2021-grip-width",
+    "lehman-2005-grip-width"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "smith-machine-bench-press",
+   "quality": "acceptable",
+   "rationale": "Bench press on a guided bar, which can be taken with a narrow grip. EMG found Smith machine and barbell presses similar for the chest and front delts; the grip-width studies used a free bar.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "saeterbakken-2021-grip-width"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "dumbbell-bench-press",
+   "quality": "acceptable",
+   "rationale": "Still trains chest and triceps, but EMG found lower triceps activity with dumbbells than with a barbell, and less load.",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "Narrow-hand press with no equipment: EMG found narrow push-ups raise triceps and chest activity, and push-ups matched the bench press at light loads in a trial; bodyweight caps the load.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kikuchi-2017-pushup-bench-press"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "dip",
+   "quality": "acceptable",
+   "rationale": "Both extend the elbows against load to train triceps and chest; EMG shows high triceps activity in bar dips. No head-to-head trial.",
+   "citationIds": [
+    "mckenzie-2022-dips",
+    "saeterbakken-2021-grip-width"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "skull-crusher",
+   "quality": "suboptimal",
+   "rationale": "Keeps the triceps (and trained the long head more than bench pressing in a trial) but drops the chest: the lying triceps extension alone grew the pectoralis less than the bench press.",
+   "citationIds": [
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "close-grip-bench-press",
+   "to": "cable-triceps-pushdown",
+   "quality": "suboptimal",
+   "rationale": "Keeps the triceps but drops the chest: in a trial, a single-joint triceps exercise alone grew the pectoralis less than the bench press. Pushdowns themselves were not tested.",
+   "citationIds": [
+    "brandao-2020-single-multi-joint-order",
+    "tiwana-2023-triceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "diamond-push-up",
+   "to": "push-up",
+   "quality": "acceptable",
+   "rationale": "Same movement with wider hands: EMG found lower triceps activity than with a narrow hand position, while chest activity at shoulder width was similar.",
+   "citationIds": [
+    "kim-2016-pushup-palmar-width",
+    "cogley-2005-pushup-hand-position"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "diamond-push-up",
+   "to": "close-grip-bench-press",
+   "quality": "good",
+   "rationale": "Same narrow-grip pressing pattern with adjustable load. Standard push-ups matched the bench press in trials, and EMG shows narrow grips raise triceps activity in both; the narrow versions were not compared directly.",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "saeterbakken-2021-grip-width",
+    "cogley-2005-pushup-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "diamond-push-up",
+   "to": "dip",
+   "quality": "acceptable",
+   "rationale": "Both are bodyweight presses that extend the elbows against load; EMG shows high triceps activity in bar dips, which lift the full bodyweight. No head-to-head trial.",
+   "citationIds": [
+    "mckenzie-2022-dips",
+    "gouvali-2005-pushup-variants"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "diamond-push-up",
+   "to": "bench-dip",
+   "quality": "acceptable",
+   "rationale": "EMG found bench dips mainly target the triceps, so chest work is reduced, and they need a large shoulder-extension range; no head-to-head trial.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "diamond-push-up",
+   "to": "cable-triceps-pushdown",
+   "quality": "suboptimal",
+   "rationale": "Keeps the triceps (elbow extension) but drops the chest; in a trial, a single-joint triceps exercise alone grew the pectoralis less than pressing did.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "brandao-2020-single-multi-joint-order"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bench-dip",
+   "to": "dip",
+   "quality": "good",
+   "rationale": "EMG found bar dips give higher peak triceps activation than bench dips with a smaller shoulder-extension range; the full bodyweight is lifted, so it is harder.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "bench-dip",
+   "to": "assisted-dip",
+   "quality": "acceptable",
+   "rationale": "Bar dip with part of bodyweight offset by the machine: EMG found bar dips give higher peak triceps activation than bench dips. The assisted version itself was not studied.",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bench-dip",
+   "to": "diamond-push-up",
+   "quality": "acceptable",
+   "rationale": "No-equipment triceps-focused press: EMG found narrow-hand push-ups raise triceps activity. No head-to-head trial against bench dips.",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bench-dip",
+   "to": "cable-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Same elbow-extension action and prime mover (triceps) with adjustable load and without the deep shoulder-extension position; no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "mckenzie-2022-dips"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bench-dip",
+   "to": "band-triceps-pushdown",
+   "quality": "acceptable",
+   "rationale": "Same elbow-extension action and prime mover (triceps) with a band and without the deep shoulder-extension position; no head-to-head trial.",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "lopes-2019-elastic-conventional"
+   ],
+   "evidence": "joint_action"
+  }
+ ],
+ "muscles": [
+  {
+   "scope": "pattern:horizontal_push",
+   "citationIds": [
+    "stastny-2017-bench-press-emg-review",
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy",
+    "rodriguez-ridao-2020-bench-inclination",
+    "coratella-2020-bench-press-chest-press",
+    "kikuchi-2017-pushup-bench-press"
+   ]
+  },
+  {
+   "scope": "pattern:chest_fly",
+   "citationIds": [
+    "kuechle-1997-shoulder-moment-arms",
+    "solari-2023-pectoralis-major-anatomy",
+    "solstad-2020-bench-press-dumbbell-flyes",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ]
+  },
+  {
+   "scope": "pattern:vertical_push",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "saeterbakken-2013-shoulder-press",
+    "coratella-2022-overhead-press",
+    "campos-2020-deltoid-shoulder-exercises",
+    "tiwana-2023-triceps-anatomy"
+   ]
+  },
+  {
+   "scope": "pattern:shoulder_abduction",
+   "citationIds": [
+    "ackland-2008-shoulder-moment-arms",
+    "campos-2020-deltoid-shoulder-exercises",
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ]
+  },
+  {
+   "scope": "pattern:elbow_extension",
+   "citationIds": [
+    "tiwana-2023-triceps-anatomy",
+    "maeo-2023-overhead-triceps",
+    "kholinne-2018-triceps-heads",
+    "brandao-2020-single-multi-joint-order"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-bench-press",
+   "citationIds": [
+    "stastny-2017-bench-press-emg-review",
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts",
+    "solstad-2020-bench-press-dumbbell-flyes",
+    "coratella-2020-bench-press-chest-press",
+    "brandao-2020-single-multi-joint-order"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-bench-press",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "welsch-2005-pec-deltoid-three-lifts"
+   ]
+  },
+  {
+   "scope": "exercise:smith-machine-bench-press",
+   "citationIds": [
+    "saeterbakken-2011-chest-press-stability",
+    "schick-2010-smith-free-bench"
+   ]
+  },
+  {
+   "scope": "exercise:machine-chest-press",
+   "citationIds": [
+    "coratella-2020-bench-press-chest-press"
+   ]
+  },
+  {
+   "scope": "exercise:incline-barbell-bench-press",
+   "citationIds": [
+    "rodriguez-ridao-2020-bench-inclination",
+    "coratella-2020-bench-press-chest-press",
+    "chaves-2020-incline-horizontal-bench"
+   ]
+  },
+  {
+   "scope": "exercise:push-up",
+   "citationIds": [
+    "kikuchi-2017-pushup-bench-press",
+    "calatayud-2015-pushup-bench-press",
+    "calatayud-2014-push-exercises-emg",
+    "gouvali-2005-pushup-variants",
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width"
+   ]
+  },
+  {
+   "scope": "exercise:dip",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ]
+  },
+  {
+   "scope": "exercise:bench-dip",
+   "citationIds": [
+    "mckenzie-2022-dips"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-fly",
+   "citationIds": [
+    "solstad-2020-bench-press-dumbbell-flyes",
+    "welsch-2005-pec-deltoid-three-lifts",
+    "campos-2020-deltoid-shoulder-exercises"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-overhead-press",
+   "citationIds": [
+    "saeterbakken-2013-shoulder-press",
+    "coratella-2022-overhead-press"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-shoulder-press",
+   "citationIds": [
+    "saeterbakken-2013-shoulder-press"
+   ]
+  },
+  {
+   "scope": "exercise:machine-shoulder-press",
+   "citationIds": [
+    "coratella-2022-overhead-press"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-lateral-raise",
+   "citationIds": [
+    "larsen-2025-dumbbell-cable-lateral-raise",
+    "andersen-2010-dumbbells-elastic"
+   ]
+  },
+  {
+   "scope": "exercise:cable-lateral-raise",
+   "citationIds": [
+    "larsen-2025-dumbbell-cable-lateral-raise"
+   ]
+  },
+  {
+   "scope": "exercise:band-lateral-raise",
+   "citationIds": [
+    "andersen-2010-dumbbells-elastic"
+   ]
+  },
+  {
+   "scope": "exercise:cable-triceps-pushdown",
+   "citationIds": [
+    "maeo-2023-overhead-triceps"
+   ]
+  },
+  {
+   "scope": "exercise:overhead-cable-triceps-extension",
+   "citationIds": [
+    "maeo-2023-overhead-triceps"
+   ]
+  },
+  {
+   "scope": "exercise:skull-crusher",
+   "citationIds": [
+    "brandao-2020-single-multi-joint-order"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-overhead-triceps-extension",
+   "citationIds": [
+    "alves-2018-triceps-shoulder-position"
+   ]
+  },
+  {
+   "scope": "exercise:close-grip-bench-press",
+   "citationIds": [
+    "saeterbakken-2021-grip-width",
+    "lehman-2005-grip-width"
+   ]
+  },
+  {
+   "scope": "exercise:diamond-push-up",
+   "citationIds": [
+    "cogley-2005-pushup-hand-position",
+    "kim-2016-pushup-palmar-width"
+   ]
+  }
+ ]
+}

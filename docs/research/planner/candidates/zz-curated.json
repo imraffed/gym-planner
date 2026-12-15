@@ -1,0 +1,290 @@
+{
+ "citations": [],
+ "edges": [
+  {
+   "from": "barbell-back-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "leg-press",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "leg-press",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "hack-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "hack-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "belt-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment option: the same knee and hip extension one leg at a time, so each leg works against more of your body weight. A meta-analysis found no clear difference in growth between one-leg and two-leg training; without added load you will need high reps taken close to failure. No head-to-head trial."
+  },
+  {
+   "from": "belt-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "evidence": "joint_action",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "rationale": "No-equipment fallback: the same squat movement for the quads and glutes, but body weight alone is a light load for most people. Light loads can still build muscle when sets are taken close to failure, though they build less maximal strength. No head-to-head trial."
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "rationale": "No-equipment option for the hamstrings: in a 10-week trial both Nordic and hip-extension training grew the hamstrings, with hip extension growing the biceps femoris long head more. It does not train the glutes or lower back the way a loaded hinge does. No trial compared these two exercises directly."
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "evidence": "emg",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "rationale": "No-equipment fallback for the glutes: EMG shows bridging activates the gluteal muscles, but bodyweight bridges stayed below strengthening-level activity in one study, and the hamstrings and lower back get far less work than in a loaded hinge."
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "rationale": "No-equipment option for the hamstrings: in a 10-week trial both Nordic and hip-extension training grew the hamstrings, with hip extension growing the biceps femoris long head more. It does not train the glutes or lower back the way a loaded hinge does. No trial compared these two exercises directly."
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "evidence": "emg",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "rationale": "No-equipment fallback for the glutes: EMG shows bridging activates the gluteal muscles, but bodyweight bridges stayed below strengthening-level activity in one study, and the hamstrings and lower back get far less work than in a loaded hinge."
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "rationale": "No-equipment option for the hamstrings: in a 10-week trial both Nordic and hip-extension training grew the hamstrings, with hip extension growing the biceps femoris long head more. It does not train the glutes or lower back the way a loaded hinge does. No trial compared these two exercises directly."
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "evidence": "emg",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "rationale": "No-equipment fallback for the glutes: EMG shows bridging activates the gluteal muscles, but bodyweight bridges stayed below strengthening-level activity in one study, and the hamstrings and lower back get far less work than in a loaded hinge."
+  },
+  {
+   "from": "good-morning",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "evidence": "joint_action",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "rationale": "No-equipment option for the hamstrings: in a 10-week trial both Nordic and hip-extension training grew the hamstrings, with hip extension growing the biceps femoris long head more. It does not train the glutes or lower back the way a loaded hinge does. No trial compared these two exercises directly."
+  },
+  {
+   "from": "good-morning",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "evidence": "emg",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-rehab-emg"
+   ],
+   "rationale": "No-equipment fallback for the glutes: EMG shows bridging activates the gluteal muscles, but bodyweight bridges stayed below strengthening-level activity in one study, and the hamstrings and lower back get far less work than in a loaded hinge."
+  },
+  {
+   "from": "machine-back-extension",
+   "to": "bird-dog",
+   "quality": "acceptable",
+   "evidence": "emg",
+   "citationIds": [
+    "stevens-2007-four-point-kneeling",
+    "lawrence-2026-multifidus-exercises"
+   ],
+   "rationale": "No-equipment option for the low back: EMG shows the bird dog activates the lumbar multifidus, though trunk-extension exercises activate it more and the bird dog cannot be loaded."
+  }
+ ],
+ "muscles": [
+  {
+   "scope": "exercise:burpee",
+   "citationIds": [
+    "hubley-1983-vertical-jump",
+    "gouvali-2005-pushup-variants"
+   ]
+  },
+  {
+   "scope": "exercise:mountain-climber",
+   "citationIds": [
+    "garcia-vaquero-2012-bridge-emg",
+    "bordoni-2026-iliopsoas-anatomy"
+   ]
+  },
+  {
+   "scope": "exercise:medicine-ball-slam",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "konrad-2001-trunk-training-emg"
+   ]
+  },
+  {
+   "scope": "exercise:box-jump",
+   "citationIds": [
+    "hubley-1983-vertical-jump",
+    "dos-santos-2024-box-height",
+    "arntz-2022-plyometric-hypertrophy"
+   ]
+  }
+ ],
+ "_note": "Lane-owner curation. Edges: no-equipment fallbacks. Muscles: component-movement sources for drills with no direct study. On 2026-12-15 the 'trial' label was also removed (in push.json, lower-body.json and here) from every edge whose cited trial did not compare those two exercises or that free-weight/machine pairing of the same lift."
+}

@@ -1,0 +1,9 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "cable-single", "name": "Cable column", "count": 1, "confidence": 0.45, "why": "One pulley column is visible; a second may be hidden behind the pillar." },
+    { "photo_index": 1, "type_id": "smith-machine", "name": "Smith machine", "count": 1, "confidence": 0.6, "why": "Bar appears to run on guide rails." },
+    { "photo_index": 1, "type_id": "kettlebells", "name": "Kettlebells", "count": 1, "confidence": 0.85, "why": "Row of kettlebells on a low shelf." },
+    { "photo_index": 1, "type_id": "unmapped", "name": "Some kind of leg machine", "count": 1, "confidence": 0.3, "why": "Only the frame is visible behind another machine." }
+  ],
+  "notes": ["Photo 1 is dark at the back of the room."]
+}

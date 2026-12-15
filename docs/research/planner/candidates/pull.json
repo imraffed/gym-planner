@@ -1,0 +1,2651 @@
+{
+ "citations": [
+  {
+   "id": "di-fonza-2026-latissimus-emg-review",
+   "pmid": "42647355",
+   "doi": "10.3390/jfmk11030315",
+   "authors": "Di Fonza D, Di Claudio G, Colantuono G, et al.",
+   "year": 2026,
+   "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review.",
+   "journal": "J Funct Morphol Kinesiol",
+   "studyType": "narrative_review",
+   "supports": "The latissimus dorsi is a prime mover of pulling exercises through shoulder extension and adduction.",
+   "quote": "The latissimus dorsi (LD) is a primary muscle involved in pulling exercises used in resistance training, contributing to shoulder extension, adduction and internal rotation"
+  },
+  {
+   "id": "andersen-2014-pulldown-grip-width",
+   "pmid": "24662157",
+   "doi": "10.1097/JSC.0000000000000232",
+   "authors": "Andersen V, Fimland MS, Wiik E, Skoglund A, Saeterbakken AH",
+   "year": 2014,
+   "title": "Effects of grip width on muscle strength and activation in the lat pull-down.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: lat pulldown grip width between one and two shoulder widths gives similar lat, trapezius and biceps activation.",
+   "quote": "athletes and others engaged in resistance training can generally expect similar muscle activation which in turn should result in similar hypertrophy gains with a grip width that is 1-2 times the biacromial distance"
+  },
+  {
+   "id": "lusk-2010-pulldown-grip-orientation",
+   "pmid": "20543740",
+   "doi": "10.1519/JSC.0b013e3181ddb0ab",
+   "authors": "Lusk SJ, Hale BD, Russell DM",
+   "year": 2010,
+   "title": "Grip width and forearm orientation effects on muscle activity during the lat pull-down.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: in the lat pulldown a pronated grip activates the lats more than a supinated grip, regardless of grip width.",
+   "quote": "an anterior LPD with pronated grip is recommended for maximally activating the LD, irrespective of the grip width (carrying width or biacromial diameter)"
+  },
+  {
+   "id": "signorile-2002-pulldown-hand-positions",
+   "pmid": "12423182",
+   "authors": "Signorile JF, Zink AJ, Szwed SP",
+   "year": 2002,
+   "title": "A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: a wide grip pulled in front of the head gave the highest lat activity of four lat pulldown hand positions.",
+   "quote": "performance of the lat pull-down exercise using the WGA hand position produces greater muscle activity in the LD than any other hand position during both the concentric or eccentric phases of the movement"
+  },
+  {
+   "id": "lehman-2004-latissimus-exercise-variations",
+   "pmid": "15228624",
+   "doi": "10.1186/1476-5918-3-4",
+   "authors": "Lehman GJ, Buchan DD, Lundy A, Myers N, Nalborczyk A",
+   "year": 2004,
+   "title": "Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: An experimental study.",
+   "journal": "Dyn Med",
+   "studyType": "emg",
+   "supports": "EMG: pulldowns and seated rows both load the lats and biceps; the seated row adds more middle trapezius/rhomboid activity.",
+   "quote": "The highest latissimus dorsi to biceps ratio of activation occurred during the wide grip pulldown and the seated row. Highest levels of myoelectric activity in the middle trapezius/rhomboid muscle group occurred during the seated row."
+  },
+  {
+   "id": "youdas-2010-pullup-chinup-emg",
+   "pmid": "21068680",
+   "doi": "10.1519/JSC.0b013e3181f1598c",
+   "authors": "Youdas JW, Amundson CL, Cicero KS, Hahn JJ, Harezlak DT, Hollman JH",
+   "year": 2010,
+   "title": "Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or perfect-pullup™ rotational exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: chin-ups activate the biceps and pectoralis major more than pull-ups, and pull-ups activate the lower trapezius more.",
+   "quote": "The pectoralis major and biceps brachii had significantly higher EMG activation during the chin-up than during the pull-up, whereas the lower trapezius was significantly more active during the pull-up."
+  },
+  {
+   "id": "dickie-2017-pullup-variations",
+   "pmid": "28011412",
+   "doi": "10.1016/j.jelekin.2016.11.004",
+   "authors": "Dickie JA, Faulkner JA, Barnes MJ, Lark SD",
+   "year": 2017,
+   "title": "Electromyographic analysis of muscle activation during pull-up variations.",
+   "journal": "J Electromyogr Kinesiol",
+   "studyType": "emg",
+   "supports": "EMG: muscle activation over a full pull-up repetition is broadly similar across pronated, supinated, neutral and rope grips.",
+   "quote": "of the shoulder-arm-forearm complex during complete repetitions of pull-up variants are similar despite varying hand orientations; however, differences exist between concentric and eccentric phases of each pull-up"
+  },
+  {
+   "id": "fenwick-2009-rowing-exercises",
+   "pmid": "19620925",
+   "doi": "10.1519/JSC.0b013e3181b07334",
+   "authors": "Fenwick CM, Brown SH, McGill SM",
+   "year": 2009,
+   "title": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG/biomechanics: the inverted row gave the highest lat and upper-back activation with the lowest lumbar spine load of three rows; the bent-over row gave the largest spine load.",
+   "quote": "The inverted row elicited the highest activation of the latissimus dorsi muscles, upper back, and hip extensor muscles. The lower activation of the lumbar erector spinae muscles during the inverted row corresponded to the lower-spine load measured."
+  },
+  {
+   "id": "saeterbakken-2015-row-core-activation",
+   "pmid": "26134664",
+   "doi": "10.1055/s-0034-1398646",
+   "authors": "Saeterbakken A, Andersen V, Brudeseth A, Lund H, Fimland MS",
+   "year": 2015,
+   "title": "The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation.",
+   "journal": "Int J Sports Med",
+   "studyType": "emg",
+   "supports": "EMG: free-weight bent-over rows demand more from the spinal erectors than machine rows.",
+   "quote": "free-weight row provided greater EMG activity in erector spinae (bilaterally and unilaterally) and multifidus (unilaterally) than machine row"
+  },
+  {
+   "id": "youdas-2016-inverted-row-emg",
+   "pmid": "26422610",
+   "doi": "10.1519/JSC.0000000000001210",
+   "authors": "Youdas JW, Keith JM, Nonn DE, Squires AC, Hollman JH",
+   "year": 2016,
+   "title": "Activation of Spinal Stabilizers and Shoulder Complex Muscles During an Inverted Row Using a Portable Pull-up Device and Body Weight Resistance.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: the inverted row activates the lats, trapezius and biceps at levels high enough for strengthening.",
+   "quote": "Four inverted row exercises activated the LD, UT, MT, LT, and BB at levels conducive to strengthening."
+  },
+  {
+   "id": "aguilera-castells-2020-suspension-review",
+   "pmid": "29902124",
+   "doi": "10.1080/14763141.2018.1472293",
+   "authors": "Aguilera-Castells J, Buscà B, Fort-Vanmeerhaeghe A, Montalvo AM, Peña J",
+   "year": 2020,
+   "title": "Muscle activation in suspension training: a systematic review.",
+   "journal": "Sports Biomech",
+   "studyType": "systematic_review",
+   "supports": "EMG review: unlike other suspension exercises, the suspended inverted row does not show greater activation than its fixed-bar counterpart.",
+   "quote": "Muscle activation in these same muscle groups was greater with suspension exercises relative to comparable traditional exercises, except for the inverted row."
+  },
+  {
+   "id": "rabello-2024-deltoid-activation-review",
+   "pmid": "39593452",
+   "doi": "10.1016/j.jbmt.2022.12.002",
+   "authors": "Rabello R, Bertozzi F, Hauschild de Freitas IL, et al.",
+   "year": 2024,
+   "title": "Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review.",
+   "journal": "J Bodyw Mov Ther",
+   "studyType": "systematic_review",
+   "supports": "EMG review: pull-ups and suspension inverted rows produce high posterior deltoid activation.",
+   "quote": "For posterior deltoid, pull-ups generated greatest activation, with the standard pull-up and the inverted row with a suspension device requiring the greatest individual exercise activation."
+  },
+  {
+   "id": "franke-2015-deltoid-single-multijoint",
+   "pmid": "24947920",
+   "authors": "Franke Rde A, Botton CE, Rodrigues R, Pinto RS, Lima CS",
+   "year": 2015,
+   "title": "Analysis of anterior, middle and posterior deltoid activation during single and multijoint exercises.",
+   "journal": "J Sports Med Phys Fitness",
+   "studyType": "emg",
+   "supports": "EMG: the reverse pec deck activates the posterior deltoid more than the seated row or lat pulldown.",
+   "quote": "the reverse peck deck should be primarily used rather than the seated row and the lat pull-down for recruitment of the posterior portion of the deltoid muscle"
+  },
+  {
+   "id": "schoenfeld-2013-reverse-fly-hand-position",
+   "pmid": "23302754",
+   "doi": "10.1519/JSC.0b013e318281e1e9",
+   "authors": "Schoenfeld B, Sonmez RG, Kolber MJ, Contreras B, Harris R, Ozen S",
+   "year": 2013,
+   "title": "Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "The posterior deltoid is a horizontal abductor of the shoulder and the reverse fly trains it; EMG was higher with a neutral than a pronated grip.",
+   "quote": "The reverse fly machine is a popular exercise for strengthening the horizontal shoulder abductors including the posterior deltoid."
+  },
+  {
+   "id": "reinold-2004-external-rotation-emg",
+   "pmid": "15296366",
+   "doi": "10.2519/jospt.2004.34.7.385",
+   "authors": "Reinold MM, Wilk KE, Fleisig GS, et al.",
+   "year": 2004,
+   "title": "Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG (fine-wire): prone horizontal abduction with external rotation strongly activates the posterior deltoid.",
+   "quote": "middle deltoid (87% MVIC), and posterior deltoid (88% MVIC) was observed during prone horizontal abduction at 100 degrees with full ER"
+  },
+  {
+   "id": "ekstrom-2003-trapezius-serratus-emg",
+   "pmid": "12774999",
+   "doi": "10.2519/jospt.2003.33.5.247",
+   "authors": "Ekstrom RA, Donatelli RA, Soderberg GL",
+   "year": 2003,
+   "title": "Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: prone shoulder horizontal extension with external rotation is among the exercises that most activate the middle trapezius.",
+   "quote": "For the middle trapezius, the greatest EMG amplitudes were generated with 2 exercises: shoulder horizontal extension with external rotation and the overhead arm raise in line with the lower trapezius muscle in the prone position."
+  },
+  {
+   "id": "bergquist-2018-bands-single-joint",
+   "pmid": "29599855",
+   "doi": "10.1515/hukin-2017-0137",
+   "authors": "Bergquist R, Iversen VM, Mork PJ, Fimland MS",
+   "year": 2018,
+   "title": "Muscle Activity in Upper-Body Single-Joint Resistance Exercises with Elastic Resistance Bands vs. Free Weights.",
+   "journal": "J Hum Kinet",
+   "studyType": "emg",
+   "supports": "EMG: band reverse flyes give slightly lower posterior deltoid activity than dumbbell reverse flyes but are a feasible alternative.",
+   "quote": "Overall, the results show that elastic resistance bands can be considered a feasible alternative to dumbbells in flyes and reverse flyes."
+  },
+  {
+   "id": "iversen-2017-bands-multi-joint",
+   "pmid": "28628370",
+   "doi": "10.1080/17461391.2017.1337229",
+   "authors": "Iversen VM, Mork PJ, Vasseljen O, Bergquist R, Fimland MS",
+   "year": 2017,
+   "title": "Multiple-joint exercises using elastic resistance bands vs. conventional resistance-training equipment: A cross-over study.",
+   "journal": "Eur J Sport Sci",
+   "studyType": "emg",
+   "supports": "EMG: band pulldowns and rows give marginally lower prime-mover activation than cable versions and are a feasible alternative.",
+   "quote": "We conclude that ERB can be a feasible training modality for lateral pulldowns, unilateral rows and to some extent stiff-legged deadlifts, but not for the squat exercise."
+  },
+  {
+   "id": "martin-ruiz-2026-dumbbells-elastic-tubes",
+   "pmid": "40734261",
+   "doi": "10.1177/19417381251353769",
+   "authors": "Martín-Ruiz J, Ruiz-Sanchis L, Tamarit Grancha I, Gallego Cerveró C, Vicente-Mampel J, Baraja-Vegas L",
+   "year": 2026,
+   "title": "Comparison of Upper-Limb Muscle Activation Levels in Different Physical Fitness Exercises Using Dumbbells and Elastic Tubes.",
+   "journal": "Sports Health",
+   "studyType": "emg",
+   "supports": "EMG: elastic tubes and dumbbells produce similar muscle synergies in elbow flexion, but their loads are not interchangeable.",
+   "quote": "The results showed that these 2 pieces of equipment cannot be considered interchangeable, as they generate different loads. However, similar efforts are required for symmetry and muscle synergy."
+  },
+  {
+   "id": "lopes-2019-elastic-vs-conventional",
+   "pmid": "30815258",
+   "doi": "10.1177/2050312119831116",
+   "authors": "Lopes JSS, Machado AF, Micheletti JK, de Almeida AC, Cavina AP, Pastre CM",
+   "year": 2019,
+   "title": "Effects of training with elastic resistance versus conventional resistance on muscular strength: A systematic review and meta-analysis.",
+   "journal": "SAGE Open Med",
+   "studyType": "meta_analysis",
+   "supports": "Meta-analysis: training with elastic resistance gives strength gains similar to conventional machines and dumbbells.",
+   "quote": "Elastic resistance training is able to promote similar strength gains to conventional resistance training, in different population profiles and using diverse protocols."
+  },
+  {
+   "id": "haugen-2023-free-weight-vs-machine",
+   "pmid": "37582807",
+   "doi": "10.1186/s13102-023-00713-4",
+   "authors": "Haugen ME, Vårvik FT, Larsen S, Haugen AS, van den Tillaar R, Bjørnsen T",
+   "year": 2023,
+   "title": "Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis.",
+   "journal": "BMC Sports Sci Med Rehabil",
+   "studyType": "meta_analysis",
+   "supports": "Meta-analysis: free-weight and machine training give similar hypertrophy; strength gains are specific to the modality trained.",
+   "quote": "No differences were detected in the direct comparison of strength, jump performance and muscle hypertrophy. Current body of evidence indicates that strength changes are specific to the training modality, and the choice between free-weights and machines are down to individual preferences and goals."
+  },
+  {
+   "id": "gentil-2015-single-vs-multi-joint",
+   "pmid": "26446291",
+   "doi": "10.5812/asjsm.24057",
+   "authors": "Gentil P, Soares S, Bottaro M",
+   "year": 2015,
+   "title": "Single vs. Multi-Joint Resistance Exercises: Effects on Muscle Strength and Hypertrophy.",
+   "journal": "Asian J Sports Med",
+   "studyType": "rct",
+   "supports": "Trial: lat pulldowns and biceps curls produced similar elbow flexor thickness and strength gains in untrained men.",
+   "quote": "the results of the present study suggest that MJ and SJ exercises are equally effective for promoting increases in upper body muscle strength and size in untrained men"
+  },
+  {
+   "id": "gentil-2013-adding-single-joint",
+   "pmid": "23537028",
+   "doi": "10.1139/apnm-2012-0176",
+   "authors": "Gentil P, Soares SR, Pereira MC, et al.",
+   "year": 2013,
+   "title": "Effect of adding single-joint exercises to a multi-joint exercise resistance-training program on strength and hypertrophy in untrained subjects.",
+   "journal": "Appl Physiol Nutr Metab",
+   "studyType": "rct",
+   "supports": "Trial: adding curls to a lat pulldown programme gave no extra elbow flexor growth in untrained men.",
+   "quote": "the inclusion of SJ exercises in a MJ exercise training program resulted in no additional benefits in terms of muscle size or strength gains in untrained young men"
+  },
+  {
+   "id": "de-franca-2015-single-joint-trained",
+   "pmid": "26244600",
+   "doi": "10.1139/apnm-2015-0109",
+   "authors": "de França HS, Branco PA, Guedes Junior DP, Gentil P, Steele J, Teixeira CV",
+   "year": 2015,
+   "title": "The effects of adding single-joint exercises to a multi-joint exercise resistance training program on upper body muscle strength and size in trained men.",
+   "journal": "Appl Physiol Nutr Metab",
+   "studyType": "rct",
+   "supports": "Trial: adding single-joint arm exercises to multi-joint training gave similar arm size and strength changes in trained men.",
+   "quote": "8 weeks of RT involving MJ or MJ+SJ resulted in similar alterations in muscle strength and size in trained participants"
+  },
+  {
+   "id": "mannarino-2021-row-vs-curl",
+   "pmid": "31268995",
+   "doi": "10.1519/JSC.0000000000003234",
+   "authors": "Mannarino P, Matta T, Lima J, Simão R, Freitas de Salles B",
+   "year": 2021,
+   "title": "Single-Joint Exercise Results in Higher Hypertrophy of Elbow Flexors Than Multijoint Exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Trial: biceps curls grew the elbow flexors more than dumbbell rows over 8 weeks in untrained men.",
+   "quote": "The single-joint exercise resulted in higher hypertrophy of the elbow flexors than multijoint exercise after 8 weeks of RT, whereas strength improvements were greater in accordance with specificity of RT exercise."
+  },
+  {
+   "id": "kobayashi-2026-incline-vs-preacher",
+   "pmid": "42829982",
+   "doi": "10.1080/02640414.2026.2741751",
+   "authors": "Kobayashi Y, Maeo S, Eihara Y, et al.",
+   "year": 2026,
+   "title": "Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training.",
+   "journal": "J Sports Sci",
+   "studyType": "rct",
+   "supports": "Trial: incline and preacher dumbbell curls gave similar total elbow flexor growth; biceps grew slightly more with incline, brachialis and brachioradialis slightly more with preacher.",
+   "quote": "These findings indicate small-to-moderate exercise-specific differences in individual elbow flexor hypertrophy, with limited influence of exercise configuration on total elbow flexor growth and regional hypertrophy patterns."
+  },
+  {
+   "id": "zabaleta-korta-2023-regional-hypertrophy",
+   "pmid": "37559762",
+   "doi": "10.5114/jhk/163561",
+   "authors": "Zabaleta-Korta A, Fernández-Peña E, Torres-Unda J, Francés M, Zubillaga A, Santos-Concejero J",
+   "year": 2023,
+   "title": "Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women.",
+   "journal": "J Hum Kinet",
+   "studyType": "rct",
+   "supports": "Trial: only the preacher curl group showed significant growth (distal arm) in a 9-week incline versus preacher curl comparison, with no significant between-group difference.",
+   "quote": "Our results show that the distal region of the arm grows in response to the preacher curl that places the highest amount of strain in the range of motion in which the arm muscles are more elongated."
+  },
+  {
+   "id": "attarieh-2025-preacher-vs-bayesian",
+   "pmid": "40082069",
+   "doi": "10.1002/ejsc.12279",
+   "authors": "Attarieh P, Nunes JP, Khani S, et al.",
+   "year": 2025,
+   "title": "Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls.",
+   "journal": "Eur J Sport Sci",
+   "studyType": "rct",
+   "supports": "Trial: cable curls with the shoulder flexed (preacher) or extended gave similar biceps and brachialis growth when resistance profiles were matched.",
+   "quote": "the shoulder joint angle does not seem to affect muscle hypertrophy and maximum strength gains after different elbow flexion exercises matched for resistance profiles"
+  },
+  {
+   "id": "pedrosa-2023-initial-rom-curl",
+   "pmid": "36828324",
+   "doi": "10.3390/sports11020039",
+   "authors": "Pedrosa GF, Simões MG, Figueiredo MOC, et al.",
+   "year": 2023,
+   "title": "Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl.",
+   "journal": "Sports (Basel)",
+   "studyType": "rct",
+   "supports": "Trial: preacher curls trained in the stretched half of the range gave more distal biceps growth than the shortened half.",
+   "quote": "training in the initial angles of elbow flexion exercise promotes greater distal hypertrophy of the biceps brachii muscle in untrained young women"
+  },
+  {
+   "id": "oliveira-2009-shoulder-position-curls",
+   "pmid": "24150552",
+   "authors": "Oliveira LF, Matta TT, Alves DS, Garcia MA, Vieira TM",
+   "year": 2009,
+   "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls.",
+   "journal": "J Sports Sci Med",
+   "studyType": "emg",
+   "supports": "EMG: incline and standard dumbbell curls activate the biceps similarly through the range; the preacher curl gives high activation over a shorter part of it.",
+   "quote": "The Incline Dumbbell Curl and the classical Dumbbell Biceps Curl resulted in similar patterns of biceps brachii activation for the whole range of motion, whereas Dumbbell Preacher Curl elicited high muscle activation only for a short range of elbow joint angle."
+  },
+  {
+   "id": "marcolin-2018-curl-variants",
+   "pmid": "30013836",
+   "doi": "10.7717/peerj.5165",
+   "authors": "Marcolin G, Panizzolo FA, Petrone N, et al.",
+   "year": 2018,
+   "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl.",
+   "journal": "PeerJ",
+   "studyType": "emg",
+   "supports": "EMG: straight-bar and EZ-bar curls differ little; the EZ bar gave somewhat higher biceps and brachioradialis activity than dumbbell curls.",
+   "quote": "The small difference between BC and EZ variants of the BB and BR EMG activity makes the choice between these two exercises a matter of subjective comfort."
+  },
+  {
+   "id": "coratella-2023-curl-handgrips",
+   "pmid": "36976950",
+   "doi": "10.3390/sports11030064",
+   "authors": "Coratella G, Tornatore G, Longo S, et al.",
+   "year": 2023,
+   "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy.",
+   "journal": "Sports (Basel)",
+   "studyType": "emg",
+   "supports": "EMG: forearm position changes curl muscle activity; a supinated grip gave higher biceps and brachioradialis excitation than a neutral or pronated grip.",
+   "quote": "Changing the handgrips when performing biceps curl induces specific variations in biceps brachii and brachioradialis excitation and requires different anterior deltoid interventions for stabilizing the humeral head."
+  },
+  {
+   "id": "marchetti-2011-pullover-emg",
+   "pmid": "21975179",
+   "doi": "10.1123/jab.27.4.380",
+   "authors": "Marchetti PH, Uchida MC",
+   "year": 2011,
+   "title": "Effects of the pullover exercise on the pectoralis major and latissimus dorsi muscles as evaluated by EMG.",
+   "journal": "J Appl Biomech",
+   "studyType": "emg",
+   "supports": "EMG: the (barbell) pullover activates the pectoralis major more than the latissimus dorsi.",
+   "quote": "the barbell pullover exercise emphasized the muscle action of the pectoralis major more than that of the latissimus dorsi, and the higher activation depended on the external force lever arm produced"
+  },
+  {
+   "id": "padovan-2025-seated-row-grip",
+   "pmid": "43081124",
+   "doi": "10.5114/jhk/209550",
+   "authors": "Padovan R, Cè E, Longo S, et al.",
+   "year": 2025,
+   "title": "High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise.",
+   "journal": "J Hum Kinet",
+   "studyType": "emg",
+   "supports": "EMG: a narrow-grip seated row favours the lats and a wide grip favours the trapezius; both recruit the same muscle groups.",
+   "quote": "While the wide-SR appears more appropriate to emphasize the entire trapezius and lateral deltoid, the narrow-SR seems better suited for prioritizing the latissimus dorsi."
+  },
+  {
+   "id": "ourieff-2023-trapezius-anatomy",
+   "pmid": "30085536",
+   "authors": "Ourieff J, Scheckel B, Agarwal A",
+   "year": 2023,
+   "title": "Anatomy, Back, Trapezius.",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The middle fibres of the trapezius retract the scapula.",
+   "quote": "The function of the trapezius is to stabilize and move the scapula. The upper fibers can elevate and upwardly rotate the scapula and extend the neck. The middle fibers adduct (medially retract) the scapula."
+  },
+  {
+   "id": "mitchell-2024-extrinsic-back-muscles",
+   "pmid": "30725901",
+   "authors": "Mitchell B, Imonugo O, Tripp JE",
+   "year": 2024,
+   "title": "Anatomy, Back, Extrinsic Muscles.",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The trapezius, latissimus dorsi and rhomboids move the arm by controlling the scapula and humerus.",
+   "quote": "The extrinsic muscles include the trapezius, latissimus dorsi, rhomboid major and minor, levator scapulae, and serratus posterior superior and inferior muscles. The principal function of the extrinsic muscles of the back is to move the upper extremity by controlling the movement of the scapula and humerus"
+  },
+  {
+   "id": "tiwana-2024-biceps-anatomy",
+   "pmid": "30137823",
+   "authors": "Tiwana MS, Charlick M, Varacallo MA",
+   "year": 2024,
+   "title": "Anatomy, Shoulder and Upper Limb, Biceps Muscle.",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The biceps brachii flexes the elbow and is the strongest supinator of the forearm.",
+   "quote": "This muscle is a forearm flexor when extended but becomes the forearm's most powerful supinator when flexed."
+  },
+  {
+   "id": "plantz-2023-brachialis-anatomy",
+   "pmid": "31869094",
+   "authors": "Plantz MA, Bordoni B",
+   "year": 2023,
+   "title": "Anatomy, Shoulder and Upper Limb, Brachialis Muscle.",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The brachialis flexes the elbow in every forearm position.",
+   "quote": "The brachialis is an important flexor muscle of the forearm at the elbow. The brachialis provides elbow flexion at all physiologic positions"
+  },
+  {
+   "id": "lung-2024-brachioradialis-anatomy",
+   "pmid": "30252366",
+   "authors": "Lung BE, Ekblad J, Bisogno M",
+   "year": 2024,
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Brachioradialis Muscle.",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The brachioradialis, a forearm muscle, flexes the elbow.",
+   "quote": "The brachioradialis is considered a posterior or extensor-compartment muscle, though it functions as a flexor"
+  }
+ ],
+ "edges": [
+  {
+   "from": "lat-pulldown",
+   "to": "plate-loaded-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors on a plate-loaded machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, with the machine offsetting part of your body weight. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "single-arm-cable-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, done one arm at a time on a cable. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "pull-up",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors; EMG shows high lat and biceps activity in pull-ups, but the load is your body weight and cannot be scaled down. No head-to-head trial.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "chin-up",
+   "quality": "acceptable",
+   "rationale": "Vertical pull with a supinated grip: pulldown EMG found less lat activity supinated than pronated, and chin-ups raise biceps activity relative to pull-ups. Load is fixed at body weight.",
+   "citationIds": [
+    "lusk-2010-pulldown-grip-orientation",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "An EMG study found band pulldowns gave only marginally lower prime-mover activation than cable pulldowns; band tension is harder to match and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "lat-pulldown",
+   "to": "seated-cable-row",
+   "quality": "acceptable",
+   "rationale": "EMG: the seated row loads the lats relative to the biceps about as well as a wide-grip pulldown and adds middle trapezius/rhomboid work, but the pull is horizontal, not overhead.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "pull-up",
+   "to": "chin-up",
+   "quality": "good",
+   "rationale": "EMG comparisons found broadly similar activation; chin-ups shift some work to the biceps and pectoralis major, pull-ups to the lower trapezius. Needs the same bar.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "dickie-2017-pullup-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "pull-up",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with a selectable load; EMG supports a pronated grip in front of the face for the lats. No head-to-head trial against pull-ups.",
+   "citationIds": [
+    "lusk-2010-pulldown-grip-orientation",
+    "signorile-2002-pulldown-hand-positions",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pull-up",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "The same movement with part of your body weight offset by the machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pull-up",
+   "to": "plate-loaded-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors on a plate-loaded machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pull-up",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors. Band pulldowns compared well with cable pulldowns on EMG, but band tension rarely matches body weight.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pull-up",
+   "to": "inverted-row",
+   "quality": "acceptable",
+   "rationale": "Another bodyweight pull: EMG studies report high lat, biceps and posterior deltoid activity in inverted rows, but the pull is horizontal with the feet supported.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "youdas-2016-inverted-row-emg",
+    "rabello-2024-deltoid-activation-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chin-up",
+   "to": "pull-up",
+   "quality": "good",
+   "rationale": "EMG comparisons found broadly similar activation; pull-ups give somewhat less biceps and more lower trapezius activity. Needs the same bar.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "dickie-2017-pullup-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "chin-up",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with a selectable load; a supinated grip keeps it closest to the chin-up. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "lusk-2010-pulldown-grip-orientation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chin-up",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "The same vertical pull with part of your body weight offset by the machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chin-up",
+   "to": "single-arm-cable-pulldown",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, one arm at a time with cable loading instead of body weight. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chin-up",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors. Band pulldowns compared well with cable pulldowns on EMG, but band tension rarely matches body weight.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-pull-up",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with a selectable load. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "lusk-2010-pulldown-grip-orientation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-pull-up",
+   "to": "plate-loaded-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with a selectable load. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-pull-up",
+   "to": "single-arm-cable-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, one arm at a time on a cable. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-pull-up",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors. An EMG study found band pulldowns only marginally below cable pulldowns; tension is harder to set precisely.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "assisted-pull-up",
+   "to": "pull-up",
+   "quality": "acceptable",
+   "rationale": "The same movement without assistance, so only suitable if you can lift your full body weight for the planned reps. No head-to-head trial.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-pulldown",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors on a cable-stack machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "lusk-2010-pulldown-grip-orientation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-pulldown",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with adjustable assistance. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-pulldown",
+   "to": "single-arm-cable-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, one arm at a time on a cable. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-pulldown",
+   "to": "pull-up",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors; EMG shows high lat and biceps activity in pull-ups, but the load is your body weight. No head-to-head trial.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-pulldown",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors. An EMG study found band pulldowns only marginally below cable pulldowns; tension is harder to match and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-arm-cable-pulldown",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, both arms together. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "lusk-2010-pulldown-grip-orientation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-arm-cable-pulldown",
+   "to": "plate-loaded-pulldown",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, both arms together on a plate-loaded machine. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-arm-cable-pulldown",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, both arms together with adjustable assistance. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-arm-cable-pulldown",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "An EMG study found band pulldowns gave only marginally lower prime-mover activation than cable pulldowns; tension is harder to match and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "single-arm-cable-pulldown",
+   "to": "pull-up",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, both arms together; the load is your body weight. No head-to-head trial.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-lat-pulldown",
+   "to": "lat-pulldown",
+   "quality": "good",
+   "rationale": "An EMG study found cable pulldowns gave slightly higher prime-mover activation than band pulldowns, and the load is easier to set and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-lat-pulldown",
+   "to": "single-arm-cable-pulldown",
+   "quality": "good",
+   "rationale": "An EMG study found cable pulldowns gave slightly higher prime-mover activation than band pulldowns; here one arm works at a time.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-lat-pulldown",
+   "to": "assisted-pull-up",
+   "quality": "good",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors with adjustable assistance. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-lat-pulldown",
+   "to": "pull-up",
+   "quality": "acceptable",
+   "rationale": "Same vertical pull (shoulder adduction/extension with elbow flexion) for the lats and elbow flexors, but the load jumps to your full body weight. No head-to-head trial.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "straight-arm-pulldown",
+   "to": "dumbbell-pullover",
+   "quality": "acceptable",
+   "rationale": "Shoulder extension with the elbows kept nearly straight, as in the straight-arm pulldown; a pullover EMG study found more pectoralis major than lat activity, so expect the chest to share the work.",
+   "citationIds": [
+    "marchetti-2011-pullover-emg",
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "straight-arm-pulldown",
+   "to": "single-arm-cable-pulldown",
+   "quality": "acceptable",
+   "rationale": "Trains the lats through shoulder adduction/extension but adds elbow flexion, so the biceps share the work. Needs a cable too. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "straight-arm-pulldown",
+   "to": "lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Trains the lats through shoulder adduction/extension but adds elbow flexion, so it is no longer a lat isolation. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "signorile-2002-pulldown-hand-positions"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "straight-arm-pulldown",
+   "to": "band-lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "Trains the lats through shoulder adduction/extension with a band; adds elbow flexion and band tension is harder to progress. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "iversen-2017-bands-multi-joint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-pullover",
+   "to": "straight-arm-pulldown",
+   "quality": "acceptable",
+   "rationale": "Shoulder extension with the elbows kept nearly straight against a cable; aimed at the lats, and how much chest work carries over has not been measured. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "marchetti-2011-pullover-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-pullover",
+   "to": "lat-pulldown",
+   "quality": "suboptimal",
+   "rationale": "Keeps the lats through shoulder adduction/extension but drops the chest, which pullover EMG shows is the more active muscle. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "marchetti-2011-pullover-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-pullover",
+   "to": "single-arm-cable-pulldown",
+   "quality": "suboptimal",
+   "rationale": "Keeps the lats through shoulder adduction/extension but drops the chest, which pullover EMG shows is the more active muscle. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "marchetti-2011-pullover-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-pullover",
+   "to": "band-lat-pulldown",
+   "quality": "suboptimal",
+   "rationale": "Keeps some lat work with minimal equipment but drops the chest, and band tension is harder to progress. No head-to-head trial.",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "marchetti-2011-pullover-emg",
+    "iversen-2017-bands-multi-joint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a selectorized machine. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "plate-loaded-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a plate-loaded machine. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "standing-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a cable column; standing asks more of the trunk to hold position. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with dumbbells and the chest supported. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "barbell-bent-over-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; EMG shows free-weight bent-over rows work the spinal erectors harder than cable or machine rows, so the lower back may limit the set.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back. An EMG study found band rows only marginally below cable rows for the prime movers; tension is harder to match and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-cable-row",
+   "to": "lat-pulldown",
+   "quality": "acceptable",
+   "rationale": "EMG: the wide-grip pulldown loads the lats relative to the biceps about as well as the seated row but gives less middle trapezius/rhomboid activity.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "t-bar-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back from the same bent-over position, with the bar pivoting at one end. No head-to-head trial.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time; EMG found slightly less erector spinae activity in unilateral than bilateral free-weight rows.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, but the bench carries the torso, so the lower-back work of the bent-over row is lost. No head-to-head trial.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "seated-cable-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; EMG shows less erector spinae and multifidus activity in cable rows than in the free-weight bent-over row.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "machine-seated-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; EMG shows less erector spinae activity in machine rows than in the free-weight bent-over row.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "inverted-row",
+   "quality": "acceptable",
+   "rationale": "EMG/biomechanics: the inverted row gave higher lat and upper-back activation than the bent-over row with lower lumbar spine load; resistance is limited to body weight.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-bent-over-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with minimal equipment; bands cannot match barbell loads, and the lower-back work is reduced. No head-to-head trial.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, both arms together with the chest on a bench. Still needs dumbbells. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "standing-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; can be done one arm at a time on a cable. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, both arms together on a cable. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "barbell-bent-over-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; the unsupported bent-over position produced the largest lumbar spine load of the rows studied, so the lower back may limit the set.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "saeterbakken-2015-row-core-activation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back. An EMG study found band unilateral rows only marginally below cable rows for the prime movers; tension is harder to progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-row",
+   "to": "inverted-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back using body weight; EMG shows high lat, trapezius and biceps activity, but load is adjusted by body angle rather than weight.",
+   "citationIds": [
+    "youdas-2016-inverted-row-emg",
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a hand braced instead of the chest; no adjustable bench needed. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "plate-loaded-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a plate-loaded machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a cable, without chest support. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "t-bar-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; unless the station has a chest pad, the bent-over position adds lower-back demand. No head-to-head trial.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "chest-supported-dumbbell-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a band; an EMG study found band rows only marginally below cable rows, but tension is harder to progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a cable. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "plate-loaded-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a plate-loaded machine. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with dumbbells and the chest supported. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "barbell-bent-over-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; EMG shows the free-weight bent-over row works the spinal erectors harder than a machine row, so the lower back may limit the set.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-seated-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a band; an EMG study found band rows only marginally below cable rows, but tension is harder to progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a selectorized machine. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a cable. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "t-bar-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with plate loading; a free-standing T-bar adds lower-back demand. No head-to-head trial.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with dumbbells and the chest supported. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "plate-loaded-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a band; an EMG study found band rows only marginally below cable rows, but tension is harder to progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "barbell-bent-over-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back from the same bent-over position with a free barbell; expect similar lower-back demand. No head-to-head trial.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "plate-loaded-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with plate loading and a supported torso. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a hand braced. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "chest-supported-dumbbell-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, but the bench carries the torso, so any lower-back work is lost. No head-to-head trial.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "seated-cable-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; EMG shows cable rows ask less of the spinal erectors than free-weight bent-over rows.",
+   "citationIds": [
+    "saeterbakken-2015-row-core-activation",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "t-bar-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with minimal equipment; bands cannot match plate loading. No head-to-head trial.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "standing-cable-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, seated with the feet braced. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "standing-cable-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a machine. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "standing-cable-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "standing-cable-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "An EMG study found band rows gave only marginally lower prime-mover activation than cable rows; tension is harder to match and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "standing-cable-row",
+   "to": "inverted-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back using body weight; EMG shows high lat, trapezius and biceps activity, but load is adjusted by body angle rather than weight.",
+   "citationIds": [
+    "youdas-2016-inverted-row-emg",
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "inverted-row",
+   "to": "seated-cable-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a selectable load in place of body weight; the trunk no longer has to hold a plank. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "youdas-2016-inverted-row-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "inverted-row",
+   "to": "machine-seated-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a selectable load in place of body weight; the trunk no longer has to hold a plank. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "youdas-2016-inverted-row-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "inverted-row",
+   "to": "standing-cable-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a selectable load in place of body weight. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "youdas-2016-inverted-row-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "inverted-row",
+   "to": "dumbbell-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell in place of body weight. No head-to-head trial.",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "youdas-2016-inverted-row-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "inverted-row",
+   "to": "barbell-bent-over-row",
+   "quality": "acceptable",
+   "rationale": "EMG/biomechanics: the bent-over row activates the back strongly but gave the largest lumbar spine load, where the inverted row gave the lowest.",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "inverted-row",
+   "to": "band-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back with a band; a feasible low-equipment option on EMG, but tension may fall short of body weight. No head-to-head trial.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "youdas-2016-inverted-row-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-row",
+   "to": "standing-cable-row",
+   "quality": "good",
+   "rationale": "An EMG study found cable rows gave slightly higher prime-mover activation than band rows, and the load is easier to set and progress.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-row",
+   "to": "seated-cable-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back; cable rows gave slightly higher prime-mover activation than band rows in an EMG study, with easier load progression.",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-row",
+   "to": "dumbbell-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back, one arm at a time with a dumbbell; elastic and conventional resistance gave similar strength gains in a meta-analysis.",
+   "citationIds": [
+    "lopes-2019-elastic-vs-conventional",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-row",
+   "to": "machine-seated-row",
+   "quality": "good",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back on a machine; elastic and conventional resistance gave similar strength gains in a meta-analysis.",
+   "citationIds": [
+    "lopes-2019-elastic-vs-conventional",
+    "lehman-2004-latissimus-exercise-variations"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-row",
+   "to": "inverted-row",
+   "quality": "acceptable",
+   "rationale": "Same horizontal pull (shoulder extension, scapular retraction, elbow flexion) for the lats and upper back using body weight; EMG shows high lat, trapezius and biceps activity, but it needs a bar or straps and enough strength to row your body.",
+   "citationIds": [
+    "youdas-2016-inverted-row-emg",
+    "fenwick-2009-rowing-exercises"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "dumbbell-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid, bent over with dumbbells; resistance is greatest at the top rather than even through the range. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "cable-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid against cables. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "band-pull-apart",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid with a band; band reverse flyes gave slightly lower posterior deltoid EMG than dumbbells and are harder to load progressively.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint",
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "face-pull",
+   "quality": "acceptable",
+   "rationale": "Horizontal abduction with the elbows bent plus scapular retraction, so the upper back shares more of the work. No EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "prone-t-raise",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid lying face down; EMG shows high posterior deltoid activity in prone horizontal abduction, but load is limited to the arm unless weight is added.",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-reverse-fly",
+   "to": "seated-cable-row",
+   "quality": "suboptimal",
+   "rationale": "EMG: the seated row activates the posterior deltoid less than the reverse pec deck; it mainly trains the lats and upper back.",
+   "citationIds": [
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-reverse-fly",
+   "to": "machine-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid on a machine, which EMG shows activates the posterior deltoid well. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-reverse-fly",
+   "to": "cable-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid against cables. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-reverse-fly",
+   "to": "band-pull-apart",
+   "quality": "acceptable",
+   "rationale": "EMG: band reverse flyes gave slightly lower posterior deltoid activity than dumbbell reverse flyes, with more middle deltoid and upper trapezius involvement.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-reverse-fly",
+   "to": "prone-t-raise",
+   "quality": "acceptable",
+   "rationale": "The same movement lying face down without weights; EMG shows high posterior deltoid activity in prone horizontal abduction, but loading is limited.",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-reverse-fly",
+   "to": "face-pull",
+   "quality": "acceptable",
+   "rationale": "Horizontal abduction with the elbows bent plus scapular retraction on a cable, so the upper back shares more of the work. No EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-reverse-fly",
+   "to": "machine-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid on a machine, which EMG shows activates the posterior deltoid well. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-reverse-fly",
+   "to": "dumbbell-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid, bent over with dumbbells. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-reverse-fly",
+   "to": "band-pull-apart",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid with a band; band reverse flyes gave slightly lower posterior deltoid EMG than dumbbells and are harder to load progressively.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint",
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-reverse-fly",
+   "to": "face-pull",
+   "quality": "acceptable",
+   "rationale": "Horizontal abduction with the elbows bent plus scapular retraction, so the upper back shares more of the work. Uses the same cable. No EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-reverse-fly",
+   "to": "prone-t-raise",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid lying face down; EMG shows high posterior deltoid activity in prone horizontal abduction, but loading is limited.",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "face-pull",
+   "to": "cable-reverse-fly",
+   "quality": "acceptable",
+   "rationale": "Covers the face pull's horizontal abduction for the posterior deltoid on the same cable, with straighter arms and less upper-back rowing. Rests on shared joint action; no EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "face-pull",
+   "to": "band-pull-apart",
+   "quality": "acceptable",
+   "rationale": "Covers the face pull's horizontal abduction for the posterior deltoid and scapular retraction with a band; band reverse flyes were a feasible alternative to dumbbells on EMG. No face pull study found.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "face-pull",
+   "to": "dumbbell-reverse-fly",
+   "quality": "acceptable",
+   "rationale": "Covers the face pull's horizontal abduction for the posterior deltoid with dumbbells; straighter arms, less upper-back rowing. Rests on shared joint action; no EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "face-pull",
+   "to": "machine-reverse-fly",
+   "quality": "acceptable",
+   "rationale": "Covers the face pull's horizontal abduction for the posterior deltoid on a machine that EMG shows activates the posterior deltoid well; less upper-back rowing. No EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "face-pull",
+   "to": "prone-t-raise",
+   "quality": "acceptable",
+   "rationale": "EMG shows prone horizontal abduction with external rotation strongly activates both the posterior deltoid and middle trapezius; loading is limited to the arm.",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-pull-apart",
+   "to": "dumbbell-reverse-fly",
+   "quality": "good",
+   "rationale": "EMG: dumbbell reverse flyes gave slightly higher posterior deltoid activity than band reverse flyes, and are easier to load progressively.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-pull-apart",
+   "to": "cable-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid against cables, with easier load progression. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "bergquist-2018-bands-single-joint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-pull-apart",
+   "to": "machine-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid on a machine, which EMG shows activates the posterior deltoid well. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-pull-apart",
+   "to": "prone-t-raise",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid with no equipment; EMG shows high posterior deltoid and middle trapezius activity in prone horizontal abduction, but loading is limited.",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-pull-apart",
+   "to": "face-pull",
+   "quality": "acceptable",
+   "rationale": "Horizontal abduction with the elbows bent plus scapular retraction on a cable, so the upper back shares more of the work. No EMG study of the face pull found.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "ourieff-2023-trapezius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "prone-t-raise",
+   "to": "dumbbell-reverse-fly",
+   "quality": "good",
+   "rationale": "The same horizontal abduction, bent over with light dumbbells so it can be loaded. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "reinold-2004-external-rotation-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "prone-t-raise",
+   "to": "machine-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid on a machine, which EMG shows activates the posterior deltoid well. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "prone-t-raise",
+   "to": "cable-reverse-fly",
+   "quality": "good",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid against cables. No head-to-head trial.",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "prone-t-raise",
+   "to": "band-pull-apart",
+   "quality": "acceptable",
+   "rationale": "Same shoulder horizontal abduction for the posterior deltoid, standing with a band; band reverse flyes were a feasible alternative to dumbbells on EMG.",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint",
+    "schoenfeld-2013-reverse-fly-hand-position"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "EMG: an EZ bar gave somewhat higher biceps and brachioradialis activity than dumbbells, and straight and EZ bars differed little; all are supinated-grip curls for the same muscles.",
+   "citationIds": [
+    "marcolin-2018-curl-variants"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis against a cable. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "preacher-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with the upper arm supported; preacher curl EMG shows high biceps activation over a shorter part of the range than a standing curl.",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls",
+    "tiwana-2024-biceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "hammer-curl",
+   "quality": "acceptable",
+   "rationale": "EMG: a neutral (hammer) grip gave lower biceps excitation than a supinated grip, so it is a step down for the biceps specifically.",
+   "citationIds": [
+    "coratella-2023-curl-handgrips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a band. Elastic tubes and dumbbells gave similar muscle synergies in elbow flexion on EMG, but their loads are not interchangeable.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-curl",
+   "to": "chin-up",
+   "quality": "acceptable",
+   "rationale": "A multi-joint pull with high biceps EMG. The closest trials are mixed: pulldowns matched curls for elbow flexor growth, dumbbell rows did not. Chin-ups themselves were not tested.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "gentil-2015-single-vs-multi-joint",
+    "mannarino-2021-row-vs-curl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "EMG: straight and EZ bars gave biceps activity at least as high as dumbbell curls; all are supinated-grip curls for the same muscles.",
+   "citationIds": [
+    "marcolin-2018-curl-variants"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "incline-dumbbell-curl",
+   "quality": "good",
+   "rationale": "EMG: incline and standard dumbbell curls gave similar biceps activation patterns through the whole range. Still needs dumbbells.",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis against a cable. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "preacher-curl",
+   "quality": "acceptable",
+   "rationale": "EMG: the dumbbell preacher curl gave high biceps activation over a shorter part of the range than the standard dumbbell curl.",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "hammer-curl",
+   "quality": "acceptable",
+   "rationale": "EMG: a neutral (hammer) grip gave lower biceps excitation than a supinated grip, so it is a step down for the biceps specifically. Still needs dumbbells.",
+   "citationIds": [
+    "coratella-2023-curl-handgrips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "dumbbell-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "EMG: elastic tubes and dumbbells gave similar muscle synergies in elbow flexion, but their loads are not interchangeable, so match effort rather than weight.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "preacher-curl",
+   "quality": "good",
+   "rationale": "A 12-week trial found similar total elbow flexor growth; biceps grew slightly more with incline curls, brachialis and brachioradialis slightly more with preacher curls. An earlier trial favoured the preacher curl distally.",
+   "citationIds": [
+    "kobayashi-2026-incline-vs-preacher",
+    "zabaleta-korta-2023-regional-hypertrophy"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "EMG: incline and standard dumbbell curls gave similar biceps activation patterns through the whole range; no adjustable bench needed.",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis; in a trial of cable curls, shoulder angle (extended versus flexed) did not change biceps or brachialis growth.",
+   "citationIds": [
+    "attarieh-2025-preacher-vs-bayesian",
+    "tiwana-2024-biceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a bar, without the shoulder-extended start position. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "marcolin-2018-curl-variants"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "incline-dumbbell-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a band. Elastic tubes and dumbbells gave similar muscle synergies in elbow flexion on EMG, but their loads are not interchangeable.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hammer-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "EMG: a supinated grip gave higher biceps and brachioradialis excitation than the neutral hammer grip, so nothing targeted is lost. Still needs dumbbells.",
+   "citationIds": [
+    "coratella-2023-curl-handgrips"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "hammer-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "Elbow flexion with a supinated grip; EMG found higher biceps and brachioradialis excitation supinated than neutral.",
+   "citationIds": [
+    "coratella-2023-curl-handgrips",
+    "marcolin-2018-curl-variants"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hammer-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Elbow flexion for the biceps, brachialis and brachioradialis against a cable. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy",
+    "lung-2024-brachioradialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hammer-curl",
+   "to": "preacher-curl",
+   "quality": "acceptable",
+   "rationale": "Elbow flexion with the upper arm supported; in one trial preacher curls grew the brachialis and brachioradialis slightly more than incline curls. No hammer curl comparison.",
+   "citationIds": [
+    "kobayashi-2026-incline-vs-preacher",
+    "lung-2024-brachioradialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hammer-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Elbow flexion for the same muscles with a band, which can be held with a neutral grip. Elastic tubes and dumbbells gave similar muscle synergies in elbow flexion on EMG, but their loads are not interchangeable.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lung-2024-brachioradialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "incline-dumbbell-curl",
+   "quality": "good",
+   "rationale": "A 12-week trial found similar total elbow flexor growth; biceps grew slightly more with incline curls, brachialis and brachioradialis slightly more with preacher curls. An earlier trial favoured the preacher curl distally.",
+   "citationIds": [
+    "kobayashi-2026-incline-vs-preacher",
+    "zabaleta-korta-2023-regional-hypertrophy"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis; in a trial of cable curls, shoulder angle (flexed as in a preacher curl versus extended) did not change biceps or brachialis growth.",
+   "citationIds": [
+    "attarieh-2025-preacher-vs-bayesian",
+    "tiwana-2024-biceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "dumbbell-curl",
+   "quality": "acceptable",
+   "rationale": "EMG: the standard dumbbell curl keeps biceps activation high through more of the range, but is hardest at a different point than the preacher curl.",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "barbell-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis standing, without the arm support; the hardest point of the lift moves away from the stretched position. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "oliveira-2009-shoulder-position-curls"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "preacher-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a band, which is hardest at the top rather than the stretched position. Elastic tubes and dumbbells gave similar muscle synergies in elbow flexion on EMG, but their loads are not interchangeable.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with dumbbells. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a bar. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-curl",
+   "to": "preacher-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with the upper arm supported; in a trial of cable curls, a preacher (shoulder-flexed) position gave similar growth to a shoulder-extended one.",
+   "citationIds": [
+    "attarieh-2025-preacher-vs-bayesian",
+    "tiwana-2024-biceps-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a band; elastic and conventional resistance gave similar strength gains in a meta-analysis, but tension is harder to match and progress.",
+   "citationIds": [
+    "lopes-2019-elastic-vs-conventional",
+    "martin-ruiz-2026-dumbbells-elastic-tubes"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "preacher-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with the upper arms supported on a pad. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with dumbbells. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a bar. No head-to-head trial. A meta-analysis found similar hypertrophy from free weights and machines overall.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "haugen-2023-free-weight-vs-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis against a cable. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "band-curl",
+   "quality": "acceptable",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a band; elastic and conventional resistance gave similar strength gains in a meta-analysis, but tension is harder to match and progress.",
+   "citationIds": [
+    "lopes-2019-elastic-vs-conventional",
+    "martin-ruiz-2026-dumbbells-elastic-tubes"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-biceps-curl",
+   "to": "chin-up",
+   "quality": "acceptable",
+   "rationale": "A multi-joint pull with high biceps EMG. The closest trials are mixed: pulldowns matched curls for elbow flexor growth, dumbbell rows did not. Chin-ups themselves were not tested.",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "gentil-2015-single-vs-multi-joint",
+    "mannarino-2021-row-vs-curl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-curl",
+   "to": "dumbbell-curl",
+   "quality": "good",
+   "rationale": "EMG: elastic tubes and dumbbells gave similar muscle synergies in elbow flexion; dumbbells make the load easier to set and progress.",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "band-curl",
+   "to": "cable-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis against a cable, with easier load progression. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-curl",
+   "to": "barbell-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis with a bar, with easier load progression. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "band-curl",
+   "to": "machine-biceps-curl",
+   "quality": "good",
+   "rationale": "Same elbow flexion for the biceps and brachialis on a machine, with easier load progression. No head-to-head trial.",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "lopes-2019-elastic-vs-conventional"
+   ],
+   "evidence": "joint_action"
+  }
+ ],
+ "muscles": [
+  {
+   "scope": "pattern:vertical_pull",
+   "citationIds": [
+    "di-fonza-2026-latissimus-emg-review",
+    "youdas-2010-pullup-chinup-emg",
+    "lusk-2010-pulldown-grip-orientation",
+    "signorile-2002-pulldown-hand-positions",
+    "andersen-2014-pulldown-grip-width",
+    "mitchell-2024-extrinsic-back-muscles"
+   ]
+  },
+  {
+   "scope": "pattern:horizontal_pull",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "fenwick-2009-rowing-exercises",
+    "youdas-2016-inverted-row-emg",
+    "padovan-2025-seated-row-grip",
+    "ourieff-2023-trapezius-anatomy",
+    "mitchell-2024-extrinsic-back-muscles"
+   ]
+  },
+  {
+   "scope": "pattern:shoulder_horizontal_abduction",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint",
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg",
+    "ourieff-2023-trapezius-anatomy"
+   ]
+  },
+  {
+   "scope": "pattern:elbow_flexion",
+   "citationIds": [
+    "tiwana-2024-biceps-anatomy",
+    "plantz-2023-brachialis-anatomy",
+    "lung-2024-brachioradialis-anatomy",
+    "coratella-2023-curl-handgrips",
+    "kobayashi-2026-incline-vs-preacher"
+   ]
+  },
+  {
+   "scope": "exercise:lat-pulldown",
+   "citationIds": [
+    "andersen-2014-pulldown-grip-width",
+    "lusk-2010-pulldown-grip-orientation",
+    "signorile-2002-pulldown-hand-positions",
+    "lehman-2004-latissimus-exercise-variations",
+    "gentil-2015-single-vs-multi-joint",
+    "gentil-2013-adding-single-joint"
+   ]
+  },
+  {
+   "scope": "exercise:pull-up",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "dickie-2017-pullup-variations",
+    "rabello-2024-deltoid-activation-review"
+   ]
+  },
+  {
+   "scope": "exercise:chin-up",
+   "citationIds": [
+    "youdas-2010-pullup-chinup-emg",
+    "dickie-2017-pullup-variations"
+   ]
+  },
+  {
+   "scope": "exercise:band-lat-pulldown",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-pullover",
+   "citationIds": [
+    "marchetti-2011-pullover-emg"
+   ]
+  },
+  {
+   "scope": "exercise:seated-cable-row",
+   "citationIds": [
+    "lehman-2004-latissimus-exercise-variations",
+    "padovan-2025-seated-row-grip",
+    "franke-2015-deltoid-single-multijoint"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-bent-over-row",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "saeterbakken-2015-row-core-activation"
+   ]
+  },
+  {
+   "scope": "exercise:inverted-row",
+   "citationIds": [
+    "fenwick-2009-rowing-exercises",
+    "youdas-2016-inverted-row-emg",
+    "aguilera-castells-2020-suspension-review",
+    "rabello-2024-deltoid-activation-review"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-row",
+   "citationIds": [
+    "mannarino-2021-row-vs-curl"
+   ]
+  },
+  {
+   "scope": "exercise:band-row",
+   "citationIds": [
+    "iversen-2017-bands-multi-joint"
+   ]
+  },
+  {
+   "scope": "exercise:machine-reverse-fly",
+   "citationIds": [
+    "schoenfeld-2013-reverse-fly-hand-position",
+    "franke-2015-deltoid-single-multijoint"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-reverse-fly",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint"
+   ]
+  },
+  {
+   "scope": "exercise:band-pull-apart",
+   "citationIds": [
+    "bergquist-2018-bands-single-joint"
+   ]
+  },
+  {
+   "scope": "exercise:prone-t-raise",
+   "citationIds": [
+    "reinold-2004-external-rotation-emg",
+    "ekstrom-2003-trapezius-serratus-emg"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-curl",
+   "citationIds": [
+    "marcolin-2018-curl-variants",
+    "coratella-2023-curl-handgrips"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-curl",
+   "citationIds": [
+    "marcolin-2018-curl-variants",
+    "oliveira-2009-shoulder-position-curls",
+    "mannarino-2021-row-vs-curl"
+   ]
+  },
+  {
+   "scope": "exercise:incline-dumbbell-curl",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls",
+    "kobayashi-2026-incline-vs-preacher",
+    "zabaleta-korta-2023-regional-hypertrophy"
+   ]
+  },
+  {
+   "scope": "exercise:preacher-curl",
+   "citationIds": [
+    "oliveira-2009-shoulder-position-curls",
+    "kobayashi-2026-incline-vs-preacher",
+    "zabaleta-korta-2023-regional-hypertrophy",
+    "attarieh-2025-preacher-vs-bayesian",
+    "pedrosa-2023-initial-rom-curl"
+   ]
+  },
+  {
+   "scope": "exercise:hammer-curl",
+   "citationIds": [
+    "coratella-2023-curl-handgrips"
+   ]
+  },
+  {
+   "scope": "exercise:cable-curl",
+   "citationIds": [
+    "attarieh-2025-preacher-vs-bayesian"
+   ]
+  },
+  {
+   "scope": "exercise:band-curl",
+   "citationIds": [
+    "martin-ruiz-2026-dumbbells-elastic-tubes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+== gym-builder: 0 citations, 0 with PMID
+== availability: 0 citations, 0 with PMID
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+== planner: 211 citations, 211 with PMID
+== load: 65 citations, 65 with PMID
+== tutorials: 153 citations, 152 with PMID
+== form-check: 0 citations, 0 with PMID
+
+0 citations with problems out of 429; 1 verified citations have no PMID (not checked here).

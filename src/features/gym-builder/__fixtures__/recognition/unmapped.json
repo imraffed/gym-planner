@@ -1,0 +1,8 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "unmapped", "name": "Reverse hyper machine", "count": 1, "confidence": 0.8, "why": "Raised pad with a swinging pendulum arm loaded with plates below it." },
+    { "photo_index": 1, "type_id": "lat-pulldown-machine", "name": "Lat pulldown", "count": 1, "confidence": 0.91, "why": "High pulley over a seat with thigh pads and a weight stack." },
+    { "photo_index": 1, "type_id": "unmapped", "name": "Punching bag", "count": 2, "confidence": 0.95, "why": "Two heavy bags hanging from a ceiling rail." }
+  ],
+  "notes": ["The machine in the far left corner is cut off by the edge of the photo."]
+}

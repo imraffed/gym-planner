@@ -1,0 +1,11 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "treadmill", "name": "Treadmill", "count": 0, "confidence": 1.7, "why": "count 0 and confidence above 1" },
+    { "photo_index": 2, "type_id": "elliptical", "name": "Elliptical", "count": -3, "confidence": -0.2, "why": "negative count and confidence" },
+    { "photo_index": 3, "type_id": "air-bike", "name": "Air bike", "count": 2.6, "confidence": 0.9, "why": "fractional count" },
+    { "photo_index": 9, "type_id": "stair-climber", "name": "Stair climber", "count": 5000, "confidence": 0.9, "why": "photo index beyond the photos sent, huge count" },
+    { "photo_index": 0, "type_id": "rowing-ergometer", "name": "Rower", "count": "three", "confidence": "high", "why": "photo index 0, non-numeric count and confidence" },
+    { "photo_index": 1.5, "type_id": "ski-ergometer", "name": "Ski erg", "count": null, "confidence": null, "why": "fractional photo index, nulls" }
+  ],
+  "notes": []
+}

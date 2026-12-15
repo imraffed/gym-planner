@@ -1,0 +1,948 @@
+{
+  "region": "Hip abduction/adduction accessories, jumping/conditioning, carries and trunk rotation",
+  "citations": [
+    {
+      "id": "cambridge-2012-band-placement-gluteal",
+      "authors": "Cambridge ED, Sidorkewicz N, Ikeda DM, McGill SM",
+      "year": 2012,
+      "title": "Progressive hip rehabilitation: the effects of resistance band placement on gluteal activation during two common exercises.",
+      "journal": "Clin Biomech (Bristol)",
+      "doi": "10.1016/j.clinbiomech.2012.03.002",
+      "pmid": "22464817",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22464817/",
+      "studyType": "emg",
+      "supports": "During banded 'monster' and 'sumo' walks, moving the band from knees to ankles to feet progressively raised gluteus medius EMG, and gluteus maximus was preferentially activated only with the band around the feet.",
+      "verified": true,
+      "evidenceExcerpt": "Gluteus medius demonstrated a progressive activation moving distally between band placements. Gluteus maximus was preferentially activated only during the foot placement.",
+      "note": "Nine healthy men, convenience sample, surface EMG. TFL activity rose from knee to ankle placement but not from ankle to foot. EMG amplitude only; no training outcome."
+    },
+    {
+      "id": "lewis-2018-side-step-band-position",
+      "authors": "Lewis CL, Foley HD, Lee TS, Berry JW",
+      "year": 2018,
+      "title": "Hip-Muscle Activity in Men and Women During Resisted Side Stepping With Different Band Positions.",
+      "journal": "J Athl Train",
+      "doi": "10.4085/1062-6050-46-16",
+      "pmid": "30615490",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30615490/",
+      "studyType": "emg",
+      "supports": "In resisted side stepping, gluteus maximus and medius EMG increased as the band moved from knees to ankles to feet, while TFL EMG increased only from knees to ankles.",
+      "verified": true,
+      "evidenceExcerpt": "Placing the band around the feet elicited more activity in the gluteal muscles without increasing TFL activity, compared with the ankles.",
+      "note": "22 healthy adults (11 men, 11 women), surface EMG, stance and moving limbs. PubMed lists J Athl Train 2018 Nov (Epub 2019). Consistent with Cambridge 2012 from a different lab."
+    },
+    {
+      "id": "berry-2015-side-step-posture",
+      "authors": "Berry JW, Lee TS, Foley HD, Lewis CL",
+      "year": 2015,
+      "title": "Resisted Side Stepping: The Effect of Posture on Hip Abductor Muscle Activation.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2015.5888",
+      "pmid": "26161629",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26161629/",
+      "studyType": "emg",
+      "supports": "During resisted side stepping with an ankle band, gluteal EMG was higher and TFL EMG lower in a squat posture than standing upright, and all three hip abductors were more active in the stance (standing) limb than the moving limb.",
+      "verified": true,
+      "evidenceExcerpt": "Gluteal muscle activity was higher, whereas tensor fascia lata activity was lower, in the squat posture; EMG amplitude was higher in the stance limb than the moving limb.",
+      "note": "24 healthy adults, surface EMG and kinematics, band at the ankles only."
+    },
+    {
+      "id": "mcbeth-2012-side-lying-hip-exercises",
+      "authors": "McBeth JM, Earl-Boehm JE, Cobb SC, Huddleston WE",
+      "year": 2012,
+      "title": "Hip muscle activity during 3 side-lying hip-strengthening exercises in distance runners.",
+      "journal": "J Athl Train",
+      "doi": "10.4085/1062-6050-47.1.15",
+      "pmid": "22488226",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22488226/",
+      "studyType": "emg",
+      "supports": "In side-lying hip abduction with a neutral hip, gluteus medius EMG (about 70% MVIC) exceeded TFL EMG; when external rotation was added, TFL EMG exceeded gluteus medius EMG.",
+      "verified": true,
+      "evidenceExcerpt": "For hip abduction, GMed 70.1% and TFL 54.3% MVIC; for abduction with external rotation, TFL (70.9%) was more active than GMed (53.0%).",
+      "note": "20 healthy runners, ankle weight of 5% body mass, surface EMG. Authors conclude plain side-lying abduction is preferred when targeting gluteus medius."
+    },
+    {
+      "id": "lee-2013-hip-rotation-side-lying-abduction",
+      "authors": "Lee JH, Cynn HS, Choi SA, Yoon TL, Jeong HJ",
+      "year": 2013,
+      "title": "Effects of different hip rotations on gluteus medius and tensor fasciae latae muscle activity during isometric side-lying hip abduction.",
+      "journal": "J Sport Rehabil",
+      "doi": "10.1123/jsr.22.4.301",
+      "pmid": "23921296",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23921296/",
+      "studyType": "emg",
+      "supports": "During isometric side-lying hip abduction, medially (internally) rotating the hip gave greater gluteus medius EMG and a higher gluteus medius:TFL ratio than neutral or lateral rotation; lateral rotation gave greater TFL EMG than neutral.",
+      "verified": true,
+      "evidenceExcerpt": "Medial rotation showed significantly greater Gmed activation than neutral or lateral rotation; lateral rotation showed significantly greater TFL activation than neutral.",
+      "note": "20 healthy university students, isometric holds, surface EMG. Dynamic repetitions were not tested."
+    },
+    {
+      "id": "lee-2014-hip-rotation-gmed-weakness",
+      "authors": "Lee JH, Cynn HS, Kwon OY, Yi CH, Yoon TL, Choi WJ, et al.",
+      "year": 2014,
+      "title": "Different hip rotations influence hip abductor muscles activity during isometric side-lying hip abduction in subjects with gluteus medius weakness.",
+      "journal": "J Electromyogr Kinesiol",
+      "doi": "10.1016/j.jelekin.2014.01.008",
+      "pmid": "24560168",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24560168/",
+      "studyType": "emg",
+      "supports": "In people with gluteus medius weakness, isometric side-lying abduction with hip medial rotation gave greater gluteus medius EMG than neutral, and lateral rotation gave greater TFL EMG than neutral.",
+      "verified": true,
+      "evidenceExcerpt": "Gmed EMG activity was significantly greater with medial rotation than neutral. TFL EMG activity was significantly greater with lateral rotation than neutral.",
+      "note": "19 subjects with gluteus medius weakness, isometric, surface EMG. Same lab as Lee 2013; consistent direction of effect."
+    },
+    {
+      "id": "distefano-2009-gluteal-activation-exercises",
+      "authors": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA",
+      "year": 2009,
+      "title": "Gluteal muscle activation during common therapeutic exercises.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2009.2796",
+      "pmid": "19574661",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19574661/",
+      "studyType": "emg",
+      "supports": "Side-lying hip abduction produced the highest gluteus medius EMG (81% MVIC) of 12 exercises tested, and the lateral band walk produced low gluteus maximus EMG (27% MVIC).",
+      "verified": true,
+      "evidenceExcerpt": "Gluteus medius activity was significantly greater during side-lying hip abduction (81% MVIC) than clams, lunges and hops; lateral band walk gluteus maximus 27% MVIC.",
+      "note": "21 healthy, physically active subjects, surface EMG. Large between-subject SDs (e.g. 81 +/- 42%)."
+    },
+    {
+      "id": "selkowitz-2013-gluteal-vs-tfl-fine-wire",
+      "authors": "Selkowitz DM, Beneck GJ, Powers CM",
+      "year": 2013,
+      "title": "Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2013.4116",
+      "pmid": "23160432",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23160432/",
+      "studyType": "emg",
+      "supports": "With fine-wire EMG, gluteus medius and superior gluteus maximus were both more active than TFL during quadruped hip extension (knee flexed or extending), sidestepping, the clam and bridging.",
+      "verified": true,
+      "evidenceExcerpt": "Both gluteal muscles were significantly more active than the TFL in bridging, quadruped hip extension, the clam, sidestepping, and squatting.",
+      "note": "20 healthy persons, fine-wire electrodes, 11 exercises. The gluteal-to-TFL index is descriptive, not a statistical test."
+    },
+    {
+      "id": "macadam-2015-gluteal-emg-abduction-review",
+      "authors": "Macadam P, Cronin J, Contreras B",
+      "year": 2015,
+      "title": "AN EXAMINATION OF THE GLUTEAL MUSCLE ACTIVITY ASSOCIATED WITH DYNAMIC HIP ABDUCTION AND HIP EXTERNAL ROTATION EXERCISE: A SYSTEMATIC REVIEW.",
+      "journal": "Int J Sports Phys Ther",
+      "doi": "",
+      "pmid": "26491608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26491608/",
+      "studyType": "systematic_review",
+      "supports": "Across 23 EMG studies, gluteus medius activity was highest (81-103% MVIC) in the side bridge with hip abduction, standing hip abduction with elastic resistance at the ankle, and side-lying hip abduction.",
+      "verified": true,
+      "evidenceExcerpt": "Gmed activity was highest during side bridge with hip abduction, standing hip abduction with elastic resistance at the ankle and side lying hip abduction (81 to 103% MVIC).",
+      "note": "No DOI shown on PubMed (PMCID PMC4595911). Authors caution that MVIC methods and technique varied between studies. Does not cover the seated abduction machine."
+    },
+    {
+      "id": "moore-2020-gluteus-medius-minimus-meta-analysis",
+      "authors": "Moore D, Semciw AI, Pizzari T",
+      "year": 2020,
+      "title": "A SYSTEMATIC REVIEW AND META-ANALYSIS OF COMMON THERAPEUTIC EXERCISES THAT GENERATE HIGHEST MUSCLE ACTIVITY IN THE GLUTEUS MEDIUS AND GLUTEUS MINIMUS SEGMENTS.",
+      "journal": "Int J Sports Phys Ther",
+      "doi": "10.26603/ijspt20200856",
+      "pmid": "33344003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33344003/",
+      "studyType": "meta_analysis",
+      "supports": "Side-lying hip abduction with hip internal rotation, standing hip abduction with added resistance and the resisted side-step were among exercises generating high (>40% MVIC) EMG in the middle gluteus medius.",
+      "verified": true,
+      "evidenceExcerpt": "For the middle GMed segment: side-lying hip abduction with hip internal rotation; standing hip abduction with added resistance; and resisted side-step generated at least high activity.",
+      "note": "56 studies included; 'high' defined as >40% MVIC. Rehabilitation framing; does not cover the seated abduction machine."
+    },
+    {
+      "id": "reiman-2012-gluteal-activation-literature-review",
+      "authors": "Reiman MP, Bolgla LA, Loudon JK",
+      "year": 2012,
+      "title": "A literature review of studies evaluating gluteus maximus and gluteus medius activation during rehabilitation exercises.",
+      "journal": "Physiother Theory Pract",
+      "doi": "10.3109/09593985.2011.604981",
+      "pmid": "22007858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22007858/",
+      "studyType": "narrative_review",
+      "supports": "Not used for any claim.",
+      "verified": false,
+      "evidenceExcerpt": "Abstract describes the scope of the review (anatomy, moment arms, EMG interpretation) but reports no specific findings.",
+      "note": "PubMed record fetched and metadata confirmed, but the abstract states no exercise-specific result, so it cannot support a claim sentence without the full text. Marked unverified for that reason."
+    },
+    {
+      "id": "serner-2014-hip-adduction-emg",
+      "authors": "Serner A, Jakobsen MD, Andersen LL, Hölmich P, Sundstrup E, Thorborg K",
+      "year": 2014,
+      "title": "EMG evaluation of hip adduction exercises for soccer players: implications for exercise selection in prevention and treatment of groin injuries.",
+      "journal": "Br J Sports Med",
+      "doi": "10.1136/bjsports-2012-091746",
+      "pmid": "23511698",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23511698/",
+      "studyType": "emg",
+      "supports": "Peak adductor longus EMG varied widely (14% to 108% of MVC) across eight hip adduction exercises; the Copenhagen adduction and hip adduction with an elastic band were identified as dynamic high-intensity exercises.",
+      "verified": true,
+      "evidenceExcerpt": "Peak nEMG of adductor longus ranged from 14% to 108%. The Copenhagen Adduction and the hip adduction with an elastic band are dynamic high-intensity exercises.",
+      "note": "40 healthy male elite soccer players, surface EMG. The abstract does not say which exercise gave which value and does not report on a selectorised adduction machine or cable adduction."
+    },
+    {
+      "id": "ishoi-2016-copenhagen-adduction-rct",
+      "authors": "Ishøi L, Sørensen CN, Kaae NM, Jørgensen LB, Hölmich P, Serner A",
+      "year": 2016,
+      "title": "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial.",
+      "journal": "Scand J Med Sci Sports",
+      "doi": "10.1111/sms.12585",
+      "pmid": "26589483",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26589483/",
+      "studyType": "rct",
+      "supports": "An 8-week progressive Copenhagen adduction programme increased eccentric hip adduction strength by 35.7% in sub-elite U-19 footballers, with no change in controls.",
+      "verified": true,
+      "evidenceExcerpt": "The intervention group demonstrated a 35.7% increase in eccentric hip adduction strength; compliance was 91.25%, and median muscle soreness ranged from 0 to 2.",
+      "note": "24 U-19 sub-elite football players, supervised, in-season. Small sample. Eccentric hip abduction strength also rose 20.3%."
+    },
+    {
+      "id": "haroy-2019-adductor-strengthening-rct",
+      "authors": "Harøy J, Clarsen B, Wiger EG, Øyen MG, Serner A, Thorborg K, et al.",
+      "year": 2019,
+      "title": "The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial.",
+      "journal": "Br J Sports Med",
+      "doi": "10.1136/bjsports-2017-098937",
+      "pmid": "29891614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29891614/",
+      "studyType": "rct",
+      "supports": "A single-exercise programme based on the Copenhagen adduction exercise, with three progression levels, lowered the risk of self-reported groin problems by 41% in male semi-professional footballers.",
+      "verified": true,
+      "evidenceExcerpt": "The risk of reporting groin problems was 41% lower in the intervention group (OR 0.59, 95% CI 0.40 to 0.86).",
+      "note": "Cluster RCT, 35 teams, 652 male players. Outcome is self-reported prevalence of groin problems, in football only; do not generalise to gym-goers or to women. Programme used three progression levels."
+    },
+    {
+      "id": "van-dyk-2019-nordic-hamstring-meta-analysis",
+      "authors": "van Dyk N, Behan FP, Whiteley R",
+      "year": 2019,
+      "title": "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes.",
+      "journal": "Br J Sports Med",
+      "doi": "10.1136/bjsports-2018-100045",
+      "pmid": "30808663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30808663/",
+      "studyType": "meta_analysis",
+      "supports": "Across 15 studies, injury-prevention programmes that included the Nordic hamstring exercise had about half the hamstring injury rate of controls (risk ratio 0.49).",
+      "verified": true,
+      "evidenceExcerpt": "Overall injury risk ratio of 0.49 (95% CI 0.32 to 0.74) in favour of programmes including the NHE.",
+      "note": "Athletes across multiple sports, women and men. RCT-only pooled RR 0.52; low-risk-of-bias RR 0.55. The abstract contains no technique instructions. Evidence is for programmes including the Nordic, in athletes."
+    },
+    {
+      "id": "mcallister-2014-hamstring-exercise-emg",
+      "authors": "McAllister MJ, Hammond KG, Schilling BK, Ferreria LC, Reed JP, Weiss LW",
+      "year": 2014,
+      "title": "Muscle activation during various hamstring exercises.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000000302",
+      "pmid": "24149748",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+      "studyType": "emg",
+      "supports": "Among the leg curl, good morning, glute-ham raise and Romanian deadlift at 85% 1RM, hamstring EMG was highest in the glute-ham raise and Romanian deadlift, and semitendinosus was more active than biceps femoris in all four.",
+      "verified": true,
+      "evidenceExcerpt": "The ST is substantially more active than the BF among all exercises, and hamstring activity was maximized in the RDL and glute-ham raise.",
+      "note": "12 weight-trained men, single repetitions at 85% 1RM, surface EMG. EMG amplitude only."
+    },
+    {
+      "id": "pereira-2024-reverse-nordic-quadriceps-emg",
+      "authors": "Pereira NDS, Chaffe LP, Marques MI, Guimarães RF, Geremia JM, Vaz MA, et al.",
+      "year": 2024,
+      "title": "Reverse Nordic Curl Does Not Generate Superior Eccentric Activation of the Quadriceps Muscle Than Bodyweight Squat-Based Exercises.",
+      "journal": "J Sport Rehabil",
+      "doi": "10.1123/jsr.2023-0431",
+      "pmid": "39214520",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39214520/",
+      "studyType": "emg",
+      "supports": "The bodyweight reverse Nordic curl gave eccentric rectus femoris and vastus medialis EMG similar to bodyweight single-leg squat, Bulgarian squat and lunge, and lower vastus lateralis EMG than the single-leg squat.",
+      "verified": true,
+      "evidenceExcerpt": "RNC generated similar rectus femoris and vastus medialis eccentric activation compared with the squat-based exercises, and lower vastus lateralis activation than single-leg squat.",
+      "note": "23 healthy volunteers, bodyweight only, cross-sectional surface EMG. The reverse Nordic was performed through less knee-flexion range than the squat exercises. EMG is not muscle length or strain."
+    },
+    {
+      "id": "hewett-2005-knee-valgus-acl-prospective",
+      "authors": "Hewett TE, Myer GD, Ford KR, Heidt RS Jr, Colosimo AJ, McLean SG, et al.",
+      "year": 2005,
+      "title": "Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate ligament injury risk in female athletes: a prospective study.",
+      "journal": "Am J Sports Med",
+      "doi": "10.1177/0363546504269591",
+      "pmid": "15722287",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15722287/",
+      "studyType": "cohort",
+      "supports": "In a prospective study of 205 female athletes, the 9 who later ruptured an ACL had landed with greater knee abduction (valgus) angle and moment and about 20% higher ground reaction force at screening.",
+      "verified": true,
+      "evidenceExcerpt": "ACL-injured athletes had 8 degrees greater knee abduction angle at landing, 2.5 times greater knee abduction moment and 20% higher ground reaction force.",
+      "note": "Only 9 injury cases; female soccer, basketball and volleyball players; jump-landing screening task. An association in one cohort, not proof that cueing 'knees out' prevents injury, and not evidence about gym box jumps specifically."
+    },
+    {
+      "id": "milner-2012-verbal-instruction-landing",
+      "authors": "Milner CE, Fairbrother JT, Srivatsan A, Zhang S",
+      "year": 2012,
+      "title": "Simple verbal instruction improves knee biomechanics during landing in female athletes.",
+      "journal": "Knee",
+      "doi": "10.1016/j.knee.2011.05.005",
+      "pmid": "21676618",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21676618/",
+      "studyType": "crossover",
+      "supports": "Simply instructing recreational female athletes to 'land softly' immediately reduced peak vertical ground reaction force and increased peak knee flexion when landing from a countermovement jump.",
+      "verified": true,
+      "evidenceExcerpt": "The instruction to land softly reduced peak vertical ground reaction force and increased peak knee flexion compared to the control condition.",
+      "note": "Adult female recreational athletes; immediate effect within one session; counterbalanced crossover. Measures landing mechanics, not injuries."
+    },
+    {
+      "id": "welling-2017-landing-instruction-retention",
+      "authors": "Welling W, Benjaminse A, Gokeler A, Otten B",
+      "year": 2017,
+      "title": "RETENTION OF MOVEMENT TECHNIQUE: IMPLICATIONS FOR PRIMARY PREVENTION OF ACL INJURIES.",
+      "journal": "Int J Sports Phys Ther",
+      "doi": "",
+      "pmid": "29158953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29158953/",
+      "studyType": "rct",
+      "supports": "Athletes given external-focus verbal instructions or video instruction improved jump-landing technique within one short session and retained the change one week later.",
+      "verified": true,
+      "evidenceExcerpt": "Males and females in the external-focus and video instruction groups showed improved landing technique. Retention was achieved after only a short training session.",
+      "note": "40 healthy athletes, 10 per group; lead cited 2016 but PubMed shows 2017. No DOI shown on PubMed (PMCID PMC5675367). The abstract does not report an improvement for the internal-focus group. Kinematic/kinetic outcomes only."
+    },
+    {
+      "id": "ramachandran-2025-nmt-landing-biomechanics-meta",
+      "authors": "Ramachandran AK, Pedley JS, Moeskops S, Oliver JL, Myer GD, Hsiao HI, et al.",
+      "year": 2025,
+      "title": "Influence of Neuromuscular Training Interventions on Jump-Landing Biomechanics and Implications for ACL Injuries in Youth Females: A Systematic Review and Meta-analysis.",
+      "journal": "Sports Med",
+      "doi": "10.1007/s40279-025-02190-w",
+      "pmid": "40246764",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40246764/",
+      "studyType": "meta_analysis",
+      "supports": "In youth females, training interventions of 4 weeks or more increased peak knee flexion and reduced knee valgus motion during jump landings, with small-to-moderate effects; other kinematic and kinetic variables did not change significantly.",
+      "verified": true,
+      "evidenceExcerpt": "Compared with controls, the experimental group had increased peak knee flexion angle (g = 0.58) and reduced knee valgus motion (g = -0.86) post-intervention.",
+      "note": "13 studies, 648 participants under 18; both p values reported as 0.05; three studies high risk of bias. Biomechanical outcomes, not injury counts."
+    },
+    {
+      "id": "myer-2006-plyometric-vs-balance-training",
+      "authors": "Myer GD, Ford KR, McLean SG, Hewett TE",
+      "year": 2006,
+      "title": "The effects of plyometric versus dynamic stabilization and balance training on lower extremity biomechanics.",
+      "journal": "Am J Sports Med",
+      "doi": "10.1177/0363546505281241",
+      "pmid": "16282579",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16282579/",
+      "studyType": "biomechanics",
+      "supports": "Seven weeks of plyometric training in high-school female athletes increased knee flexion at initial contact and at maximum during a drop vertical jump, and both plyometric and balance training reduced lower-extremity valgus measures.",
+      "verified": true,
+      "evidenceExcerpt": "Plyometric training increased initial contact knee flexion and maximum knee flexion during the drop vertical jump. Both plyometric and balance training can reduce lower extremity valgus measures.",
+      "note": "18 high-school female athletes (8 plyometric, 10 balance), no untrained control group. Kinematics only."
+    },
+    {
+      "id": "mcgill-2013-carry-one-hand-vs-two",
+      "authors": "McGill SM, Marshall L, Andersen J",
+      "year": 2013,
+      "title": "Low back loads while walking and carrying: comparing the load carried in one hand or in both hands.",
+      "journal": "Ergonomics",
+      "doi": "10.1080/00140139.2012.752528",
+      "pmid": "23384188",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23384188/",
+      "studyType": "biomechanics",
+      "supports": "Carrying a load in one hand produced more modelled low-back compression than the same load split between two hands; 30 kg in one hand exceeded 2800 N, more than 30 kg in each hand.",
+      "verified": true,
+      "evidenceExcerpt": "30 kg in one hand: low back compression exceeded 2800 N; split between hands 1570 N. 30 kg in each hand produced lower compression than 30 kg in one hand.",
+      "note": "Six participants carrying buckets; EMG-driven spine model; occupational/ergonomics framing. Describes spine load, not injury. Supports the idea that a suitcase carry is a much larger trunk demand per kilogram than a farmer's carry."
+    },
+    {
+      "id": "mcgill-2009-strongman-events",
+      "authors": "McGill SM, McDermott A, Fenwick CM",
+      "year": 2009,
+      "title": "Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e318198f8f7",
+      "pmid": "19528856",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19528856/",
+      "studyType": "biomechanics",
+      "supports": "In an EMG-driven spine-model analysis of strongman events including the farmer's walk and suitcase carry, carrying events challenged different abilities than lifting events, with torso stiffness from muscle cocontraction supporting the spine and pelvis.",
+      "verified": true,
+      "evidenceExcerpt": "The carrying events challenged different abilities than the lifting events, suggesting that loaded carrying would enhance traditional lifting-based strength programs.",
+      "note": "Participants and sample size are not described in the abstract. The quadratus lumborum finding in the abstract refers to the yoke walk, and the highest spine load to the super yoke; the abstract gives no farmer's- or suitcase-carry-specific numbers."
+    },
+    {
+      "id": "mcgill-2009-standing-torso-exercises",
+      "authors": "McGill SM, Karpowicz A, Fenwick CM, Brown SH",
+      "year": 2009,
+      "title": "Exercises for the torso performed in a standing posture: spine and hip motion and motor patterns and spine load.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0b013e3181a0227e",
+      "pmid": "19258883",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19258883/",
+      "studyType": "biomechanics",
+      "supports": "In standing cable and 'functional' torso exercises, abdominal bracing increased spine stiffness at the cost of more spine load, and individual trunk muscle activation stayed modest even when tasks were strenuous.",
+      "verified": true,
+      "evidenceExcerpt": "Abdominal bracing increased spine stiffness at the expense of more spine load. Muscle activation levels were quite modest even though the tasks were quite strenuous.",
+      "note": "Eight healthy men. Exercises were overhead cable pushes, lateral cable walkouts, walkouts, good morning and bowler's squat. The Pallof press and cable woodchop were NOT tested; use only for the general bracing statement."
+    },
+    {
+      "id": "mcgill-2009-spine-stabilization-exercises",
+      "authors": "McGill SM, Karpowicz A",
+      "year": 2009,
+      "title": "Exercises for spine stabilization: motion/motor patterns, stability progressions, and clinical technique.",
+      "journal": "Arch Phys Med Rehabil",
+      "doi": "10.1016/j.apmr.2008.06.026",
+      "pmid": "19154838",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19154838/",
+      "studyType": "emg",
+      "supports": "In the bird dog, side bridge and curl-up, bracing the abdominal wall enhanced oblique activation, and adding movement to the bird-dog posture (drawing squares with the hand/foot) enhanced activation of many muscle groups.",
+      "verified": true,
+      "evidenceExcerpt": "Bracing of the abdominal wall enhanced activation of the obliques; drawing squares with the hand/foot while in the birddog posture enhances activation of many muscle groups.",
+      "note": "Eight healthy men; five repeated with expert correction. Surface EMG and 3D spine posture."
+    },
+    {
+      "id": "callaghan-1998-extensor-exercises-spine-load",
+      "authors": "Callaghan JP, Gunning JL, McGill SM",
+      "year": 1998,
+      "title": "The relationship between lumbar spine load and muscle activity during extensor exercises.",
+      "journal": "Phys Ther",
+      "doi": "10.1093/ptj/78.1.8",
+      "pmid": "9442191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9442191/",
+      "studyType": "biomechanics",
+      "supports": "Single-leg extension with the spine held isometric gave low modelled lumbar load and mild extensor activity; adding contralateral arm extension increased the challenge, and active trunk-extension exercises gave the highest compression.",
+      "verified": true,
+      "evidenceExcerpt": "Single-leg extension tasks appear low-risk given the low spine load. When combined with contralateral arm extensions, the challenge and demand were increased.",
+      "note": "13 young men; EMG-driven L4-5 model. The abstract does not name the body position (quadruped / bird dog) for the leg- and arm-extension tasks; applying it to the bird dog is an editorial mapping. 'Low-risk' is the authors' inference from modelled load, not an injury outcome."
+    },
+    {
+      "id": "ekstrom-2007-core-hip-thigh-emg",
+      "authors": "Ekstrom RA, Donatelli RA, Carp KC",
+      "year": 2007,
+      "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises.",
+      "journal": "J Orthop Sports Phys Ther",
+      "doi": "10.2519/jospt.2007.2471",
+      "pmid": "18560185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/",
+      "studyType": "emg",
+      "supports": "Among nine bodyweight rehabilitation exercises, the quadruped arm/lower-extremity lift (bird dog) produced gluteus maximus EMG high enough that the authors suggest it may help strengthen that muscle; most others stayed below 45% MVIC.",
+      "verified": true,
+      "evidenceExcerpt": "The quadruped arm/lower extremity lift exercise may help strengthen the gluteus maximus muscle. All the other exercises produced EMG levels less than 45% MVIC.",
+      "note": "30 healthy subjects (19 men, 11 women), surface EMG. 'May help strengthen' is inferred from EMG amplitude, not from a training study."
+    },
+    {
+      "id": "calatayud-2015-battle-rope-emg",
+      "authors": "Calatayud J, Martin F, Colado JC, Benítez JC, Jakobsen MD, Andersen LL",
+      "year": 2015,
+      "title": "Muscle Activity During Unilateral vs. Bilateral Battle Rope Exercises.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000000963",
+      "pmid": "25853917",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25853917/",
+      "studyType": "emg",
+      "supports": "Battle rope waves produced 51-73% MVIC EMG in the anterior deltoid, external oblique and lumbar erector spinae; alternating (unilateral) waves gave higher external oblique EMG and double (bilateral) waves gave higher lumbar erector spinae EMG.",
+      "verified": true,
+      "evidenceExcerpt": "OBLIQ activation was significantly greater with the unilateral waves, whereas LUMB signal was significantly higher with the bilateral waves.",
+      "note": "21 volunteers, repeated measures, surface EMG. Gluteus medius EMG was only 14-18% MVIC."
+    },
+    {
+      "id": "ratamess-2015-battling-rope-metabolism",
+      "authors": "Ratamess NA, Smith CR, Beller NA, Kang J, Faigenbaum AD, Bush JA",
+      "year": 2015,
+      "title": "Effects of Rest Interval Length on Acute Battling Rope Exercise Metabolism.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000001053",
+      "pmid": "26049794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26049794/",
+      "studyType": "crossover",
+      "supports": "In 8 x 30-second battling-rope intervals, 1-minute rests produced higher mean oxygen consumption, energy expenditure, heart rate and blood lactate than 2-minute rests.",
+      "verified": true,
+      "evidenceExcerpt": "Mean VO2 was significantly higher during the 1-minute than 2-minute rest protocol; about 50-53% versus 38-41% of VO2max.",
+      "note": "12 men and 10 women, about 21 years old, randomised protocol order. Programming rather than technique evidence. The lead 'Fountaine 2015' could not be found on PubMed and is not included."
+    },
+    {
+      "id": "mullerpatan-2021-rope-skip-joint-loading",
+      "authors": "Mullerpatan R, Shetty T, Singh Y, Agarwal B",
+      "year": 2021,
+      "title": "Lower extremity joint loading during Bounce rope skip in comparison to run and walk.",
+      "journal": "J Bodyw Mov Ther",
+      "doi": "10.1016/j.jbmt.2020.12.014",
+      "pmid": "33992227",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33992227/",
+      "studyType": "biomechanics",
+      "supports": "During basic bounce rope skipping at 105 skips/min, landing vertical ground reaction force and peak hip and knee adductor moments were lower than in running and higher than in walking.",
+      "verified": true,
+      "evidenceExcerpt": "Vertical ground reaction force during rope-skip (landing phase) was lower compared to run; however, it was higher than walk.",
+      "note": "22 healthy women aged 18-25, one cadence, basic two-foot bounce only. 'Joint-protective' is the authors' interpretation of lower loads, not an injury outcome."
+    },
+    {
+      "id": "marchetti-2011-pullover-emg",
+      "authors": "Marchetti PH, Uchida MC",
+      "year": 2011,
+      "title": "Effects of the pullover exercise on the pectoralis major and latissimus dorsi muscles as evaluated by EMG.",
+      "journal": "J Appl Biomech",
+      "doi": "10.1123/jab.27.4.380",
+      "pmid": "21975179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21975179/",
+      "studyType": "emg",
+      "supports": "During a free-weight barbell pullover, pectoralis major EMG was higher than latissimus dorsi EMG.",
+      "verified": true,
+      "evidenceExcerpt": "The barbell pullover exercise emphasized the muscle action of the pectoralis major more than that of the latissimus dorsi.",
+      "note": "Eight healthy men, barbell (not dumbbell) pullover at 30% body weight, 1 set of 10, surface EMG. Small sample; triceps not reported in the abstract. The lead 'Campos 2014' could not be found on PubMed and is not included."
+    },
+    {
+      "id": "juan-recio-2025-pallof-press-postural-control",
+      "authors": "Juan-Recio C, Prat-Luri A, Rondón-Espinosa H, Barbado D, Vera-Garcia FJ",
+      "year": 2025,
+      "title": "Effect of Body Position and Support Surface on the Postural Control Challenge During the Pallof Press Exercise: A Smartphone Accelerometer-Based Study.",
+      "journal": "Medicina (Kaunas)",
+      "doi": "10.3390/medicina61020312",
+      "pmid": "40005429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40005429/",
+      "studyType": "biomechanics",
+      "supports": "In isometric Pallof press variations, pelvic acceleration (a measure of postural control challenge) was higher in tandem stance than kneeling, and highest on an unstable hemisphere ball.",
+      "verified": true,
+      "evidenceExcerpt": "The tandem stance on the floor produced higher lumbopelvic accelerations than the kneeling variation; hemisphere-ball variations imposed higher postural control demands than other surfaces.",
+      "note": "12 physically active participants, elastic band, smartphone accelerometer on the pelvis. Measures pelvic sway, not muscle activity; feet-together standing on the floor was not reported as different from kneeling."
+    },
+    {
+      "id": "cahill-2021-sled-push-load-velocity",
+      "authors": "Cahill MJ, Oliver JL, Cronin JB, Clark KP, Cross MR, Lloyd RS",
+      "year": 2021,
+      "title": "Sled-Push Load-Velocity Profiling and Implications for Sprint Training Prescription in Young Athletes.",
+      "journal": "J Strength Cond Res",
+      "doi": "10.1519/JSC.0000000000003294",
+      "pmid": "31972825",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31972825/",
+      "studyType": "biomechanics",
+      "supports": "Sled-push speed falls linearly as load rises, but the load producing a given slowdown varies widely between athletes (23-42% of body mass for a 25% velocity drop; 69-131% for a 75% drop).",
+      "verified": true,
+      "evidenceExcerpt": "The LV relationship was highly linear (r > 0.96); loads of 23-42% body mass caused a velocity decrement of 25%, 69-131% a decrement of 75%.",
+      "note": "90 male high-school athletes, sprint-training context, radar-measured maximal velocity. This is a load-prescription study, not the sled-push review named in the lead (which was not found); no body-position or kinematic data in the abstract."
+    }
+  ],
+  "claims": [
+    {
+      "exercises": [
+        "banded-lateral-walk"
+      ],
+      "kind": "setup",
+      "statement": "Where you put the band changes the exercise: in EMG studies, glute medius activity rose as the band moved from the knees to the ankles to the feet, and a band around the feet raised glute activity further without a matching rise in the tensor fasciae latae (the front-of-hip abductor).",
+      "citationIds": [
+        "cambridge-2012-band-placement-gluteal",
+        "lewis-2018-side-step-band-position"
+      ]
+    },
+    {
+      "exercises": [
+        "banded-lateral-walk"
+      ],
+      "kind": "cue",
+      "statement": "Stay in a partial squat as you step: glute activity was higher and tensor fasciae latae activity lower in a squat posture than standing tall.",
+      "citationIds": [
+        "berry-2015-side-step-posture"
+      ]
+    },
+    {
+      "exercises": [
+        "banded-lateral-walk"
+      ],
+      "kind": "muscles",
+      "statement": "The standing leg is working too: hip abductor activity was higher in the stance leg than in the leg that steps out, so walk both directions.",
+      "citationIds": [
+        "berry-2015-side-step-posture"
+      ]
+    },
+    {
+      "exercises": [
+        "banded-lateral-walk"
+      ],
+      "kind": "muscles",
+      "statement": "Measured glute maximus activity in the lateral band walk was low (about 27% of maximum), well below single-leg squats and single-leg deadlifts in the same study.",
+      "citationIds": [
+        "distefano-2009-gluteal-activation-exercises"
+      ]
+    },
+    {
+      "exercises": [
+        "side-lying-hip-abduction"
+      ],
+      "kind": "muscles",
+      "statement": "Side-lying hip abduction produced some of the highest glute medius activity measured among common bodyweight hip exercises (roughly 70-80% of maximum in two studies).",
+      "citationIds": [
+        "distefano-2009-gluteal-activation-exercises",
+        "mcbeth-2012-side-lying-hip-exercises",
+        "macadam-2015-gluteal-emg-abduction-review"
+      ]
+    },
+    {
+      "exercises": [
+        "side-lying-hip-abduction"
+      ],
+      "kind": "cue",
+      "statement": "Keep the toes pointing forward or turned slightly down rather than up: turning the leg outward shifted activity toward the tensor fasciae latae, while turning it inward gave higher glute medius activity in isometric tests.",
+      "citationIds": [
+        "lee-2013-hip-rotation-side-lying-abduction",
+        "lee-2014-hip-rotation-gmed-weakness",
+        "mcbeth-2012-side-lying-hip-exercises",
+        "moore-2020-gluteus-medius-minimus-meta-analysis"
+      ]
+    },
+    {
+      "exercises": [
+        "side-lying-hip-abduction"
+      ],
+      "kind": "mistake",
+      "statement": "Letting the top leg roll outward so the toes point at the ceiling: with external rotation added, tensor fasciae latae activity exceeded glute medius activity.",
+      "citationIds": [
+        "mcbeth-2012-side-lying-hip-exercises",
+        "lee-2013-hip-rotation-side-lying-abduction"
+      ]
+    },
+    {
+      "exercises": [
+        "banded-standing-hip-abduction"
+      ],
+      "kind": "muscles",
+      "statement": "Standing hip abduction against elastic (band) resistance at the ankle is among the exercises with the highest recorded glute medius activity; reviews of EMG studies rank it alongside side-lying abduction.",
+      "citationIds": [
+        "macadam-2015-gluteal-emg-abduction-review",
+        "moore-2020-gluteus-medius-minimus-meta-analysis"
+      ]
+    },
+    {
+      "exercises": [
+        "copenhagen-plank",
+        "hip-adduction"
+      ],
+      "kind": "muscles",
+      "statement": "The Copenhagen adduction exercise and band-resisted hip adduction were identified as high-intensity exercises for the adductor longus in an EMG comparison of eight adduction exercises.",
+      "citationIds": [
+        "serner-2014-hip-adduction-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "copenhagen-plank"
+      ],
+      "kind": "muscles",
+      "statement": "Eight weeks of progressive Copenhagen adductions increased eccentric hip adduction strength by about 36% in U-19 footballers (median reported muscle soreness 0 to 2).",
+      "citationIds": [
+        "ishoi-2016-copenhagen-adduction-rct"
+      ]
+    },
+    {
+      "exercises": [
+        "copenhagen-plank"
+      ],
+      "kind": "setup",
+      "statement": "Start with an easier level and progress: the programme that reduced self-reported groin problems by 41% in male footballers used the Copenhagen adduction at three progression levels.",
+      "citationIds": [
+        "haroy-2019-adductor-strengthening-rct"
+      ]
+    },
+    {
+      "exercises": [
+        "nordic-hamstring-curl"
+      ],
+      "kind": "muscles",
+      "statement": "Injury-prevention programmes that include the Nordic hamstring exercise roughly halve hamstring injury rates in athletes (meta-analysis of 15 studies, 8459 athletes).",
+      "citationIds": [
+        "van-dyk-2019-nordic-hamstring-meta-analysis"
+      ]
+    },
+    {
+      "exercises": [
+        "glute-ham-raise"
+      ],
+      "kind": "muscles",
+      "statement": "In a comparison at heavy loads, hamstring activity was highest in the glute-ham raise and Romanian deadlift (versus leg curl and good morning), with the semitendinosus more active than the biceps femoris.",
+      "citationIds": [
+        "mcallister-2014-hamstring-exercise-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "reverse-nordic"
+      ],
+      "kind": "muscles",
+      "statement": "The bodyweight reverse Nordic produced eccentric rectus femoris and vastus medialis activity similar to bodyweight single-leg squat variations, not more.",
+      "citationIds": [
+        "pereira-2024-reverse-nordic-quadriceps-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "glute-kickback",
+        "quadruped-hip-extension"
+      ],
+      "kind": "muscles",
+      "statement": "In quadruped hip extension (knee bent or straightening), fine-wire EMG showed the glute medius and upper glute maximus working harder than the tensor fasciae latae.",
+      "citationIds": [
+        "selkowitz-2013-gluteal-vs-tfl-fine-wire"
+      ]
+    },
+    {
+      "exercises": [
+        "bird-dog"
+      ],
+      "kind": "muscles",
+      "statement": "Bird dog (opposite arm and leg lift) produced enough glute maximus activity that the study authors suggest it may help strengthen that muscle; this is inferred from EMG, not from a training study.",
+      "citationIds": [
+        "ekstrom-2007-core-hip-thigh-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "bird-dog"
+      ],
+      "kind": "cue",
+      "statement": "Hold the spine still and move from the hip and shoulder: leg extension with the spine held isometric gave low modelled spine load, and adding the opposite arm increased the challenge.",
+      "citationIds": [
+        "callaghan-1998-extensor-exercises-spine-load"
+      ]
+    },
+    {
+      "exercises": [
+        "bird-dog"
+      ],
+      "kind": "cue",
+      "statement": "Brace the abdominal wall; bracing increased oblique activity in bird dog and related stabilisation exercises. To progress, trace small squares with the lifted hand and foot.",
+      "citationIds": [
+        "mcgill-2009-spine-stabilization-exercises"
+      ]
+    },
+    {
+      "exercises": [
+        "box-jump",
+        "jump-squat"
+      ],
+      "kind": "cue",
+      "statement": "Land softly and let the knees bend: the instruction 'land softly' alone immediately lowered peak ground reaction force and increased knee flexion on landing.",
+      "citationIds": [
+        "milner-2012-verbal-instruction-landing"
+      ]
+    },
+    {
+      "exercises": [
+        "box-jump",
+        "jump-squat"
+      ],
+      "kind": "cue",
+      "statement": "Use an external cue (attention on something outside your body) or watch a video of a good landing: external-focus and video instruction improved landing technique in one session and it was retained a week later.",
+      "citationIds": [
+        "welling-2017-landing-instruction-retention"
+      ]
+    },
+    {
+      "exercises": [
+        "box-jump",
+        "jump-squat"
+      ],
+      "kind": "mistake",
+      "statement": "Knees collapsing inward on landing. In one prospective study of female athletes, those who later tore an ACL had landed with more knee valgus and higher ground reaction force; this is an association from a small number of injuries, not proof for all lifters.",
+      "citationIds": [
+        "hewett-2005-knee-valgus-acl-prospective"
+      ]
+    },
+    {
+      "exercises": [
+        "box-jump",
+        "jump-squat"
+      ],
+      "kind": "cue",
+      "statement": "Landing mechanics are trainable: jump and neuromuscular training increased knee flexion and reduced inward knee motion on landing in young female athletes.",
+      "citationIds": [
+        "ramachandran-2025-nmt-landing-biomechanics-meta",
+        "myer-2006-plyometric-vs-balance-training"
+      ]
+    },
+    {
+      "exercises": [
+        "jump-rope"
+      ],
+      "kind": "muscles",
+      "statement": "Basic two-foot rope skipping produced lower landing forces and lower hip and knee loading than running (and higher than walking) in a motion-analysis study of young women.",
+      "citationIds": [
+        "mullerpatan-2021-rope-skip-joint-loading"
+      ]
+    },
+    {
+      "exercises": [
+        "battle-rope-waves"
+      ],
+      "kind": "muscles",
+      "statement": "Battle rope waves produce moderate-to-high activity in the front deltoids, obliques and lower-back extensors; alternating waves bias the obliques, double waves bias the lower-back extensors. Glute medius activity is low.",
+      "citationIds": [
+        "calatayud-2015-battle-rope-emg"
+      ]
+    },
+    {
+      "exercises": [
+        "battle-rope-waves"
+      ],
+      "kind": "setup",
+      "statement": "Shorter rests make rope intervals a harder conditioning stimulus: 30-second intervals with 1-minute rests raised oxygen use, heart rate and lactate more than 2-minute rests.",
+      "citationIds": [
+        "ratamess-2015-battling-rope-metabolism"
+      ]
+    },
+    {
+      "exercises": [
+        "sled-push"
+      ],
+      "kind": "setup",
+      "statement": "Pick the sled load by how much it slows you, not by a fixed percentage of body weight: speed drops linearly with load, but the load that slows a given athlete by 25-75% varied widely between individuals.",
+      "citationIds": [
+        "cahill-2021-sled-push-load-velocity"
+      ]
+    },
+    {
+      "exercises": [
+        "suitcase-carry",
+        "farmers-carry"
+      ],
+      "kind": "muscles",
+      "statement": "A one-sided (suitcase) carry loads the trunk far more per kilogram than a two-handed (farmer's) carry: 30 kg in one hand gave more modelled low-back compression than 30 kg in each hand.",
+      "citationIds": [
+        "mcgill-2013-carry-one-hand-vs-two"
+      ]
+    },
+    {
+      "exercises": [
+        "suitcase-carry"
+      ],
+      "kind": "setup",
+      "statement": "Start a suitcase carry light: splitting 30 kg between two hands instead of one cut modelled low-back compression by about 44% (from over 2800 N to 1570 N), so the one-sided version is much the harder trunk task.",
+      "citationIds": [
+        "mcgill-2013-carry-one-hand-vs-two"
+      ]
+    },
+    {
+      "exercises": [
+        "farmers-carry",
+        "suitcase-carry"
+      ],
+      "kind": "muscles",
+      "statement": "Loaded carries challenge trunk stiffness and whole-body linkage differently from lifts, which is the rationale for adding them to a lifting programme.",
+      "citationIds": [
+        "mcgill-2009-strongman-events"
+      ]
+    },
+    {
+      "exercises": [
+        "pallof-press"
+      ],
+      "kind": "setup",
+      "statement": "Progress the Pallof press by narrowing the base: a tandem (heel-to-toe) stance challenged pelvic control more than kneeling on a pad, and standing on an unstable surface more again.",
+      "citationIds": [
+        "juan-recio-2025-pallof-press-postural-control"
+      ]
+    },
+    {
+      "exercises": [
+        "standing-cable-trunk-exercises"
+      ],
+      "kind": "cue",
+      "statement": "Bracing is a trade-off, not free protection: in standing cable torso exercises (overhead cable pushes, lateral cable walkouts; the Pallof press and woodchop were not tested), abdominal bracing increased spine stiffness but also increased spine load.",
+      "citationIds": [
+        "mcgill-2009-standing-torso-exercises"
+      ]
+    },
+    {
+      "exercises": [
+        "dumbbell-pullover"
+      ],
+      "kind": "muscles",
+      "statement": "In the one EMG study found (barbell pullover, eight men), the pectoralis major was more active than the latissimus dorsi; treat the pullover as a chest-dominant movement with lat involvement.",
+      "citationIds": [
+        "marchetti-2011-pullover-emg"
+      ]
+    }
+  ],
+  "unsupportedClaims": [
+    {
+      "claim": "The pullover is primarily a lat exercise.",
+      "whatEvidenceSays": "The only directly relevant EMG study fetched (barbell pullover, n=8) found pectoralis major more active than latissimus dorsi. It measured amplitude, not growth, and did not test the dumbbell version.",
+      "citationIds": [
+        "marchetti-2011-pullover-emg"
+      ]
+    },
+    {
+      "claim": "Turn the toes up / leg out in side-lying leg raises to hit the glutes harder.",
+      "whatEvidenceSays": "Adding external rotation increased tensor fasciae latae EMG and, in runners, TFL exceeded glute medius; internal rotation gave the higher glute medius EMG and glute medius:TFL ratio.",
+      "citationIds": [
+        "lee-2013-hip-rotation-side-lying-abduction",
+        "lee-2014-hip-rotation-gmed-weakness",
+        "mcbeth-2012-side-lying-hip-exercises"
+      ]
+    },
+    {
+      "claim": "Banded lateral walks are a strong glute maximus builder.",
+      "whatEvidenceSays": "Glute maximus EMG in the lateral band walk was low (27% MVIC) and well below single-leg squat and deadlift; it was preferentially recruited only with the band around the feet. No training study on glute size was found.",
+      "citationIds": [
+        "distefano-2009-gluteal-activation-exercises",
+        "cambridge-2012-band-placement-gluteal"
+      ]
+    },
+    {
+      "claim": "The reverse Nordic loads the quadriceps eccentrically far more than squat-type exercises.",
+      "whatEvidenceSays": "Bodyweight reverse Nordic eccentric quadriceps EMG was similar to bodyweight single-leg squat, Bulgarian squat and lunge, and lower for vastus lateralis than the single-leg squat. EMG does not capture muscle length, so stretch-related claims are untested here.",
+      "citationIds": [
+        "pereira-2024-reverse-nordic-quadriceps-emg"
+      ]
+    },
+    {
+      "claim": "Jumping rope is hard on the knees / worse than running for joints.",
+      "whatEvidenceSays": "Basic bounce skipping produced lower vertical ground reaction force and lower hip and knee adductor moments than running in young healthy women. One study, one cadence, no injury outcome.",
+      "citationIds": [
+        "mullerpatan-2021-rope-skip-joint-loading"
+      ]
+    },
+    {
+      "claim": "Knees caving in on a jump landing will tear your ACL / cueing knees out prevents ACL injury.",
+      "whatEvidenceSays": "Greater knee valgus angle and moment at landing predicted ACL rupture in one cohort of female athletes (9 injuries of 205). Training and instruction change landing mechanics, but the sources fetched here measured mechanics, not injuries, and none studied gym box jumps.",
+      "citationIds": [
+        "hewett-2005-knee-valgus-acl-prospective",
+        "ramachandran-2025-nmt-landing-biomechanics-meta",
+        "milner-2012-verbal-instruction-landing"
+      ]
+    },
+    {
+      "claim": "Doing Nordic curls or Copenhagen planks prevents hamstring/groin injuries for everyone.",
+      "whatEvidenceSays": "The injury-reduction evidence is from athletes in organised sport following structured programmes; no data on recreational gym users were found, and the groin trial was in male footballers with a self-reported outcome.",
+      "citationIds": [
+        "van-dyk-2019-nordic-hamstring-meta-analysis",
+        "haroy-2019-adductor-strengthening-rct"
+      ]
+    },
+    {
+      "claim": "Always brace the abs as hard as possible to protect the spine.",
+      "whatEvidenceSays": "Bracing increased spine stiffness but at the expense of more spine load in standing torso exercises, so maximal bracing is a trade-off rather than free protection.",
+      "citationIds": [
+        "mcgill-2009-standing-torso-exercises"
+      ]
+    },
+    {
+      "claim": "Carrying one heavy weight is only half the work of carrying two.",
+      "whatEvidenceSays": "Modelled low-back compression with 30 kg in one hand was higher than with 30 kg in each hand; a one-sided carry is a disproportionately large trunk load. This describes load, not injury risk.",
+      "citationIds": [
+        "mcgill-2013-carry-one-hand-vs-two"
+      ]
+    }
+  ],
+  "conventionCues": [
+    "Machine hip abduction/adduction: no study of the seated selectorised machine was verified. Cues such as 'sit back against the pad', 'control the return, do not let the stack slam', 'lean forward to target the glutes more' are convention only.",
+    "Cable hip adduction: 'stand tall, hold the upright, sweep the leg across without rotating the pelvis' is convention; only band-resisted adduction was covered by the EMG source.",
+    "Copenhagen plank form: 'top leg supported on the bench, hips level and stacked, body in a straight line, start with the short lever (knee on the bench) before the long lever (ankle)' - form details were not in the abstracts fetched.",
+    "Nordic hamstring curl form: 'keep hips extended and body in a straight line from knees to shoulders, lower as slowly as you can, catch yourself with the hands and push back up' - technique was not described in the abstracts fetched.",
+    "Glute-ham raise: 'set the pad just above the knees, keep hips extended, do not hinge at the waist' is convention.",
+    "Reverse Nordic: 'keep hips extended and ribs down, lean back as one unit from the knees, only as far as you can control' is convention.",
+    "Glute kickback: 'do not arch the lower back to get the leg higher; stop when the hip runs out of extension' is convention (consistent with, but not directly tested by, the bird-dog spine-load work).",
+    "Box jump: 'step down rather than jump down between reps' and 'choose a box height you can land on in a quarter squat, not a deep tuck' - no verified study comparing stepping down with jumping down was found.",
+    "Jump squat: load and depth recommendations (e.g. light loads, half-squat depth) were not verified in this run.",
+    "Burpee: 'keep the hips from sagging in the plank, land with soft knees' - no technique-relevant burpee study was found on PubMed.",
+    "Mountain climber: 'shoulders over wrists, hips level, drive knees without bouncing the hips' - no direct evidence found.",
+    "Medicine ball slam: 'reach tall, hinge and slam with the whole body, use a non-bounce ball, catch off the floor with a flat back' - no direct evidence found.",
+    "Jump rope: 'small jumps, turn the rope from the wrists, land on the balls of the feet, elbows close' - the fetched study measured joint loading, not technique variations.",
+    "Sled push: 'lean forward with a straight line from head to heel, arms locked or bent consistently, short powerful steps' - no kinematic technique study was verified; only load-velocity data.",
+    "Farmer's / suitcase carry: 'stand tall, shoulders level, do not lean away from the weight, short quick steps, grip hard' - the fetched studies quantified spine load, not these cues.",
+    "Cable woodchop: 'rotate through the hips and upper back with arms long, pivot the back foot, control the return' - no verified muscle-activity or spine-load study of the woodchop itself.",
+    "Russian twist: 'rotate the ribcage, not just the arms; keep the chest up; feet down to make it easier' - no EMG or spine-load study was found; no injury claim should be made either way.",
+    "Pallof press: 'stand side-on to the anchor, press straight out from the sternum, resist the pull without turning, exhale as you press' - only stance/surface difficulty was evidenced.",
+    "Dumbbell pullover: 'slight elbow bend held constant, lower only as far as the shoulders allow, ribs down, hips level with or below the bench' - range-of-motion and safety cues are convention.",
+    "Landmine press: 'half-kneeling or staggered stance, press up and forward along the bar's arc, ribs down, reach at the top' - no muscle-activity study was verified.",
+    "Battle rope waves: 'quarter-squat stance, chest up, drive waves from the shoulders with a braced trunk, leave a little slack in the rope' - posture cues are convention."
+  ]
+}

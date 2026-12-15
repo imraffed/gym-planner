@@ -1,0 +1,3650 @@
+{
+ "citations": [
+  {
+   "id": "plotkin-2023-hip-thrust-squat",
+   "pmid": "37877099",
+   "doi": "10.3389/fphys.2023.1279170",
+   "authors": "Plotkin DL, Rodas MA, Vigotsky AD et al.",
+   "year": 2023,
+   "title": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift.",
+   "journal": "Front Physiol",
+   "studyType": "rct",
+   "supports": "In a 9-week randomized trial, hip thrust and back squat training produced similar gluteal hypertrophy, while the squat produced more quadriceps and adductor growth.",
+   "quote": "Squat and hip thrust training elicited similar gluteal hypertrophy, greater thigh hypertrophy in SQ, strength increases that favored exercise allocation, and similar deadlift and wall push strength increases."
+  },
+  {
+   "id": "kubo-2019-squat-depth",
+   "pmid": "31230110",
+   "doi": "10.1007/s00421-019-04181-y",
+   "authors": "Kubo K, Ikebukuro T, Yata H",
+   "year": 2019,
+   "title": "Effects of squat training with different depths on lower limb muscle volumes.",
+   "journal": "Eur J Appl Physiol",
+   "studyType": "rct",
+   "supports": "Ten weeks of squat training increased knee extensor, adductor and gluteus maximus volume (more with full than half squats) but not rectus femoris or hamstring volume.",
+   "quote": "The results suggest that full squat training is more effective for developing the lower limb muscles excluding the rectus femoris and hamstring muscles."
+  },
+  {
+   "id": "zabaleta-korta-2021-regional-hypertrophy",
+   "pmid": "34743671",
+   "doi": "10.1080/02640414.2021.1929736",
+   "authors": "Zabaleta-Korta A, Fernández-Peña E, Torres-Unda J, Garbisu-Hualde A, Santos-Concejero J",
+   "year": 2021,
+   "title": "The role of exercise selection in regional Muscle Hypertrophy: A randomized controlled trial.",
+   "journal": "J Sports Sci",
+   "studyType": "rct",
+   "supports": "In a randomized trial, leg extension training grew all regions of the rectus femoris while Smith machine squat training grew only the central vastus lateralis.",
+   "quote": "Results show that the three regions of RF grew significantly in the participants of the LEG group"
+  },
+  {
+   "id": "kassiano-2026-squat-leg-extension",
+   "pmid": "41379528",
+   "doi": "10.1519/JSC.0000000000005338",
+   "authors": "Kassiano W, Costa B, Kunevaliki G et al.",
+   "year": 2026,
+   "title": "Comparison of Muscle Hypertrophy and Strength Adaptations Induced by Back Squat and Leg Extension Resistance Exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "In an 8-week randomized trial in untrained women, leg extensions produced greater rectus femoris growth and Smith machine back squats produced greater distal vastus lateralis growth.",
+   "quote": "Based on our results, the leg extension induce greater rectus femoris hypertrophy, while the back squat promotes greater vastus lateralis hypertrophy, particularly at the distal site."
+  },
+  {
+   "id": "larsen-2025-leg-extension-hip",
+   "pmid": "39699974",
+   "doi": "10.1080/02640414.2024.2444713",
+   "authors": "Larsen S, Sandvik Kristiansen B, Swinton PA et al.",
+   "year": 2025,
+   "title": "The effects of hip flexion angle on quadriceps femoris muscle hypertrophy in the leg extension exercise.",
+   "journal": "J Sports Sci",
+   "studyType": "rct",
+   "supports": "In a within-participant trial, leg extensions with less hip flexion (a more reclined torso) produced greater rectus femoris growth, with no difference for the vastus lateralis.",
+   "quote": "However, when training for maximizing rectus femoris hypertrophy among untrained men, we suggest training with a reduced hip flexion in the leg extension exercise."
+  },
+  {
+   "id": "haugen-2023-free-weight-machine",
+   "pmid": "37582807",
+   "doi": "10.1186/s13102-023-00713-4",
+   "authors": "Haugen ME, Vårvik FT, Larsen S, Haugen AS, van den Tillaar R, Bjørnsen T",
+   "year": 2023,
+   "title": "Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis.",
+   "journal": "BMC Sports Sci Med Rehabil",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis found no difference in hypertrophy between free-weight and machine-based training, with strength gains specific to the modality trained.",
+   "quote": "No differences were detected in the direct comparison of strength, jump performance and muscle hypertrophy. Current body of evidence indicates that strength changes are specific to the training modality, and the choice between free-weights and machines are down to individual preferences and goals."
+  },
+  {
+   "id": "schwanbeck-2020-free-weights-machines",
+   "pmid": "32358310",
+   "doi": "10.1519/JSC.0000000000003349",
+   "authors": "Schwanbeck SR, Cornish SM, Barss T, Chilibeck PD",
+   "year": 2020,
+   "title": "Effects of Training With Free Weights Versus Machines on Muscle Mass, Strength, Free Testosterone, and Free Cortisol Levels.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "An 8-week randomized trial found similar increases in muscle thickness and strength from training with free weights or with machines.",
+   "quote": "Training sessions with free weights induced greater increases in free testosterone in men; however, training with free weights or machines resulted in similar increases in muscle mass and strength."
+  },
+  {
+   "id": "schwanbeck-2009-smith-squat-emg",
+   "pmid": "19855308",
+   "doi": "10.1519/JSC.0b013e3181b1b181",
+   "authors": "Schwanbeck S, Chilibeck PD, Binsted G",
+   "year": 2009,
+   "title": "A comparison of free weight squat to Smith machine squat using electromyography.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: in a small crossover study, the free-weight squat produced higher activity than the Smith machine squat in the gastrocnemius, biceps femoris and vastus medialis.",
+   "quote": "The free weight squat may be more beneficial than the Smith machine squat for individuals who are looking to strengthen plantar flexors, knee flexors, and knee extensors."
+  },
+  {
+   "id": "amanuma-2025-lunge-leg-press",
+   "pmid": "41316621",
+   "doi": "10.1016/j.jbmt.2025.09.027",
+   "authors": "Amanuma MT, Ikeda PLT, Sakamoto MT et al.",
+   "year": 2025,
+   "title": "Comparable regional hypertrophy of the knee extensor muscles in response to resistance training with machines versus free weights: a randomized within-subject approach.",
+   "journal": "J Bodyw Mov Ther",
+   "studyType": "rct",
+   "supports": "In a small within-subject trial in untrained women, lunges (free weights) and inclined leg press (machine) produced comparable rectus femoris and vastus lateralis thickness gains.",
+   "quote": "RT included exercises targeting the knee extensor muscles (FW: lunge; MACH: inclined leg press), 3 days·week-1, for 9 weeks."
+  },
+  {
+   "id": "krause-neto-2025-glute-hypertrophy",
+   "pmid": "40276368",
+   "doi": "10.3389/fphys.2025.1542334",
+   "authors": "Krause Neto W, Krause TLV, Gama EF",
+   "year": 2025,
+   "title": "The impact of resistance training on gluteus maximus hypertrophy: a systematic review and meta-analysis.",
+   "journal": "Front Physiol",
+   "studyType": "meta_analysis",
+   "supports": "A systematic review and meta-analysis found that a variety of hip-extension exercises (hip thrust, squats, leg press, kneeling hip extension) can produce gluteus maximus hypertrophy.",
+   "quote": "This study concludes that a variety of exercises-whether focused on a specific joint (single-joint) or encompassing multiple joints (multi-joint)-can effectively stimulate GMax hypertrophy, whether executed individually or in combination."
+  },
+  {
+   "id": "neto-2020-glute-emg",
+   "pmid": "32132843",
+   "authors": "Neto WK, Soares EG, Vieira TL et al.",
+   "year": 2020,
+   "title": "Gluteus Maximus Activation during Common Strength and Hypertrophy Exercises: A Systematic Review.",
+   "journal": "J Sports Sci Med",
+   "studyType": "systematic_review",
+   "supports": "EMG systematic review: step-ups show the highest gluteus maximus activation, followed by loaded deadlifts, hip thrusts, lunges and squats.",
+   "quote": "The step-up exercise and its variations present the highest levels of GMax activation followed by several loaded exercises and its variations, such as deadlifts, hip thrusts, lunges, and squats."
+  },
+  {
+   "id": "contreras-2015-hip-thrust-emg",
+   "pmid": "26214739",
+   "doi": "10.1123/jab.2014-0301",
+   "authors": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, Cronin J",
+   "year": 2015,
+   "title": "A Comparison of Gluteus Maximus, Biceps Femoris, and Vastus Lateralis Electromyographic Activity in the Back Squat and Barbell Hip Thrust Exercises.",
+   "journal": "J Appl Biomech",
+   "studyType": "emg",
+   "supports": "EMG: the barbell hip thrust activated the gluteus maximus and biceps femoris more than the back squat at estimated 10RM loads, with no significant difference in vastus lateralis activity.",
+   "quote": "The barbell hip thrust activates the gluteus maximus and biceps femoris to a greater degree than the back squat when using estimated 10RM loads."
+  },
+  {
+   "id": "andersen-2018-deadlift-variants-emg",
+   "pmid": "28151780",
+   "doi": "10.1519/JSC.0000000000001826",
+   "authors": "Andersen V, Fimland MS, Mo DA et al.",
+   "year": 2018,
+   "title": "Electromyographic Comparison of Barbell Deadlift, Hex Bar Deadlift, and Hip Thrust Exercises: A Cross-Over Study.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "EMG crossover study: the barbell deadlift activated the biceps femoris more than the hex bar deadlift and hip thrust, and the hip thrust gave the highest gluteus maximus activation.",
+   "quote": "In conclusion, the barbell deadlift was clearly superior in activating the biceps femoris compared with the hex bar deadlift and hip thrust, whereas the hip thrust provided the highest gluteus maximus activation."
+  },
+  {
+   "id": "camara-2016-hex-bar-emg",
+   "pmid": "26840440",
+   "doi": "10.1519/JSC.0000000000001352",
+   "authors": "Camara KD, Coburn JW, Dunnick DD, Brown LE, Galpin AJ, Costa PB",
+   "year": 2016,
+   "title": "An Examination of Muscle Activation and Power Characteristics While Performing the Deadlift Exercise With Straight and Hexagonal Barbells.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: the hex (trap) bar deadlift showed greater vastus lateralis activity, and the straight bar deadlift greater biceps femoris and erector spinae activity.",
+   "quote": "These results suggest that the barbells led to different patterns of muscle activation and that the hexagonal barbell may be more effective at developing maximal force, power, and velocity."
+  },
+  {
+   "id": "swinton-2011-hex-bar-deadlift",
+   "pmid": "21659894",
+   "doi": "10.1519/JSC.0b013e3181e73f87",
+   "authors": "Swinton PA, Stewart A, Agouris I, Keogh JW, Lloyd R",
+   "year": 2011,
+   "title": "A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads.",
+   "journal": "J Strength Cond Res",
+   "studyType": "biomechanics",
+   "supports": "Biomechanics: compared with the straight bar deadlift, the hex (trap) bar deadlift lowered peak moments at the lumbar spine and hip and increased the peak moment at the knee.",
+   "quote": "The design of the hexagonal barbell significantly altered the resistance moment at the joints analyzed (p < 0.05), resulting in lower peak moments at the lumbar spine, hip, and ankle (p < 0.05) and an increased peak moment at the knee (p < 0.05)."
+  },
+  {
+   "id": "martin-fuentes-2020-deadlift-emg",
+   "pmid": "32107499",
+   "doi": "10.1371/journal.pone.0229507",
+   "authors": "Martín-Fuentes I, Oliva-Lozano JM, Muyor JM",
+   "year": 2020,
+   "title": "Electromyographic activity in deadlift exercise and its variants. A systematic review.",
+   "journal": "PLoS One",
+   "studyType": "systematic_review",
+   "supports": "EMG systematic review: across deadlift variants the erector spinae and quadriceps show greater activation than the gluteus maximus and biceps femoris, while in the Romanian deadlift the hamstrings are more active than the erector spinae.",
+   "quote": "Erector spinae and quadriceps muscles reported greater activation than gluteus maximus and biceps femoris muscles during Deadlift exercise and its variants. However, the Romanian Deadlift is associated with lower activation for erector spinae than for biceps femoris and semitendinosus."
+  },
+  {
+   "id": "andersen-2021-hip-extension-emg",
+   "pmid": "33948095",
+   "doi": "10.52082/jssm.2021.181",
+   "authors": "Andersen V, Pedersen H, Fimland MS et al.",
+   "year": 2021,
+   "title": "Comparison of Muscle Activity in Three Single-Joint, Hip Extension Exercises in Resistance-Trained Women.",
+   "journal": "J Sports Sci Med",
+   "studyType": "crossover",
+   "supports": "EMG crossover study: the Romanian deadlift and 45-degree Roman chair back extension activated the gluteus maximus more than the seated back extension machine, with no difference in erector spinae activation between the three exercises.",
+   "quote": "There were no differences in activation of the erector spinae between the three exercises (p = 1.00). In conclusion, both the Roman deadlift and the Roman chair back extension would be preferable to the seated machine back extension in regards to gluteus maximus activation."
+  },
+  {
+   "id": "mcallister-2014-hamstring-emg",
+   "pmid": "24149748",
+   "doi": "10.1519/JSC.0000000000000302",
+   "authors": "McAllister MJ, Hammond KG, Schilling BK, Ferreria LC, Reed JP, Weiss LW",
+   "year": 2014,
+   "title": "Muscle activation during various hamstring exercises.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: among the leg curl, good morning, glute-ham raise and Romanian deadlift, hamstring activity was highest in the Romanian deadlift and glute-ham raise.",
+   "quote": "The main findings of this investigation are that the ST is substantially more active than the BF among all exercises, and hamstring activity was maximized in the RDL and glute-ham raise."
+  },
+  {
+   "id": "dicus-2023-hinge-emg",
+   "pmid": "37113509",
+   "doi": "10.70252/ZAOJ6139",
+   "authors": "Dicus JR, Ellestad SH, Sheaffer JE, Weber CA, Novak NC, Holmstrup ME",
+   "year": 2023,
+   "title": "A Comparison of Muscle Recruitment Across Three Straight-Legged, Hinge-Pattern Resistance Training Exercises.",
+   "journal": "Int J Exerc Sci",
+   "studyType": "emg",
+   "supports": "EMG: compared with the Romanian deadlift, the cable pull-through showed lower activation of the lumbar extensors and hamstrings.",
+   "quote": "Shifting from a gravity-(RDL) to a redirected-resistance (CP) SLH significantly decreased activation in the longissimus (-11.0%), multifidus (-14.1%), biceps femoris (-13.1%), and semitendinosus (-6.8%)."
+  },
+  {
+   "id": "mcgill-2012-kettlebell-swing",
+   "pmid": "21997449",
+   "doi": "10.1519/JSC.0b013e31823a4063",
+   "authors": "McGill SM, Marshall LW",
+   "year": 2012,
+   "title": "Kettlebell swing, snatch, and bottoms-up carry: back and hip muscle activation, motion, and low back loads.",
+   "journal": "J Strength Cond Res",
+   "studyType": "biomechanics",
+   "supports": "EMG/biomechanics: the kettlebell swing is a hip-hinge pattern with rapid, substantial activation of the gluteal muscles and low back extensors.",
+   "quote": "It was found that kettlebell swings create a hip-hinge squat pattern characterized by rapid muscle activation-relaxation cycles of substantial magnitudes"
+  },
+  {
+   "id": "lake-2012-kettlebell-training",
+   "pmid": "22580981",
+   "doi": "10.1519/JSC.0b013e31825c2c9b",
+   "authors": "Lake JP, Lauder MA",
+   "year": 2012,
+   "title": "Kettlebell swing training improves maximal and explosive strength.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "Six weeks of twice-weekly kettlebell swing training increased half-squat 1RM and vertical jump height (strength outcomes; hypertrophy was not measured).",
+   "quote": "The results of this study clearly demonstrate that 6 weeks of biweekly KB training provides a stimulus that is sufficient to increase both maximum and explosive strength"
+  },
+  {
+   "id": "zebis-2013-hamstring-emg",
+   "pmid": "22736206",
+   "doi": "10.1136/bjsports-2011-090281",
+   "authors": "Zebis MK, Skotte J, Andersen CH et al.",
+   "year": 2013,
+   "title": "Kettlebell swing targets semitendinosus and supine leg curl targets biceps femoris: an EMG study with rehabilitation implications.",
+   "journal": "Br J Sports Med",
+   "studyType": "emg",
+   "supports": "EMG: the kettlebell swing and Romanian deadlift both produced very high hamstring activity, biased toward the semitendinosus.",
+   "quote": "Specific therapeutic exercises targeting the hamstrings can be divided into ST dominant or BF dominant hamstring exercises."
+  },
+  {
+   "id": "maeo-2021-seated-leg-curl",
+   "pmid": "33009197",
+   "doi": "10.1249/MSS.0000000000002523",
+   "authors": "Maeo S, Huang M, Wu Y et al.",
+   "year": 2021,
+   "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths.",
+   "journal": "Med Sci Sports Exerc",
+   "studyType": "crossover",
+   "supports": "In a 12-week within-subject trial, seated leg curls produced greater hamstring hypertrophy than prone (lying) leg curls.",
+   "quote": "Hamstrings muscle size can be more effectively increased by seated than prone leg curl training, suggesting that training at long muscle lengths promotes muscle hypertrophy, but both are similarly effective in reducing susceptibility to muscle damage."
+  },
+  {
+   "id": "bourne-2017-nordic-hip-extension",
+   "pmid": "27660368",
+   "doi": "10.1136/bjsports-2016-096130",
+   "authors": "Bourne MN, Duhig SJ, Timmins RG et al.",
+   "year": 2017,
+   "title": "Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: implications for injury prevention.",
+   "journal": "Br J Sports Med",
+   "studyType": "rct",
+   "supports": "Ten weeks of Nordic hamstring or hip-extension training both lengthened biceps femoris fascicles and increased semitendinosus volume; hip-extension training increased biceps femoris long head volume more.",
+   "quote": "NHE and HE training both stimulate significant increases in BFLH fascicle length; however, HE training may be more effective for promoting hypertrophy in the BFLH."
+  },
+  {
+   "id": "bourne-2017-hamstring-activation",
+   "pmid": "27467123",
+   "doi": "10.1136/bjsports-2015-095739",
+   "authors": "Bourne MN, Williams MD, Opar DA, Al Najjar A, Kerr GK, Shield AJ",
+   "year": 2017,
+   "title": "Impact of exercise selection on hamstring muscle activation.",
+   "journal": "Br J Sports Med",
+   "studyType": "emg",
+   "supports": "EMG and functional MRI: hip-extension exercise preferentially activates the long (biarticular) hamstrings, while the Nordic exercise preferentially recruits the semitendinosus.",
+   "quote": "We highlight the heterogeneity of hamstring activation patterns in different tasks. Hip-extension exercise selectively activates the long hamstrings, and the Nordic exercise preferentially recruits the semitendinosus."
+  },
+  {
+   "id": "schoenfeld-2015-hamstring-regional-emg",
+   "pmid": "24978835",
+   "doi": "10.1519/JSC.0000000000000598",
+   "authors": "Schoenfeld BJ, Contreras B, Tiryaki-Sonmez G, Wilson JM, Kolber MJ, Peterson MD",
+   "year": 2015,
+   "title": "Regional differences in muscle activation during hamstrings exercise.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: the lying leg curl produced greater activation of the lower (distal) hamstrings than the stiff-legged deadlift.",
+   "quote": "Results showed that the LLC elicited significantly greater normalized mean activation of the lower lateral and lower medial hamstrings compared with the SLDL"
+  },
+  {
+   "id": "tsaklis-2015-hamstring-emg",
+   "pmid": "26170726",
+   "doi": "10.2147/OAJSM.S79189",
+   "authors": "Tsaklis P, Malliaropoulos N, Mendiguchia J et al.",
+   "year": 2015,
+   "title": "Muscle and intensity based hamstring exercise classification in elite female track and field athletes: implications for exercise selection during rehabilitation.",
+   "journal": "Open Access J Sports Med",
+   "studyType": "emg",
+   "supports": "EMG: the Nordic and stability-ball (fitball) leg curl were both high-intensity hamstring exercises, while the lunge, deadlift and kettlebell swing were low intensity in that study.",
+   "quote": "The Nordic, fitball, and slide leg exercises were all high intensity exercises. Only the fitball exercise showed higher EMG activity in the biceps femoris compared with the semitendinosus."
+  },
+  {
+   "id": "kinoshita-2023-calf-raise",
+   "pmid": "38156065",
+   "doi": "10.3389/fphys.2023.1272106",
+   "authors": "Kinoshita M, Maeo S, Kobayashi Y et al.",
+   "year": 2023,
+   "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training.",
+   "journal": "Front Physiol",
+   "studyType": "crossover",
+   "supports": "In a 12-week within-subject trial, standing (knee-extended) calf raises produced greater gastrocnemius and whole triceps surae hypertrophy than seated (knee-flexed) calf raises, with similar soleus growth.",
+   "quote": "Standing calf-raise was by far more effective, therefore recommended, than seated calf-raise for inducing muscle hypertrophy of the gastrocnemius and consequently the whole triceps surae."
+  },
+  {
+   "id": "kassiano-2023-calf-rom",
+   "pmid": "37015016",
+   "doi": "10.1519/JSC.0000000000004460",
+   "authors": "Kassiano W, Costa B, Kunevaliki G et al.",
+   "year": 2023,
+   "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "In an 8-week trial of calf raises on a leg-press machine, training in the stretched (initial) part of the range produced greater gastrocnemius thickness gains.",
+   "quote": "The current results suggest that calf training performed at longer muscle lengths may optimize gastrocnemius muscle hypertrophy in young women."
+  },
+  {
+   "id": "bordoni-2026-gastrocnemius-anatomy",
+   "pmid": "30422541",
+   "authors": "Bordoni B, Varacallo MA",
+   "year": 2026,
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Gastrocnemius Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The gastrocnemius forms the triceps surae with the soleus, plantarflexes the ankle and, being biarticular, assists knee flexion.",
+   "quote": "The gastrocnemius produces plantarflexion of the ankle and assists with knee flexion, contributing to gait, posture, and propulsion."
+  },
+  {
+   "id": "hu-2026-hamstring-anatomy",
+   "pmid": "31536294",
+   "authors": "Hu Y, Raja A",
+   "year": 2026,
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Hamstring Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The hamstrings arise from the ischial tuberosity and cross the knee, so they act in both hip extension and knee flexion.",
+   "quote": "The structural organization of the hamstrings reflects the long muscle bellies arising from the ischial tuberosity, the parallel fiber orientation optimized for force generation and hip extension, and the convergence into cord-like tendons crossing the knee joint."
+  },
+  {
+   "id": "shah-2023-gluteus-medius-anatomy",
+   "pmid": "32491441",
+   "authors": "Shah A, Bordoni B",
+   "year": 2023,
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The gluteus medius and minimus are the hip abductors.",
+   "quote": "The Gluteus medius and minimus work together as hip abductors and are vital to normal locomotion"
+  },
+  {
+   "id": "trammell-2023-tfl-anatomy",
+   "pmid": "29763045",
+   "authors": "Trammell AP, Nahian A, Pilson H",
+   "year": 2023,
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Tensor Fasciae Latae Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The tensor fasciae latae works with the gluteal muscles in hip abduction, flexion and internal rotation.",
+   "quote": "The TFL works in conjunction with the gluteus maximus, gluteus medius, and gluteus minimus in various hip movements, including flexion, abduction, and internal rotation."
+  },
+  {
+   "id": "ramage-2023-medial-thigh-anatomy",
+   "pmid": "30521196",
+   "authors": "Ramage JL, Varacallo MA",
+   "year": 2023,
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "The medial thigh (adductor) muscles mainly produce hip adduction.",
+   "quote": "The medial thigh muscles are essential for normal gait and lower extremity functioning. The medial thigh muscles mainly allow for adduction of the leg."
+  },
+  {
+   "id": "jeno-2026-adductor-magnus-anatomy",
+   "pmid": "30521263",
+   "authors": "Jeno SH, Launico MV",
+   "year": 2026,
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle",
+   "journal": "StatPearls",
+   "studyType": "textbook",
+   "supports": "Much of the adductor magnus is adapted for hip extension, which is why the adductors are trained by squat and hinge patterns as well as by adduction.",
+   "quote": "Recent imaging studies indicate that much of the muscle is adapted for hip extension rather than adduction, prompting a revised understanding of its function."
+  },
+  {
+   "id": "distefano-2009-gluteal-emg",
+   "pmid": "19574661",
+   "doi": "10.2519/jospt.2009.2796",
+   "authors": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA",
+   "year": 2009,
+   "title": "Gluteal muscle activation during common therapeutic exercises.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: side-lying hip abduction produced the highest gluteus medius activity, and the single-limb squat and single-limb deadlift the highest gluteus maximus activity, among 12 therapeutic exercises.",
+   "quote": "The best exercise for the gluteus medius was side-lying hip abduction, while the single-limb squat and single-limb deadlift exercises led to the greatest activation of the gluteus maximus."
+  },
+  {
+   "id": "macadam-2015-hip-abduction-emg",
+   "pmid": "26491608",
+   "authors": "Macadam P, Cronin J, Contreras B",
+   "year": 2015,
+   "title": "AN EXAMINATION OF THE GLUTEAL MUSCLE ACTIVITY ASSOCIATED WITH DYNAMIC HIP ABDUCTION AND HIP EXTERNAL ROTATION EXERCISE: A SYSTEMATIC REVIEW.",
+   "journal": "Int J Sports Phys Ther",
+   "studyType": "systematic_review",
+   "supports": "EMG systematic review: gluteus medius activity was highest in the side bridge with hip abduction, standing hip abduction with elastic resistance at the ankle, and side-lying hip abduction.",
+   "quote": "Gmed activity was highest during the side bridge with hip abduction, standing hip abduction with elastic resistance at the ankle and side lying hip abduction"
+  },
+  {
+   "id": "selkowitz-2013-gluteal-tfl-emg",
+   "pmid": "23160432",
+   "doi": "10.2519/jospt.2013.4116",
+   "authors": "Selkowitz DM, Beneck GJ, Powers CM",
+   "year": 2013,
+   "title": "Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "Fine-wire EMG: bridging, quadruped hip extension and sidestepping activate the gluteal muscles more than the tensor fasciae latae.",
+   "quote": "If the goal of rehabilitation is to preferentially activate the gluteal muscles while minimizing TFL activation, then the clam, sidestep, unilateral bridge, and both quadruped hip extension exercises would appear to be the most appropriate."
+  },
+  {
+   "id": "ekstrom-2007-core-hip-emg",
+   "pmid": "18560185",
+   "doi": "10.2519/jospt.2007.2471",
+   "authors": "Ekstrom RA, Donatelli RA, Carp KC",
+   "year": 2007,
+   "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises.",
+   "journal": "J Orthop Sports Phys Ther",
+   "studyType": "emg",
+   "supports": "EMG: among bodyweight exercises, the side bridge reached strengthening-level gluteus medius activity and the quadruped arm/leg lift did so for the gluteus maximus; the lateral step-up and lunge did so for the vastus medialis, while bridges stayed below that level.",
+   "quote": "The side-bridge exercise could be used for strengthening the gluteus medius and the external oblique abdominis muscles, and the quadruped arm/lower extremity lift exercise may help strengthen the gluteus maximus muscle."
+  },
+  {
+   "id": "gonzalez-de-la-flor-2025-band-walks",
+   "pmid": "40843825",
+   "doi": "10.3390/jfmk10030294",
+   "authors": "González-de-la-Flor Á",
+   "year": 2025,
+   "title": "Optimizing Hip Abductor Strengthening for Lower Extremity Rehabilitation: A Narrative Review on the Role of Monster Walk and Lateral Band Walk.",
+   "journal": "J Funct Morphol Kinesiol",
+   "studyType": "narrative_review",
+   "supports": "Narrative review of EMG studies: lateral band walks elicit moderate to high gluteus medius and maximus activation, especially with the band at the ankles or forefeet in a semi-squat.",
+   "quote": "Lateral and monster walks elicit moderate to high activation of the gluteus medius and maximus, especially when performed with the band at the ankles or forefeet and in a semi-squat posture."
+  },
+  {
+   "id": "serner-2014-hip-adduction-emg",
+   "pmid": "23511698",
+   "doi": "10.1136/bjsports-2012-091746",
+   "authors": "Serner A, Jakobsen MD, Andersen LL, Hölmich P, Sundstrup E, Thorborg K",
+   "year": 2014,
+   "title": "EMG evaluation of hip adduction exercises for soccer players: implications for exercise selection in prevention and treatment of groin injuries.",
+   "journal": "Br J Sports Med",
+   "studyType": "emg",
+   "supports": "EMG: the Copenhagen adduction exercise is a high-intensity exercise for the adductor longus that needs no machine.",
+   "quote": "The Copenhagen Adduction and the hip adduction with an elastic band are dynamic high-intensity exercises, which can easily be performed at any training facility and could therefore be relevant to include in future prevention and treatment programmes."
+  },
+  {
+   "id": "ishoi-2016-copenhagen-adduction",
+   "pmid": "26589483",
+   "doi": "10.1111/sms.12585",
+   "authors": "Ishøi L, Sørensen CN, Kaae NM, Jørgensen LB, Hölmich P, Serner A",
+   "year": 2016,
+   "title": "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial.",
+   "journal": "Scand J Med Sci Sports",
+   "studyType": "rct",
+   "supports": "In a randomized trial in footballers, 8 weeks of Copenhagen adduction training produced a large increase in eccentric hip adduction strength (strength, not muscle size).",
+   "quote": "The CA implemented in-season with an 8-week progressive training program elicited a large significant increase in EHAD, EHAB, and EHAD/EHAB ratio."
+  },
+  {
+   "id": "collings-2026-adductor-forces",
+   "pmid": "41931009",
+   "doi": "10.1249/MSS.0000000000004002",
+   "authors": "Collings TJ, Horsman A, Hams AH et al.",
+   "year": 2026,
+   "title": "Hip Adductor Muscle Forces during Strength Training and Rehabilitation Exercises.",
+   "journal": "Med Sci Sports Exerc",
+   "studyType": "biomechanics",
+   "supports": "EMG-assisted modelling: the Copenhagen adduction exercise produced the highest forces across most hip adductor muscles, and hip-extension exercises (squat, deadlift) loaded the adductor magnus.",
+   "quote": "Copenhagen adduction exercise produced the highest forces across most hip adductor muscles. High adductor magnus (ischiocondylar) forces were generated during hip extension-oriented exercises."
+  },
+  {
+   "id": "evans-2019-belt-squat-emg",
+   "pmid": "28595237",
+   "doi": "10.1519/JSC.0000000000002052",
+   "authors": "Evans TW, McLester CN, Howard JS, McLester JR, Calloway JP",
+   "year": 2019,
+   "title": "Comparison of Muscle Activation Between Back Squats and Belt Squats.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: the machine belt squat showed lower gluteus maximus activation than the back squat at 5RM loads.",
+   "quote": "Overall, results indicate that belt squats may significantly differ in GM activation from back squats. Back squat load, as well as other variables, may be effective in accurately estimating appropriate belt squat load."
+  },
+  {
+   "id": "escamilla-2001-squat-leg-press",
+   "pmid": "11528346",
+   "doi": "10.1097/00005768-200109000-00020",
+   "authors": "Escamilla RF, Fleisig GS, Zheng N et al.",
+   "year": 2001,
+   "title": "Effects of technique variations on knee biomechanics during the squat and leg press.",
+   "journal": "Med Sci Sports Exerc",
+   "studyType": "biomechanics",
+   "supports": "EMG/biomechanics: the squat produced greater quadriceps and hamstring activity than the leg press, and leg-press foot height (high vs low) did not change knee forces.",
+   "quote": "The squat generated greater quadriceps and hamstrings activity than the LPH and LPL, the WS-LPH generated greater hamstrings activity than the NS-LPH, whereas the NS squat produced greater gastrocnemius activity than the WS squat."
+  },
+  {
+   "id": "rossi-2018-squat-leg-press",
+   "pmid": "27735888",
+   "doi": "10.23736/S0022-4707.16.06698-6",
+   "authors": "Rossi FE, Schoenfeld BJ, Ocetnik S et al.",
+   "year": 2018,
+   "title": "Strength, body composition, and functional outcomes in the squat versus leg press exercises.",
+   "journal": "J Sports Med Phys Fitness",
+   "studyType": "rct",
+   "supports": "In a 10-week randomized trial, squat training transferred more to squat strength than leg press training, and both improved functional outcomes (hypertrophy by muscle is not reported in the abstract).",
+   "quote": "These findings suggest that both free weights and machines can improve functional outcomes, and that the extent of transfer may be specific to the given task."
+  },
+  {
+   "id": "gullett-2009-front-back-squat",
+   "pmid": "19002072",
+   "doi": "10.1519/JSC.0b013e31818546bb",
+   "authors": "Gullett JC, Tillman MD, Gutierrez GM, Chow JW",
+   "year": 2009,
+   "title": "A biomechanical comparison of back and front squats in healthy trained individuals.",
+   "journal": "J Strength Cond Res",
+   "studyType": "crossover",
+   "supports": "EMG/biomechanics: the front squat matched the back squat for overall muscle recruitment, with lower knee compressive forces and extensor moments.",
+   "quote": "The front squat was as effective as the back squat in terms of overall muscle recruitment, with significantly less compressive forces and extensor moments."
+  },
+  {
+   "id": "yavuz-2015-front-squat-emg",
+   "pmid": "25630691",
+   "doi": "10.1080/02640414.2014.984240",
+   "authors": "Yavuz HU, Erdağ D, Amca AM, Aritan S",
+   "year": 2015,
+   "title": "Kinematic and EMG activities during front and back squat variations in maximum loads.",
+   "journal": "J Sports Sci",
+   "studyType": "emg",
+   "supports": "EMG at maximal loads: the front squat showed greater vastus medialis activity and the back squat greater semitendinosus activity and trunk lean.",
+   "quote": "Results may suggest that the front squat may be preferred to the back squat for knee extensor development and for preventing possible lumbar injuries during maximum loading."
+  },
+  {
+   "id": "clark-2019-hack-squat-emg",
+   "pmid": "28704312",
+   "doi": "10.1519/JSC.0000000000002144",
+   "authors": "Clark DR, Lambert MI, Hunter AM",
+   "year": 2019,
+   "title": "Trunk Muscle Activation in the Back and Hack Squat at the Same Relative Loads.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: trunk muscle activation was higher in the back squat than in the hack squat, even though hack squat loads were higher.",
+   "quote": "Despite higher absolute tests loads in HS, TMA was higher in BS. Trunk muscle activation is sensitive to load in both exercises."
+  },
+  {
+   "id": "collins-2021-goblet-squat-emg",
+   "pmid": "34341315",
+   "doi": "10.1519/JSC.0000000000004094",
+   "authors": "Collins KS, Klawitter LA, Waldera RW, Mahoney SJ, Christensen BK",
+   "year": 2021,
+   "title": "Differences in Muscle Activity and Kinetics Between the Goblet Squat and Landmine Squat in Men and Women.",
+   "journal": "J Strength Cond Res",
+   "studyType": "emg",
+   "supports": "EMG: the goblet squat produced greater quadriceps (vastus medialis and lateralis) activity than the landmine squat at the same load.",
+   "quote": "The LMS may be useful to balance hamstring to quadriceps activity, increase horizontal loading, and reduce vertical loading. Conversely, the GBS can better target quadriceps activity and increase vertical loading."
+  },
+  {
+   "id": "kassiano-2025-unilateral-bilateral",
+   "pmid": "39794667",
+   "doi": "10.1007/s40279-024-02169-z",
+   "authors": "Kassiano W, Nunes JP, Costa B, Ribeiro AS, Loenneke JP, Cyrino ES",
+   "year": 2025,
+   "title": "Comparison of Muscle Growth and Dynamic Strength Adaptations Induced by Unilateral and Bilateral Resistance Training: A Systematic Review and Meta-analysis.",
+   "journal": "Sports Med",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis found no evidence that unilateral and bilateral resistance training differ for muscle hypertrophy; strength gains were specific to the version trained.",
+   "quote": "On the basis of the limited literature on the topic, we found no evidence of differential muscle hypertrophy between the two exercise selections. Strength gains appear to follow the principle of specificity."
+  },
+  {
+   "id": "speirs-2016-split-squat",
+   "pmid": "26200193",
+   "doi": "10.1519/JSC.0000000000001096",
+   "authors": "Speirs DE, Bennett MA, Finn CV, Turner AP",
+   "year": 2016,
+   "title": "Unilateral vs. Bilateral Squat Training for Strength, Sprints, and Agility in Academy Rugby Players.",
+   "journal": "J Strength Cond Res",
+   "studyType": "rct",
+   "supports": "In a 5-week randomized trial in rugby players, rear-foot-elevated split squat training and back squat training improved lower-body strength similarly.",
+   "quote": "This is the first study to suggest that BI and UNI training interventions may be equally efficacious in improving measures of lower-body strength, 40-m speed, and change of direction in academy level rugby players."
+  },
+  {
+   "id": "mo-2023-single-leg-rdl",
+   "pmid": "38093908",
+   "doi": "10.3389/fphys.2023.1264604",
+   "authors": "Mo RCY, Ngai DCW, Ng CCM, Sin KHS, Luk JTC, Ho IMK",
+   "year": 2023,
+   "title": "Effects of loading positions on the activation of trunk and hip muscles during flywheel and dumbbell single-leg Romanian deadlift exercises.",
+   "journal": "Front Physiol",
+   "studyType": "emg",
+   "supports": "EMG: the dumbbell single-leg Romanian deadlift produced very high gluteus maximus and biceps femoris activity.",
+   "quote": "The overall results demonstrated a very high level of SGM (105.4%-168.6%) and BF (69.6%-122.4%) muscle activities."
+  },
+  {
+   "id": "schoenfeld-2017-low-high-load",
+   "pmid": "28834797",
+   "doi": "10.1519/JSC.0000000000002200",
+   "authors": "Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW",
+   "year": 2017,
+   "title": "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis.",
+   "journal": "J Strength Cond Res",
+   "studyType": "meta_analysis",
+   "supports": "A meta-analysis found similar hypertrophy with low and high loads when sets are taken to failure, while heavy loads gave greater 1RM strength gains.",
+   "quote": "The findings indicate that maximal strength benefits are obtained from the use of heavy loads while muscle hypertrophy can be equally achieved across a spectrum of loading ranges."
+  },
+  {
+   "id": "alonso-fernandez-2019-reverse-nordic",
+   "pmid": "30293403",
+   "doi": "10.23736/S0022-4707.18.08873-4",
+   "authors": "Alonso-Fernandez D, Fernandez-Rodriguez R, Abalo-Núñez R",
+   "year": 2019,
+   "title": "Changes in rectus femoris architecture induced by the reverse nordic hamstring exercises.",
+   "journal": "J Sports Med Phys Fitness",
+   "studyType": "cohort",
+   "supports": "In a single-group study (no control group), 8 weeks of reverse Nordic training increased rectus femoris fascicle length, thickness and cross-sectional area.",
+   "quote": "The eccentric training with RNHE may cause changes in the architectural conditions of RF, which, in addition, are also reversible after a 4-week detraining period."
+  }
+ ],
+ "edges": [
+  {
+   "from": "barbell-back-squat",
+   "to": "barbell-front-squat",
+   "quality": "good",
+   "rationale": "Same squat pattern with the bar in front; EMG comparisons found similar overall muscle recruitment, with less trunk lean and lower knee extensor moments in the front squat.",
+   "citationIds": [
+    "gullett-2009-front-back-squat",
+    "yavuz-2015-front-squat-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "smith-machine-squat",
+   "quality": "good",
+   "rationale": "Same squat pattern on a fixed bar path; one small EMG study found lower activity in some leg muscles than the free-weight squat. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "schwanbeck-2009-smith-squat-emg",
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "hack-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) with the trunk supported; an EMG study found lower trunk muscle activation than the back squat, and no trial compares leg muscle growth between the two.",
+   "citationIds": [
+    "clark-2019-hack-squat-emg",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "In a 10-week trial the leg press improved functional outcomes but transferred less to squat strength, and an EMG study found lower quadriceps and hamstring activity than the squat.",
+   "citationIds": [
+    "rossi-2018-squat-leg-press",
+    "escamilla-2001-squat-leg-press",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "belt-squat",
+   "quality": "acceptable",
+   "rationale": "Squat pattern loaded at the hips instead of the back; one EMG study found lower gluteus maximus activation than the back squat.",
+   "citationIds": [
+    "evans-2019-belt-squat-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "bulgarian-split-squat",
+   "quality": "acceptable",
+   "rationale": "A 5-week trial found rear-foot-elevated split squats and back squats improved lower-body strength similarly; it is done one leg at a time with lighter loads.",
+   "citationIds": [
+    "speirs-2016-split-squat",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-back-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) without a rack; no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "collins-2021-goblet-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "barbell-back-squat",
+   "quality": "good",
+   "rationale": "Same squat pattern; EMG comparisons found similar overall muscle recruitment, with more trunk lean and higher knee extensor moments in the back squat.",
+   "citationIds": [
+    "gullett-2009-front-back-squat",
+    "yavuz-2015-front-squat-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same front-loaded squat pattern (knee and hip extension) without a rack; no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "collins-2021-goblet-squat-emg",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "hack-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on a machine that supports the trunk; no head-to-head trial. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "smith-machine-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on a fixed bar path; no head-to-head trial against the front squat. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2009-smith-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-front-squat",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) with the trunk supported; no head-to-head trial against the front squat. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "barbell-back-squat",
+   "quality": "good",
+   "rationale": "Same squat pattern with a free bar; one small EMG study found higher activity in some leg muscles than the Smith squat. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "schwanbeck-2009-smith-squat-emg",
+    "haugen-2023-free-weight-machine",
+    "schwanbeck-2020-free-weights-machines"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "hack-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "leg-press",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "pendulum-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "collins-2021-goblet-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-squat",
+   "to": "leg-extension",
+   "quality": "suboptimal",
+   "rationale": "Trains the quadriceps only, so the glutes and adductors are lost; in two trials leg extensions grew the rectus femoris more and Smith squats grew the vastus lateralis more.",
+   "citationIds": [
+    "zabaleta-korta-2021-regional-hypertrophy",
+    "kassiano-2026-squat-leg-extension"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "leg-press",
+   "to": "hack-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press",
+   "to": "pendulum-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press",
+   "to": "smith-machine-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press",
+   "to": "belt-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "evans-2019-belt-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "In a 10-week trial both improved functional outcomes and the squat built more squat strength; an EMG study found greater quadriceps and hamstring activity in the squat. It needs a free bar and more skill.",
+   "citationIds": [
+    "rossi-2018-squat-leg-press",
+    "escamilla-2001-squat-leg-press"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "leg-press",
+   "to": "dumbbell-lunge",
+   "quality": "acceptable",
+   "rationale": "A small within-subject trial in untrained women found lunges and inclined leg press produced comparable quadriceps growth; lunges are done one leg at a time with lighter loads.",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "leg-press",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "leg-press",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "pendulum-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on a similar guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "smith-machine-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) with a free bar; an EMG study found higher trunk muscle activation in the back squat, and no trial compares leg muscle growth between the two.",
+   "citationIds": [
+    "clark-2019-hack-squat-emg",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "hack-squat",
+   "to": "belt-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. One EMG study found lower gluteus maximus activation in the belt squat than in the back squat.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "evans-2019-belt-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "bulgarian-split-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) one leg at a time with dumbbells; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "neto-2020-glute-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "hack-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "hack-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on a similar guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "leg-press",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "smith-machine-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on another guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "belt-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. One EMG study found lower gluteus maximus activation in the belt squat than in the back squat.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "evans-2019-belt-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "pendulum-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "belt-squat",
+   "to": "barbell-back-squat",
+   "quality": "good",
+   "rationale": "Same squat pattern with the bar on the back; one EMG study found higher gluteus maximus activation in the back squat than in the belt squat.",
+   "citationIds": [
+    "evans-2019-belt-squat-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "belt-squat",
+   "to": "hack-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on a guided machine; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "belt-squat",
+   "to": "leg-press",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers; no head-to-head trial.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "belt-squat",
+   "to": "pendulum-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers on a guided machine; no head-to-head trial (no pendulum squat studies were found).",
+   "citationIds": [
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "belt-squat",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension); no head-to-head trial. The load you can hold is much lighter. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "collins-2021-goblet-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "goblet-squat",
+   "to": "barbell-front-squat",
+   "quality": "good",
+   "rationale": "Same front-loaded squat pattern (knee and hip extension) and prime movers, with room for heavier loading; no head-to-head trial.",
+   "citationIds": [
+    "gullett-2009-front-back-squat",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "goblet-squat",
+   "to": "smith-machine-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on a fixed bar path with heavier loading; no head-to-head trial. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "goblet-squat",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) with the trunk supported; no head-to-head trial. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "goblet-squat",
+   "to": "dumbbell-lunge",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) one leg at a time; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "neto-2020-glute-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "goblet-squat",
+   "to": "bodyweight-squat",
+   "quality": "suboptimal",
+   "rationale": "Same joint actions (knee and hip extension) with no added load; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-squat",
+   "to": "goblet-squat",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) and prime movers with added load; no head-to-head trial.",
+   "citationIds": [
+    "collins-2021-goblet-squat-emg",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "good",
+   "rationale": "Same joint actions (knee and hip extension) one leg at a time, still with no equipment; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-squat",
+   "to": "step-up",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) one leg at a time on a box or bench; no head-to-head trial. An EMG review ranks step-ups among the highest for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-squat",
+   "to": "dumbbell-lunge",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) one leg at a time with added load; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "neto-2020-glute-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-squat",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on a machine with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "bulgarian-split-squat",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers; no head-to-head trial. An EMG review lists both lunges and split squats as very high for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "step-up",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers; no head-to-head trial. An EMG review ranks step-ups highest for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "rationale": "Same lunge pattern with no added load; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "A small within-subject trial in untrained women found inclined leg press and lunges produced comparable quadriceps growth; the leg press is bilateral and needs no balance.",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "goblet-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs with the same equipment; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "collins-2021-goblet-squat-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-lunge",
+   "to": "smith-machine-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs with a guided bar; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bulgarian-split-squat",
+   "to": "dumbbell-lunge",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers without a bench; no head-to-head trial. An EMG review lists both lunges and split squats as very high for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bulgarian-split-squat",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "A 5-week trial found back squats and rear-foot-elevated split squats improved lower-body strength similarly; the back squat is bilateral and allows heavier loads.",
+   "citationIds": [
+    "speirs-2016-split-squat",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "bulgarian-split-squat",
+   "to": "step-up",
+   "quality": "acceptable",
+   "rationale": "Same single-leg joint actions (knee and hip extension); no head-to-head trial. An EMG review ranks step-ups highest for gluteus maximus activation; it is harder to load heavily.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bulgarian-split-squat",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "rationale": "Same single-leg pattern with no added load or bench; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bulgarian-split-squat",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs with no balance demand; no head-to-head trial for the split squat, though a small trial found lunges and leg press grew the quadriceps comparably.",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-reverse-lunge",
+   "to": "dumbbell-lunge",
+   "quality": "good",
+   "rationale": "Same lunge pattern and prime movers with added load; no head-to-head trial.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-reverse-lunge",
+   "to": "bulgarian-split-squat",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers with added load; no head-to-head trial.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-reverse-lunge",
+   "to": "step-up",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension); in an EMG study the lateral step-up and the lunge both reached strengthening-level quadriceps (vastus medialis) activity.",
+   "citationIds": [
+    "ekstrom-2007-core-hip-emg",
+    "neto-2020-glute-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "bodyweight-reverse-lunge",
+   "to": "bodyweight-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs, so each leg carries less load; no head-to-head trial.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "step-up",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) with no box needed; in an EMG study the lateral step-up and the lunge both reached strengthening-level quadriceps (vastus medialis) activity.",
+   "citationIds": [
+    "ekstrom-2007-core-hip-emg",
+    "neto-2020-glute-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "step-up",
+   "to": "dumbbell-lunge",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers; no head-to-head trial. An EMG review lists both among the highest for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "step-up",
+   "to": "bulgarian-split-squat",
+   "quality": "good",
+   "rationale": "Same single-leg joint actions (knee and hip extension) and prime movers; no head-to-head trial. An EMG review lists both among the highest for gluteus maximus activation.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "step-up",
+   "to": "bodyweight-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs with no equipment, so each leg carries less load; no head-to-head trial.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "step-up",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) on two legs with heavier loading and no balance demand; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "trap-bar-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same lift with a different bar; EMG studies found more quadriceps and less hamstring and erector spinae activity with the trap bar, which shifts load from the hip and lumbar spine toward the knee.",
+   "citationIds": [
+    "camara-2016-hex-bar-emg",
+    "andersen-2018-deadlift-variants-emg",
+    "swinton-2011-hex-bar-deadlift"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge without the knee drive from the floor; an EMG review found the hamstrings are more active than the erector spinae in the Romanian deadlift, whereas deadlifts in general favour the erector spinae and quadriceps.",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg",
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "barbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Loaded hip extension; an EMG study found the hip thrust gave the highest gluteus maximus activation of the three lifts tested and lower biceps femoris activation than the barbell deadlift.",
+   "citationIds": [
+    "andersen-2018-deadlift-variants-emg",
+    "plotkin-2023-hip-thrust-squat"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "good-morning",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension with the spine held rigid) for hamstrings, glutes and lower back; no head-to-head trial. Loads are lighter and the quadriceps and grip are not trained.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "martin-fuentes-2020-deadlift-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "back-extension",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension against a rigid spine) for glutes, hamstrings and lower back; no head-to-head trial against the deadlift. It cannot be loaded comparably.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "conventional-deadlift",
+   "to": "kettlebell-swing",
+   "quality": "suboptimal",
+   "rationale": "Same hip-hinge pattern done ballistically with a much lighter load; no head-to-head trial. A 6-week trial found swings improved maximal strength, but hypertrophy was not measured.",
+   "citationIds": [
+    "mcgill-2012-kettlebell-swing",
+    "lake-2012-kettlebell-training"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "conventional-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same lift with a straight bar; EMG studies found more hamstring and erector spinae and less quadriceps activity than with the trap bar.",
+   "citationIds": [
+    "camara-2016-hex-bar-emg",
+    "andersen-2018-deadlift-variants-emg",
+    "swinton-2011-hex-bar-deadlift"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) under heavy load; no head-to-head trial. A biomechanics study found the trap bar raises the knee moment compared with the straight bar deadlift; grip and upper back do less.",
+   "citationIds": [
+    "swinton-2011-hex-bar-deadlift",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Same joint actions (knee and hip extension) for quadriceps and glutes; no head-to-head trial. The lower back, upper back and grip are not trained.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "swinton-2011-hex-bar-deadlift"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Hip hinge that keeps glutes and lower back but trades quadriceps for hamstrings; an EMG review found the hamstrings are more active than the erector spinae in the Romanian deadlift.",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg",
+    "camara-2016-hex-bar-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "trap-bar-deadlift",
+   "to": "barbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Loaded hip extension; an EMG study found higher gluteus maximus activation in the hip thrust than in the hex bar deadlift. The quadriceps and back do less.",
+   "citationIds": [
+    "andersen-2018-deadlift-variants-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "back-extension",
+   "quality": "good",
+   "rationale": "An EMG study found both activated the gluteus maximus more than a seated back extension machine, with no difference in erector spinae activation and higher biceps femoris activation in the 45° back extension; it is harder to load heavily.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "single-leg-romanian-deadlift",
+   "quality": "good",
+   "rationale": "Same hip hinge one leg at a time; no head-to-head trial. An EMG study found very high gluteus maximus and biceps femoris activity in the dumbbell single-leg version. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "mo-2023-single-leg-rdl",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "good-morning",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge with the bar on the back; an EMG study that included both found hamstring activity was highest in the Romanian deadlift and glute-ham raise.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same straight-legged hip hinge against a cable; an EMG study found lower lumbar extensor and hamstring activation than in the Romanian deadlift.",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "glute-ham-raise",
+   "quality": "acceptable",
+   "rationale": "An EMG study found hamstring activity was highest in the Romanian deadlift and the glute-ham raise; the glute-ham raise adds knee flexion and uses bodyweight.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "kettlebell-swing",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge done ballistically with a lighter load; an EMG study found very high, semitendinosus-biased hamstring activity in both.",
+   "citationIds": [
+    "zebis-2013-hamstring-emg",
+    "mcgill-2012-kettlebell-swing"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "conventional-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge started from the floor with more knee bend; an EMG review found deadlifts in general favour the erector spinae and quadriceps, whereas the hamstrings are more active than the erector spinae in the Romanian deadlift.",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "romanian-deadlift",
+   "to": "seated-leg-curl",
+   "quality": "suboptimal",
+   "rationale": "Trains the hamstrings through knee flexion instead of hip extension, so the glutes and lower back are lost; no head-to-head trial.",
+   "citationIds": [
+    "hu-2026-hamstring-anatomy",
+    "maeo-2021-seated-leg-curl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-leg-romanian-deadlift",
+   "to": "romanian-deadlift",
+   "quality": "good",
+   "rationale": "Same hip hinge on two legs with heavier loading and less balance demand; no head-to-head trial. A meta-analysis found no hypertrophy difference between unilateral and bilateral training in general.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "mo-2023-single-leg-rdl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-leg-romanian-deadlift",
+   "to": "back-extension",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension) and prime movers; no head-to-head trial for the single-leg version. An EMG study found no difference in erector spinae activation between the 45° back extension and the Romanian deadlift.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-leg-romanian-deadlift",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) against a cable; no head-to-head trial for the single-leg version. An EMG study found lower lumbar extensor and hamstring activation than in the Romanian deadlift.",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-leg-romanian-deadlift",
+   "to": "kettlebell-swing",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge done ballistically on two legs; no head-to-head trial for the single-leg version. An EMG study found very high hamstring activity in both the swing and the Romanian deadlift.",
+   "citationIds": [
+    "zebis-2013-hamstring-emg",
+    "mcgill-2012-kettlebell-swing"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "single-leg-romanian-deadlift",
+   "to": "nordic-hamstring-curl",
+   "quality": "suboptimal",
+   "rationale": "No-equipment hamstring option that works through knee flexion, so the glutes and lower back are lost; no head-to-head trial against this exercise.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "good-morning",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge with the load in the hands and no rack; an EMG study that included both found hamstring activity was highest in the Romanian deadlift and glute-ham raise.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "good-morning",
+   "to": "back-extension",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension against a rigid spine) and prime movers; no head-to-head trial against the good morning. It is harder to load heavily.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "good-morning",
+   "to": "single-leg-romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge one leg at a time with dumbbells; no head-to-head trial. An EMG study found very high gluteus maximus and biceps femoris activity in the single-leg Romanian deadlift.",
+   "citationIds": [
+    "mo-2023-single-leg-rdl",
+    "kassiano-2025-unilateral-bilateral"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "good-morning",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) against a cable; no head-to-head trial against the good morning. An EMG study found lower lumbar extensor and hamstring activation than in the Romanian deadlift.",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "good-morning",
+   "to": "machine-back-extension",
+   "quality": "suboptimal",
+   "rationale": "Keeps the lower back but mostly loses glutes and hamstrings; no head-to-head trial against the good morning. An EMG study found lower glute and hamstring activation on the seated machine than in the Romanian deadlift.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge done slowly with a heavier load; an EMG study found very high, semitendinosus-biased hamstring activity in both. The ballistic element is lost.",
+   "citationIds": [
+    "zebis-2013-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension from a hinge) for glutes and hamstrings; no head-to-head trial. The ballistic element is lost.",
+   "citationIds": [
+    "dicus-2023-hinge-emg",
+    "mcgill-2012-kettlebell-swing"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "barbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes with heavier loading; no head-to-head trial. Hamstrings and lower back do less and the ballistic element is lost.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "andersen-2018-deadlift-variants-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "single-leg-romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same hip hinge one leg at a time, also possible with a dumbbell; no head-to-head trial for the single-leg version. The ballistic element is lost.",
+   "citationIds": [
+    "mo-2023-single-leg-rdl",
+    "zebis-2013-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "back-extension",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for glutes, hamstrings and lower back; no head-to-head trial. The ballistic element is lost.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "kettlebell-swing",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "No-equipment hip extension for the glutes; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation, and the hinge and lower back work are lost.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "romanian-deadlift",
+   "quality": "good",
+   "rationale": "Same straight-legged hip hinge with free weights; an EMG study found higher lumbar extensor and hamstring activation in the Romanian deadlift than in the pull-through.",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "back-extension",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension) and prime movers; no head-to-head trial against the pull-through.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg",
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "kettlebell-swing",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension from a hinge) done ballistically; no head-to-head trial.",
+   "citationIds": [
+    "mcgill-2012-kettlebell-swing",
+    "zebis-2013-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "barbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes with heavier loading; no head-to-head trial.",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "contreras-2015-hip-thrust-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "single-leg-romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension from a hinge) one leg at a time with a dumbbell or kettlebell; no head-to-head trial.",
+   "citationIds": [
+    "mo-2023-single-leg-rdl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-pull-through",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "No-equipment hip extension for the glutes; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "back-extension",
+   "to": "romanian-deadlift",
+   "quality": "good",
+   "rationale": "An EMG study found both activated the gluteus maximus more than a seated back extension machine, with no difference in erector spinae activation and lower biceps femoris activation in the Romanian deadlift.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "back-extension",
+   "to": "good-morning",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension against a rigid spine) and prime movers; no head-to-head trial against the back extension. It needs a barbell and rack and more skill.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "back-extension",
+   "to": "machine-back-extension",
+   "quality": "acceptable",
+   "rationale": "An EMG study found the same erector spinae activation on the seated machine but much lower gluteus maximus and biceps femoris activation than the 45° back extension.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "back-extension",
+   "to": "single-leg-romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) one leg at a time with a dumbbell or kettlebell; no head-to-head trial.",
+   "citationIds": [
+    "mo-2023-single-leg-rdl"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "back-extension",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) against a cable; no head-to-head trial against the back extension. An EMG study found lower lumbar extensor and hamstring activation than in the Romanian deadlift.",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "back-extension",
+   "to": "glute-ham-raise",
+   "quality": "acceptable",
+   "rationale": "Trains hamstrings, glutes and lower back with added knee flexion; no head-to-head trial. The lower back does less of the work.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "back-extension",
+   "to": "nordic-hamstring-curl",
+   "quality": "suboptimal",
+   "rationale": "No-equipment option that keeps the hamstrings but loses glutes and lower back; no head-to-head trial names the 45° back extension. In a 10-week trial of Nordic versus hip-extension training both grew the semitendinosus, with less biceps femoris long head growth from Nordics.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-back-extension",
+   "to": "back-extension",
+   "quality": "good",
+   "rationale": "An EMG study found the same erector spinae activation as the seated machine, with much higher gluteus maximus and biceps femoris activation in the 45° back extension.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-back-extension",
+   "to": "romanian-deadlift",
+   "quality": "good",
+   "rationale": "An EMG study found the same erector spinae activation as the seated machine, with higher gluteus maximus and biceps femoris activation in the Romanian deadlift.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-back-extension",
+   "to": "good-morning",
+   "quality": "acceptable",
+   "rationale": "Trains the lower back by holding the spine rigid during a hip hinge instead of moving it; no head-to-head trial. It needs a barbell and rack and more skill.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-back-extension",
+   "to": "conventional-deadlift",
+   "quality": "acceptable",
+   "rationale": "Trains the lower back by holding the spine rigid under load; no head-to-head trial. An EMG review found high erector spinae activation in deadlifts; it is a far more demanding whole-body lift.",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg",
+    "camara-2016-hex-bar-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "machine-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover on a machine; no head-to-head trial. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "dumbbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover; no head-to-head trial. A dumbbell limits the load. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "A 9-week trial found similar gluteal growth from squats and hip thrusts, with more quadriceps and adductor growth from squats; glute EMG is lower in the squat.",
+   "citationIds": [
+    "plotkin-2023-hip-thrust-squat",
+    "contreras-2015-hip-thrust-emg"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "conventional-deadlift",
+   "quality": "acceptable",
+   "rationale": "Loaded hip extension; an EMG study found higher biceps femoris activation in the barbell deadlift, while the hip thrust gave the highest gluteus maximus activation of the three lifts tested.",
+   "citationIds": [
+    "andersen-2018-deadlift-variants-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes; no head-to-head trial. It is harder to load heavily.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "barbell-hip-thrust",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "Same joint action (hip extension with bent knees) with no added load; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-thrust",
+   "to": "barbell-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover with a barbell; no head-to-head trial. Trials comparing free weights with machines in general found similar muscle growth.",
+   "citationIds": [
+    "haugen-2023-free-weight-machine",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-thrust",
+   "to": "dumbbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover; no head-to-head trial. A dumbbell limits the load. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "schoenfeld-2017-low-high-load",
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-thrust",
+   "to": "barbell-back-squat",
+   "quality": "acceptable",
+   "rationale": "A 9-week trial of hip thrust versus squat training found similar gluteal growth, with more quadriceps and adductor growth from squats (the trial did not use a machine hip thrust). No trial compared these two exercises directly.",
+   "citationIds": [
+    "plotkin-2023-hip-thrust-squat"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-thrust",
+   "to": "cable-glute-kickback",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes one leg at a time; no head-to-head trial. It cannot be loaded as heavily.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-thrust",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "Same joint action (hip extension with bent knees) with no added load; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-hip-thrust",
+   "to": "barbell-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover with heavier loading; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "contreras-2015-hip-thrust-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-hip-thrust",
+   "to": "machine-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover on a machine; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "haugen-2023-free-weight-machine"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-hip-thrust",
+   "to": "cable-pull-through",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes with no bench or dumbbell; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "dicus-2023-hinge-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-hip-thrust",
+   "to": "cable-glute-kickback",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes one leg at a time; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-hip-thrust",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "Same joint action (hip extension with bent knees) with no added load; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-bridge",
+   "to": "dumbbell-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-bridge",
+   "to": "barbell-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "contreras-2015-hip-thrust-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-bridge",
+   "to": "machine-hip-thrust",
+   "quality": "good",
+   "rationale": "Same joint action (hip extension with bent knees) and prime mover with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-bridge",
+   "to": "quadruped-hip-extension",
+   "quality": "acceptable",
+   "rationale": "Another no-equipment glute exercise, one leg at a time; a fine-wire EMG study found bridging and quadruped hip extension both activate the gluteal muscles more than the tensor fasciae latae.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-glute-kickback",
+   "to": "cable-glute-kickback",
+   "quality": "good",
+   "rationale": "Same joint action (single-leg hip extension) and prime mover against a cable; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-glute-kickback",
+   "to": "quadruped-hip-extension",
+   "quality": "acceptable",
+   "rationale": "Same joint action (single-leg hip extension) with no added load; no head-to-head trial. A meta-analysis notes kneeling hip extensions can grow the gluteus maximus. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "selkowitz-2013-gluteal-tfl-emg",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-glute-kickback",
+   "to": "machine-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes on two legs with heavier loading; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-glute-kickback",
+   "to": "back-extension",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes; no head-to-head trial. An EMG study found high gluteus maximus activation in the 45° back extension; hamstrings and lower back work more.",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-glute-kickback",
+   "to": "dumbbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes on two legs; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-glute-kickback",
+   "to": "machine-glute-kickback",
+   "quality": "good",
+   "rationale": "Same joint action (single-leg hip extension) and prime mover on a machine; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-glute-kickback",
+   "to": "quadruped-hip-extension",
+   "quality": "acceptable",
+   "rationale": "Same joint action (single-leg hip extension) with no added load; no head-to-head trial. A meta-analysis notes kneeling hip extensions can grow the gluteus maximus. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "selkowitz-2013-gluteal-tfl-emg",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-glute-kickback",
+   "to": "dumbbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes on two legs; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-glute-kickback",
+   "to": "machine-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes on two legs with heavier loading; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-glute-kickback",
+   "to": "glute-bridge",
+   "quality": "suboptimal",
+   "rationale": "No-equipment hip extension for the glutes; no head-to-head trial. An EMG study found bodyweight bridges stay below strengthening-level activation.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "quadruped-hip-extension",
+   "to": "cable-glute-kickback",
+   "quality": "good",
+   "rationale": "Same joint action (single-leg hip extension) and prime mover with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "quadruped-hip-extension",
+   "to": "machine-glute-kickback",
+   "quality": "good",
+   "rationale": "Same joint action (single-leg hip extension) and prime mover with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "quadruped-hip-extension",
+   "to": "glute-bridge",
+   "quality": "good",
+   "rationale": "Another no-equipment glute exercise; a fine-wire EMG study found bridging and quadruped hip extension both activate the gluteal muscles more than the tensor fasciae latae.",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "quadruped-hip-extension",
+   "to": "dumbbell-hip-thrust",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip extension) for the glutes on two legs with added load; no head-to-head trial.",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-extension",
+   "to": "smith-machine-squat",
+   "quality": "acceptable",
+   "rationale": "Keeps the quadriceps and adds glutes; in two trials Smith squats grew the vastus lateralis more but the rectus femoris less than leg extensions.",
+   "citationIds": [
+    "zabaleta-korta-2021-regional-hypertrophy",
+    "kassiano-2026-squat-leg-extension"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "leg-extension",
+   "to": "hack-squat",
+   "quality": "acceptable",
+   "rationale": "Knee extension within a squat pattern; no head-to-head trial for the hack squat. Squat training grew the knee extensors but not the rectus femoris in one trial, so that head is under-trained.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "kassiano-2026-squat-leg-extension"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-extension",
+   "to": "leg-press",
+   "quality": "acceptable",
+   "rationale": "Knee extension within a squat pattern; no head-to-head trial against the leg extension. One small trial found leg press training increased vastus lateralis and rectus femoris thickness.",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-extension",
+   "to": "reverse-nordic",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee extension) with no equipment and the hips extended; no head-to-head trial. An uncontrolled 8-week study reported rectus femoris growth; it is hard to load progressively.",
+   "citationIds": [
+    "alonso-fernandez-2019-reverse-nordic",
+    "larsen-2025-leg-extension-hip"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-extension",
+   "to": "dumbbell-lunge",
+   "quality": "acceptable",
+   "rationale": "Knee extension within a lunge pattern, with dumbbells only; no head-to-head trial against the leg extension. One small trial found lunge training increased vastus lateralis and rectus femoris thickness.",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "reverse-nordic",
+   "to": "leg-extension",
+   "quality": "good",
+   "rationale": "Same joint action (knee extension) and prime mover with adjustable load; no head-to-head trial. Leg extensions grew the rectus femoris in trials, more so with a reclined torso.",
+   "citationIds": [
+    "alonso-fernandez-2019-reverse-nordic",
+    "larsen-2025-leg-extension-hip",
+    "kassiano-2026-squat-leg-extension"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "reverse-nordic",
+   "to": "hack-squat",
+   "quality": "acceptable",
+   "rationale": "Knee extension within a squat pattern; no head-to-head trial. Squat training grew the knee extensors but not the rectus femoris in one trial, so that head is under-trained.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "kassiano-2026-squat-leg-extension"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "reverse-nordic",
+   "to": "bulgarian-split-squat",
+   "quality": "acceptable",
+   "rationale": "Knee extension within a single-leg squat pattern, adding glutes; no head-to-head trial. The rectus femoris is likely under-trained, as in squat training.",
+   "citationIds": [
+    "kassiano-2025-unilateral-bilateral",
+    "kubo-2019-squat-depth"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "reverse-nordic",
+   "to": "bodyweight-reverse-lunge",
+   "quality": "acceptable",
+   "rationale": "Another no-equipment quadriceps option; no head-to-head trial. An EMG study found the lunge reached strengthening-level vastus medialis activity; the load per rep is lower.",
+   "citationIds": [
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-leg-curl",
+   "to": "lying-leg-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion); in a 12-week trial lying (prone) leg curls grew the hamstrings less than seated leg curls, though both grew them.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "seated-leg-curl",
+   "to": "glute-ham-raise",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover using bodyweight; no head-to-head trial. An EMG study found hamstring activity was highest in the glute-ham raise and Romanian deadlift.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-leg-curl",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion) with no equipment; no head-to-head trial against leg curls. Nordic training grew the semitendinosus in a 10-week trial; the load is hard to adjust.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-leg-curl",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Trains the hamstrings through hip extension instead of knee flexion, adding glutes; no head-to-head trial. Hip-extension exercise activates the biarticular hamstrings more than the biceps femoris short head.",
+   "citationIds": [
+    "bourne-2017-hamstring-activation",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "seated-leg-curl",
+   "to": "stability-ball-leg-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion) using bodyweight on a ball; no head-to-head trial. An EMG study rated the ball leg curl a high-intensity hamstring exercise; the load is hard to progress.",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lying-leg-curl",
+   "to": "seated-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion); in a 12-week trial seated leg curls grew the hamstrings more than lying (prone) leg curls.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "lying-leg-curl",
+   "to": "glute-ham-raise",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) using bodyweight; an EMG study that included a leg curl found hamstring activity was highest in the glute-ham raise and Romanian deadlift.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "lying-leg-curl",
+   "to": "nordic-hamstring-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion) with no equipment; no head-to-head trial against leg curls. Nordic training grew the semitendinosus in a 10-week trial; the load is hard to adjust.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "lying-leg-curl",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Trains the hamstrings through hip extension, adding glutes; an EMG study found the lying leg curl activated the lower hamstrings more than the stiff-legged deadlift.",
+   "citationIds": [
+    "schoenfeld-2015-hamstring-regional-emg",
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "lying-leg-curl",
+   "to": "stability-ball-leg-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion) using bodyweight on a ball; no head-to-head trial. An EMG study rated the ball leg curl a high-intensity hamstring exercise; the load is hard to progress.",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "glute-ham-raise",
+   "quality": "good",
+   "rationale": "Same joint action (bodyweight knee flexion) and prime mover, easier to scale on the bench; no head-to-head trial.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "seated-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover with adjustable load; no head-to-head trial against the Nordic. Seated leg curls grew the hamstrings more than lying leg curls in a 12-week trial.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "lying-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover with adjustable load; no head-to-head trial against the Nordic.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "stability-ball-leg-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion); an EMG study rated both the Nordic and the stability-ball leg curl as high-intensity hamstring exercises. The ball version is easier.",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "back-extension",
+   "quality": "acceptable",
+   "rationale": "Trains the hamstrings through hip extension instead of knee flexion; no head-to-head trial names the 45° back extension. In a 10-week trial hip-extension training grew the biceps femoris long head more than Nordics, with similar semitendinosus growth.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "nordic-hamstring-curl",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "Trains the hamstrings through hip extension instead of knee flexion, adding glutes; no head-to-head trial against the Romanian deadlift itself.",
+   "citationIds": [
+    "bourne-2017-hamstring-activation",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-ham-raise",
+   "to": "nordic-hamstring-curl",
+   "quality": "good",
+   "rationale": "Same joint action (bodyweight knee flexion) and prime mover with no bench; no head-to-head trial. It is harder to scale.",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-ham-raise",
+   "to": "seated-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover with adjustable load; no head-to-head trial against the glute-ham raise.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "glute-ham-raise",
+   "to": "lying-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) with adjustable load; an EMG study that included a leg curl found hamstring activity was highest in the glute-ham raise and Romanian deadlift.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "maeo-2021-seated-leg-curl"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "glute-ham-raise",
+   "to": "romanian-deadlift",
+   "quality": "acceptable",
+   "rationale": "An EMG study found hamstring activity was highest in the glute-ham raise and the Romanian deadlift; the Romanian deadlift works through hip extension only.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "glute-ham-raise",
+   "to": "stability-ball-leg-curl",
+   "quality": "acceptable",
+   "rationale": "Same joint action (knee flexion) on a ball; no head-to-head trial. The load is lighter and hard to progress.",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "stability-ball-leg-curl",
+   "to": "nordic-hamstring-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) with no equipment; an EMG study rated both the stability-ball leg curl and the Nordic as high-intensity hamstring exercises. The Nordic is much harder.",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "stability-ball-leg-curl",
+   "to": "seated-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover with adjustable load; no head-to-head trial against the ball leg curl.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "stability-ball-leg-curl",
+   "to": "lying-leg-curl",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover with adjustable load; no head-to-head trial against the ball leg curl.",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "stability-ball-leg-curl",
+   "to": "glute-ham-raise",
+   "quality": "good",
+   "rationale": "Same joint action (knee flexion) and prime mover; no head-to-head trial.",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg",
+    "hu-2026-hamstring-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-abduction",
+   "to": "cable-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers, standing and one leg at a time; no head-to-head trial. An EMG review found high gluteus medius activity in standing hip abduction with elastic resistance at the ankle (a band, not a cable).",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "macadam-2015-hip-abduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-abduction",
+   "to": "banded-lateral-walk",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip abduction) against a band while standing; no head-to-head trial. A review of EMG studies reports moderate to high gluteus medius activation; loading is limited by the band.",
+   "citationIds": [
+    "gonzalez-de-la-flor-2025-band-walks",
+    "shah-2023-gluteus-medius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-abduction",
+   "to": "side-lying-hip-abduction",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip abduction) with no equipment; no head-to-head trial. EMG studies found high gluteus medius activity, but only the leg's weight is lifted. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "distefano-2009-gluteal-emg",
+    "macadam-2015-hip-abduction-emg",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-abduction",
+   "to": "machine-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) on a machine; no head-to-head trial.",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "trammell-2023-tfl-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-abduction",
+   "to": "banded-lateral-walk",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip abduction) against a band; no head-to-head trial. A review of EMG studies reports moderate to high gluteus medius activation; loading is limited by the band.",
+   "citationIds": [
+    "gonzalez-de-la-flor-2025-band-walks",
+    "shah-2023-gluteus-medius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-abduction",
+   "to": "side-lying-hip-abduction",
+   "quality": "acceptable",
+   "rationale": "Same joint action (hip abduction) with no equipment; no head-to-head trial. An EMG review lists both standing and side-lying abduction among the highest for the gluteus medius. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "macadam-2015-hip-abduction-emg",
+    "distefano-2009-gluteal-emg",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "banded-lateral-walk",
+   "to": "machine-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) with adjustable load; no head-to-head trial.",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "gonzalez-de-la-flor-2025-band-walks"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "banded-lateral-walk",
+   "to": "cable-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) one leg at a time; no head-to-head trial.",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "macadam-2015-hip-abduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "banded-lateral-walk",
+   "to": "side-lying-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) with no equipment; no head-to-head trial. One EMG study found side-lying abduction was the best of 12 exercises for the gluteus medius.",
+   "citationIds": [
+    "distefano-2009-gluteal-emg",
+    "macadam-2015-hip-abduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-lying-hip-abduction",
+   "to": "machine-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) with adjustable load; no head-to-head trial.",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "trammell-2023-tfl-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-lying-hip-abduction",
+   "to": "cable-hip-abduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) with adjustable load; no head-to-head trial. An EMG review lists both among the highest for the gluteus medius.",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "macadam-2015-hip-abduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-lying-hip-abduction",
+   "to": "banded-lateral-walk",
+   "quality": "good",
+   "rationale": "Same joint action (hip abduction) and prime movers (gluteus medius and minimus) against a band; no head-to-head trial.",
+   "citationIds": [
+    "gonzalez-de-la-flor-2025-band-walks",
+    "shah-2023-gluteus-medius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-lying-hip-abduction",
+   "to": "side-plank",
+   "quality": "acceptable",
+   "rationale": "Another no-equipment option; in an EMG study that also measured active hip abduction, the side bridge reached strengthening-level gluteus medius activity. The hip is held still instead of moved.",
+   "citationIds": [
+    "ekstrom-2007-core-hip-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "machine-hip-adduction",
+   "to": "cable-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers one leg at a time; no head-to-head trial.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-adduction",
+   "to": "copenhagen-plank",
+   "quality": "acceptable",
+   "rationale": "Hip adduction against bodyweight; no head-to-head trial against the machine. EMG shows high adductor activity and an 8-week trial found large adduction strength gains; the load is hard to adjust.",
+   "citationIds": [
+    "serner-2014-hip-adduction-emg",
+    "ishoi-2016-copenhagen-adduction",
+    "collings-2026-adductor-forces"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-adduction",
+   "to": "side-lying-hip-adduction",
+   "quality": "suboptimal",
+   "rationale": "Same joint action (hip adduction) lifting only the leg's weight; no head-to-head trial. A modelling study found lower adductor forces in the lying leg lift than in the Copenhagen exercise.",
+   "citationIds": [
+    "collings-2026-adductor-forces",
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-hip-adduction",
+   "to": "barbell-back-squat",
+   "quality": "suboptimal",
+   "rationale": "Not an adduction movement; no head-to-head trial. Squat training increased adductor volume in two trials, probably through the adductor magnus acting as a hip extensor.",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "plotkin-2023-hip-thrust-squat",
+    "jeno-2026-adductor-magnus-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-adduction",
+   "to": "machine-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers on a machine; no head-to-head trial.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-adduction",
+   "to": "copenhagen-plank",
+   "quality": "acceptable",
+   "rationale": "Hip adduction against bodyweight; no head-to-head trial against the cable. EMG shows high adductor activity and an 8-week trial found large adduction strength gains; the load is hard to adjust.",
+   "citationIds": [
+    "serner-2014-hip-adduction-emg",
+    "ishoi-2016-copenhagen-adduction"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "cable-hip-adduction",
+   "to": "side-lying-hip-adduction",
+   "quality": "suboptimal",
+   "rationale": "Same joint action (single-leg hip adduction) lifting only the leg's weight; no head-to-head trial. A modelling study found lower adductor forces in the lying leg lift than in the Copenhagen exercise.",
+   "citationIds": [
+    "collings-2026-adductor-forces",
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "copenhagen-plank",
+   "to": "machine-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers with adjustable load; no head-to-head trial against the Copenhagen exercise.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy",
+    "serner-2014-hip-adduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "copenhagen-plank",
+   "to": "cable-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers one leg at a time with adjustable load; no head-to-head trial.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy",
+    "serner-2014-hip-adduction-emg"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "copenhagen-plank",
+   "to": "side-lying-hip-adduction",
+   "quality": "acceptable",
+   "rationale": "No-equipment hip adduction; an EMG-assisted modelling study found lower adductor forces in the lying leg lift than in the Copenhagen exercise.",
+   "citationIds": [
+    "collings-2026-adductor-forces"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "side-lying-hip-adduction",
+   "to": "copenhagen-plank",
+   "quality": "good",
+   "rationale": "Hip adduction against bodyweight; an EMG-assisted modelling study found higher adductor forces in the Copenhagen exercise than in the lying leg lift. It is considerably harder.",
+   "citationIds": [
+    "collings-2026-adductor-forces",
+    "serner-2014-hip-adduction-emg"
+   ],
+   "evidence": "emg"
+  },
+  {
+   "from": "side-lying-hip-adduction",
+   "to": "machine-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers with adjustable load; no head-to-head trial.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "side-lying-hip-adduction",
+   "to": "cable-hip-adduction",
+   "quality": "good",
+   "rationale": "Same joint action (hip adduction) and prime movers one leg at a time with adjustable load; no head-to-head trial.",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-standing-calf-raise",
+   "to": "smith-machine-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-standing-calf-raise",
+   "to": "leg-press-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two. A trial using leg-press calf raises found gastrocnemius growth, most in the stretched part of the range.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kassiano-2023-calf-rom"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-standing-calf-raise",
+   "to": "dumbbell-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial. Load is limited by grip and balance.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-standing-calf-raise",
+   "to": "bodyweight-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers, one leg at a time with no equipment; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-standing-calf-raise",
+   "to": "machine-seated-calf-raise",
+   "quality": "suboptimal",
+   "rationale": "In a 12-week trial seated (bent-knee) calf raises grew the soleus as much as standing ones but produced little gastrocnemius growth.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-seated-calf-raise",
+   "to": "machine-standing-calf-raise",
+   "quality": "good",
+   "rationale": "In a 12-week trial standing calf raises grew the soleus as much as seated ones and grew the gastrocnemius more.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "trial"
+  },
+  {
+   "from": "machine-seated-calf-raise",
+   "to": "leg-press-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion) with the knee straight; no head-to-head trial between these two. Calf raises with the knee straight grew the gastrocnemius more than seated ones in a 12-week trial.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise",
+    "kassiano-2023-calf-rom"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-calf-raise",
+   "to": "smith-machine-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion) with the knee straight; no head-to-head trial between these two. Calf raises with the knee straight grew the gastrocnemius more than seated ones in a 12-week trial.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise",
+    "bordoni-2026-gastrocnemius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-calf-raise",
+   "to": "dumbbell-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion) with the knee straight; no head-to-head trial between these two. Load is limited by grip and balance.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise",
+    "bordoni-2026-gastrocnemius-anatomy"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "machine-seated-calf-raise",
+   "to": "bodyweight-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion) with the knee straight and no equipment; no head-to-head trial between these two. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press-calf-raise",
+   "to": "machine-standing-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press-calf-raise",
+   "to": "smith-machine-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press-calf-raise",
+   "to": "dumbbell-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial. Load is limited by grip and balance.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press-calf-raise",
+   "to": "bodyweight-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers, one leg at a time with no equipment; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "leg-press-calf-raise",
+   "to": "machine-seated-calf-raise",
+   "quality": "suboptimal",
+   "rationale": "In a 12-week trial seated (bent-knee) calf raises grew the soleus as much as standing ones but produced little gastrocnemius growth. No trial compared these two exercises directly.",
+   "citationIds": [
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-calf-raise",
+   "to": "machine-standing-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-calf-raise",
+   "to": "leg-press-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kassiano-2023-calf-rom"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-calf-raise",
+   "to": "dumbbell-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers; no head-to-head trial. Load is limited by grip and balance.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "smith-machine-calf-raise",
+   "to": "bodyweight-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers, one leg at a time with no equipment; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-calf-raise",
+   "to": "machine-standing-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with heavier loading; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-calf-raise",
+   "to": "smith-machine-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with heavier loading; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-calf-raise",
+   "to": "leg-press-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with heavier loading; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kassiano-2023-calf-rom"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "dumbbell-calf-raise",
+   "to": "bodyweight-calf-raise",
+   "quality": "acceptable",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers, one leg at a time with no equipment; no head-to-head trial. In studies where sets were taken to failure, light and heavy loads produced similar growth.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "schoenfeld-2017-low-high-load"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-calf-raise",
+   "to": "dumbbell-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with added load; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-calf-raise",
+   "to": "machine-standing-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with added load; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-calf-raise",
+   "to": "smith-machine-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with added load; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise"
+   ],
+   "evidence": "joint_action"
+  },
+  {
+   "from": "bodyweight-calf-raise",
+   "to": "leg-press-calf-raise",
+   "quality": "good",
+   "rationale": "Same joint action (ankle plantarflexion with the knee straight) and prime movers with added load; no head-to-head trial between these two.",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kassiano-2023-calf-rom"
+   ],
+   "evidence": "joint_action"
+  }
+ ],
+ "muscles": [
+  {
+   "scope": "pattern:squat",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "plotkin-2023-hip-thrust-squat",
+    "krause-neto-2025-glute-hypertrophy",
+    "neto-2020-glute-emg",
+    "jeno-2026-adductor-magnus-anatomy",
+    "collings-2026-adductor-forces",
+    "escamilla-2001-squat-leg-press"
+   ]
+  },
+  {
+   "scope": "pattern:lunge",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "amanuma-2025-lunge-leg-press",
+    "ekstrom-2007-core-hip-emg",
+    "kassiano-2025-unilateral-bilateral",
+    "distefano-2009-gluteal-emg"
+   ]
+  },
+  {
+   "scope": "pattern:hip_hinge",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg",
+    "andersen-2021-hip-extension-emg",
+    "dicus-2023-hinge-emg",
+    "mcallister-2014-hamstring-emg",
+    "hu-2026-hamstring-anatomy",
+    "mcgill-2012-kettlebell-swing"
+   ]
+  },
+  {
+   "scope": "pattern:hip_extension",
+   "citationIds": [
+    "krause-neto-2025-glute-hypertrophy",
+    "neto-2020-glute-emg",
+    "contreras-2015-hip-thrust-emg",
+    "plotkin-2023-hip-thrust-squat",
+    "selkowitz-2013-gluteal-tfl-emg"
+   ]
+  },
+  {
+   "scope": "pattern:knee_extension",
+   "citationIds": [
+    "kassiano-2026-squat-leg-extension",
+    "zabaleta-korta-2021-regional-hypertrophy",
+    "larsen-2025-leg-extension-hip",
+    "kubo-2019-squat-depth"
+   ]
+  },
+  {
+   "scope": "pattern:knee_flexion",
+   "citationIds": [
+    "hu-2026-hamstring-anatomy",
+    "maeo-2021-seated-leg-curl",
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation",
+    "schoenfeld-2015-hamstring-regional-emg",
+    "bordoni-2026-gastrocnemius-anatomy"
+   ]
+  },
+  {
+   "scope": "pattern:hip_abduction",
+   "citationIds": [
+    "shah-2023-gluteus-medius-anatomy",
+    "trammell-2023-tfl-anatomy",
+    "macadam-2015-hip-abduction-emg",
+    "distefano-2009-gluteal-emg",
+    "selkowitz-2013-gluteal-tfl-emg"
+   ]
+  },
+  {
+   "scope": "pattern:hip_adduction",
+   "citationIds": [
+    "ramage-2023-medial-thigh-anatomy",
+    "jeno-2026-adductor-magnus-anatomy",
+    "serner-2014-hip-adduction-emg",
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "pattern:plantar_flexion",
+   "citationIds": [
+    "bordoni-2026-gastrocnemius-anatomy",
+    "kinoshita-2023-calf-raise",
+    "kassiano-2023-calf-rom"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-back-squat",
+   "citationIds": [
+    "kubo-2019-squat-depth",
+    "plotkin-2023-hip-thrust-squat",
+    "contreras-2015-hip-thrust-emg",
+    "escamilla-2001-squat-leg-press",
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-front-squat",
+   "citationIds": [
+    "gullett-2009-front-back-squat",
+    "yavuz-2015-front-squat-emg"
+   ]
+  },
+  {
+   "scope": "exercise:smith-machine-squat",
+   "citationIds": [
+    "zabaleta-korta-2021-regional-hypertrophy",
+    "kassiano-2026-squat-leg-extension",
+    "schwanbeck-2009-smith-squat-emg"
+   ]
+  },
+  {
+   "scope": "exercise:leg-press",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "escamilla-2001-squat-leg-press",
+    "krause-neto-2025-glute-hypertrophy"
+   ]
+  },
+  {
+   "scope": "exercise:belt-squat",
+   "citationIds": [
+    "evans-2019-belt-squat-emg",
+    "neto-2020-glute-emg"
+   ]
+  },
+  {
+   "scope": "exercise:goblet-squat",
+   "citationIds": [
+    "collins-2021-goblet-squat-emg"
+   ]
+  },
+  {
+   "scope": "exercise:dumbbell-lunge",
+   "citationIds": [
+    "amanuma-2025-lunge-leg-press",
+    "neto-2020-glute-emg",
+    "ekstrom-2007-core-hip-emg"
+   ]
+  },
+  {
+   "scope": "exercise:bulgarian-split-squat",
+   "citationIds": [
+    "neto-2020-glute-emg"
+   ]
+  },
+  {
+   "scope": "exercise:bodyweight-reverse-lunge",
+   "citationIds": [
+    "ekstrom-2007-core-hip-emg"
+   ]
+  },
+  {
+   "scope": "exercise:step-up",
+   "citationIds": [
+    "neto-2020-glute-emg",
+    "ekstrom-2007-core-hip-emg",
+    "macadam-2015-hip-abduction-emg",
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "exercise:conventional-deadlift",
+   "citationIds": [
+    "martin-fuentes-2020-deadlift-emg",
+    "andersen-2018-deadlift-variants-emg",
+    "camara-2016-hex-bar-emg",
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "exercise:trap-bar-deadlift",
+   "citationIds": [
+    "camara-2016-hex-bar-emg",
+    "swinton-2011-hex-bar-deadlift",
+    "andersen-2018-deadlift-variants-emg",
+    "neto-2020-glute-emg"
+   ]
+  },
+  {
+   "scope": "exercise:romanian-deadlift",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg",
+    "mcallister-2014-hamstring-emg",
+    "martin-fuentes-2020-deadlift-emg",
+    "zebis-2013-hamstring-emg",
+    "dicus-2023-hinge-emg"
+   ]
+  },
+  {
+   "scope": "exercise:single-leg-romanian-deadlift",
+   "citationIds": [
+    "mo-2023-single-leg-rdl",
+    "distefano-2009-gluteal-emg"
+   ]
+  },
+  {
+   "scope": "exercise:good-morning",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ]
+  },
+  {
+   "scope": "exercise:kettlebell-swing",
+   "citationIds": [
+    "mcgill-2012-kettlebell-swing",
+    "zebis-2013-hamstring-emg"
+   ]
+  },
+  {
+   "scope": "exercise:cable-pull-through",
+   "citationIds": [
+    "dicus-2023-hinge-emg"
+   ]
+  },
+  {
+   "scope": "exercise:back-extension",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg",
+    "bourne-2017-hamstring-activation"
+   ]
+  },
+  {
+   "scope": "exercise:machine-back-extension",
+   "citationIds": [
+    "andersen-2021-hip-extension-emg"
+   ]
+  },
+  {
+   "scope": "exercise:barbell-hip-thrust",
+   "citationIds": [
+    "plotkin-2023-hip-thrust-squat",
+    "contreras-2015-hip-thrust-emg",
+    "andersen-2018-deadlift-variants-emg",
+    "krause-neto-2025-glute-hypertrophy"
+   ]
+  },
+  {
+   "scope": "exercise:glute-bridge",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "ekstrom-2007-core-hip-emg"
+   ]
+  },
+  {
+   "scope": "exercise:quadruped-hip-extension",
+   "citationIds": [
+    "selkowitz-2013-gluteal-tfl-emg",
+    "krause-neto-2025-glute-hypertrophy"
+   ]
+  },
+  {
+   "scope": "exercise:leg-extension",
+   "citationIds": [
+    "zabaleta-korta-2021-regional-hypertrophy",
+    "kassiano-2026-squat-leg-extension",
+    "larsen-2025-leg-extension-hip"
+   ]
+  },
+  {
+   "scope": "exercise:reverse-nordic",
+   "citationIds": [
+    "alonso-fernandez-2019-reverse-nordic"
+   ]
+  },
+  {
+   "scope": "exercise:seated-leg-curl",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl"
+   ]
+  },
+  {
+   "scope": "exercise:lying-leg-curl",
+   "citationIds": [
+    "maeo-2021-seated-leg-curl",
+    "schoenfeld-2015-hamstring-regional-emg"
+   ]
+  },
+  {
+   "scope": "exercise:nordic-hamstring-curl",
+   "citationIds": [
+    "bourne-2017-nordic-hip-extension",
+    "bourne-2017-hamstring-activation",
+    "tsaklis-2015-hamstring-emg"
+   ]
+  },
+  {
+   "scope": "exercise:glute-ham-raise",
+   "citationIds": [
+    "mcallister-2014-hamstring-emg"
+   ]
+  },
+  {
+   "scope": "exercise:stability-ball-leg-curl",
+   "citationIds": [
+    "tsaklis-2015-hamstring-emg"
+   ]
+  },
+  {
+   "scope": "exercise:cable-hip-abduction",
+   "citationIds": [
+    "macadam-2015-hip-abduction-emg"
+   ]
+  },
+  {
+   "scope": "exercise:banded-lateral-walk",
+   "citationIds": [
+    "gonzalez-de-la-flor-2025-band-walks",
+    "selkowitz-2013-gluteal-tfl-emg"
+   ]
+  },
+  {
+   "scope": "exercise:side-lying-hip-abduction",
+   "citationIds": [
+    "distefano-2009-gluteal-emg",
+    "macadam-2015-hip-abduction-emg"
+   ]
+  },
+  {
+   "scope": "exercise:copenhagen-plank",
+   "citationIds": [
+    "serner-2014-hip-adduction-emg",
+    "ishoi-2016-copenhagen-adduction",
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "exercise:side-lying-hip-adduction",
+   "citationIds": [
+    "collings-2026-adductor-forces"
+   ]
+  },
+  {
+   "scope": "exercise:machine-standing-calf-raise",
+   "citationIds": [
+    "kinoshita-2023-calf-raise"
+   ]
+  },
+  {
+   "scope": "exercise:machine-seated-calf-raise",
+   "citationIds": [
+    "kinoshita-2023-calf-raise"
+   ]
+  },
+  {
+   "scope": "exercise:leg-press-calf-raise",
+   "citationIds": [
+    "kassiano-2023-calf-rom"
+   ]
+  }
+ ]
+}

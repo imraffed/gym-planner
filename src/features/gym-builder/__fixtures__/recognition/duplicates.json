@@ -1,0 +1,10 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "flat-bench", "name": "Flat bench", "count": 2, "confidence": 0.9, "why": "Two flat benches by the mirror." },
+    { "photo_index": 1, "type_id": "flat-bench", "name": "Another flat bench", "count": 1, "confidence": 0.7, "why": "One more by the door." },
+    { "photo_index": 2, "type_id": "flat-bench", "name": "Flat bench", "count": 1, "confidence": 0.8, "why": "Bench next to the dumbbell rack." },
+    { "photo_index": 1, "type_id": "unmapped", "name": "Odd lever machine", "count": 1, "confidence": 0.7, "why": "Unfamiliar lever arm." },
+    { "photo_index": 1, "type_id": "unmapped", "name": "Wall-mounted frame", "count": 1, "confidence": 0.7, "why": "Unfamiliar frame." }
+  ],
+  "notes": ["Glare on the mirror.", "Glare on the mirror."]
+}

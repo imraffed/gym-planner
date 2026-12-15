@@ -1,0 +1,9 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "lat-pull-down", "name": "Lat pulldown", "count": 1, "confidence": 0.9, "why": "High pulley with thigh pads." },
+    { "photo_index": 1, "type_id": "constructor", "name": "Mystery machine", "count": 1, "confidence": 0.9, "why": "Id that only exists on Object.prototype." },
+    { "photo_index": 1, "type_id": "Leg-Press-Machine", "name": "Leg press", "count": 1, "confidence": 0.9, "why": "Wrong letter case: ids are case-sensitive." },
+    { "photo_index": 1, "type_id": "leg-press-machine", "name": "Leg press", "count": 1, "confidence": 0.9, "why": "Angled sled with a large foot platform." }
+  ],
+  "notes": []
+}

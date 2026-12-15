@@ -1,0 +1,10 @@
+{
+  "detections": [
+    { "photo_index": 1, "type_id": "squat-rack", "name": "Power rack with barbell", "count": 2, "confidence": 0.93, "why": "Two four-post racks with J-hooks and safeties, each holding a free barbell." },
+    { "photo_index": 1, "type_id": "barbell", "name": "Olympic barbell", "count": 2, "confidence": 0.9, "why": "Straight bars with rotating sleeves resting in the racks." },
+    { "photo_index": 1, "type_id": "adjustable-bench", "name": "Adjustable bench", "count": 1, "confidence": 0.82, "why": "Bench with a hinged backrest and ladder adjustment, no uprights." },
+    { "photo_index": 2, "type_id": "dumbbells", "name": "Dumbbell rack", "count": 1, "confidence": 0.97, "why": "Three-tier rack of rubber hex dumbbells." },
+    { "photo_index": 2, "type_id": "treadmill", "name": "Treadmills", "count": 4, "confidence": 0.88, "why": "Row of four belt machines with consoles along the window." }
+  ],
+  "notes": []
+}
