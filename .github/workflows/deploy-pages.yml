@@ -24,6 +24,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # Generates the route types (PageProps, LayoutProps) the type check needs.
+      - run: npx next typegen
       - run: npx tsc --noEmit
       - run: npm test
       # A static host cannot run server routes; the app hides AI features in this build.
